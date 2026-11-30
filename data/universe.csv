@@ -613,7 +613,6 @@ ATHR,"Aether Holdings, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 ATHS,Athene Holding Ltd. 7.250% Fixed-Rate Reset Junior Subordinated Debentures due 2064,N,False,note,nasdaqtrader
 ATI,ATI Inc. Common Stock,N,False,common,nasdaqtrader
 ATLC,Atlanticus Holdings Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
-ATLCL,Atlanticus Holdings Corporation - 6.125% Senior Notes due 2026,NASDAQ,False,note,nasdaqtrader
 ATLCP,"Atlanticus Holdings Corporation - 7.625% Series B Cumulative Perpetual Preferred Stock, no par value per share",NASDAQ,False,preferred,nasdaqtrader
 ATLCZ,Atlanticus Holdings Corporation - 9.25% Senior Notes due 2029,NASDAQ,False,note,nasdaqtrader
 ATLO,Ames National Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
@@ -1339,7 +1338,6 @@ CDR-PB,"Cedar Realty Trust, Inc. 7.25% Series B Cumulative Redeemable Preferred 
 CDR-PC,"Cedar Realty Trust, Inc. 6.50% Series C Cumulative Redeemable Preferred Stock",N,False,preferred,nasdaqtrader
 CDRE,"Cadre Holdings, Inc. Common Stock",N,False,common,nasdaqtrader
 CDRO,"Codere Online Luxembourg, S.A. - Ordinary Shares",NASDAQ,False,common,nasdaqtrader
-CDROW,"Codere Online Luxembourg, S.A. - Warrants",NASDAQ,False,warrant,nasdaqtrader
 CDT,CDT Equity Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 CDTG,CDT Environmental Technology Investment Holdings Limited - ordinary shares,NASDAQ,False,common,nasdaqtrader
 CDTTW,CDT Equity Inc. - Warrant,NASDAQ,False,warrant,nasdaqtrader
@@ -2359,7 +2357,7 @@ EVOXU,Evolution Global Acquisition Corp - Units,NASDAQ,False,unit,nasdaqtrader
 EVOXW,Evolution Global Acquisition Corp - Warrants,NASDAQ,False,warrant,nasdaqtrader
 EVR,Evercore Inc. Class A Common Stock,N,False,common,nasdaqtrader
 EVRG,"Evergy, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
-EVRL,Everli Global Holdings - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
+EVRL,Everli Global Holdings - Class A Common Stock,NASDAQ,False,common,nasdaqtrader
 EVRLW,Everli Global Holdings - Warrant,NASDAQ,False,warrant,nasdaqtrader
 EVT,Eaton Vance Tax Advantaged Dividend Income Fund Common Shares of Beneficial Interest,N,False,common,nasdaqtrader
 EVTC,"Evertec, Inc. Common Stock",N,False,common,nasdaqtrader
@@ -5124,7 +5122,6 @@ PBH,Prestige Consumer Healthcare Inc. Common Stock,N,False,common,nasdaqtrader
 PBHC,"Pathfinder Bancorp, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 PBI,Pitney Bowes Inc. Common Stock,N,False,common,nasdaqtrader
 PBI-PB,Pitney Bowes Inc 6.70% Notes Due 2043,N,False,preferred,nasdaqtrader
-PBK,PowerBank Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
 PBLS,"Parabilis Medicines, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 PBM,Psyence Biomedical Ltd. - Common Shares,NASDAQ,False,common,nasdaqtrader
 PBMWW,Psyence Biomedical Ltd. - Warrant,NASDAQ,False,warrant,nasdaqtrader
@@ -5361,6 +5358,7 @@ PORT,Southport Acquisition Corp. II Class A Ordinary Shares,N,False,common,nasda
 PORT-U,"Southport Acquisition Corp. II Units, each consisting of one Class A ordinary share and one-third of one redeemable warrant",N,False,warrant,nasdaqtrader
 PORT-W,"Southport Acquisition Corp. II Redeemable warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50",N,False,warrant,nasdaqtrader
 POST,"Post Holdings, Inc. Common Stock",N,False,common,nasdaqtrader
+POWB,PowerBank Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
 POWI,"Power Integrations, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 POWL,"Powell Industries, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 POWW,Outdoor Holding Company - Common Stock,NASDAQ,False,common,nasdaqtrader
