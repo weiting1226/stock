@@ -159,3 +159,13 @@ as_of,rank,ticker,name,upside_pct,target_dispersion_pct,risk_tier
 2026-11-25,8,LITE,Lumentum,115.21,75.07,moderate
 2026-11-25,9,STX,Seagate Technology,111.98,104.42,high
 2026-11-25,10,SPCX,Space Exploration Technologies Corp,103.68,284.88,extreme
+2026-12-02,1,SNDK,Sandisk,167.51,121.38,extreme
+2026-12-02,2,MSTR,Strategy Inc,166.6,169.08,extreme
+2026-12-02,3,NBIS,Nebius Group N.V.,125.6,127.81,extreme
+2026-12-02,4,CRWV,"CoreWeave, Inc.",115.98,203.25,extreme
+2026-12-02,5,MU,Micron Technology,104.96,175.58,extreme
+2026-12-02,6,SPCX,Space Exploration Technologies Corp,83.67,286.06,extreme
+2026-12-02,7,MRVL,Marvell Technology,82.44,99.57,high
+2026-12-02,8,LRCX,Lam Research,78.24,67.97,moderate
+2026-12-02,9,LITE,Lumentum,73.73,74.53,moderate
+2026-12-02,10,ALNY,"Alnylam Pharmaceuticals, Inc.",72.55,80.7,moderate

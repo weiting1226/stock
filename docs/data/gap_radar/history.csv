@@ -169,3 +169,13 @@ as_of,rank,ticker,name,upside_pct,target_dispersion_pct,risk_tier
 2026-11-25,8,STX,Seagate Technology,111.98,104.42,extreme
 2026-11-25,9,CIEN,Ciena,110.22,62.23,high
 2026-11-25,10,DELL,Dell Technologies,92.66,52.74,moderate
+2026-12-02,1,SNDK,Sandisk,168.72,121.38,extreme
+2026-12-02,2,ORCL,Oracle Corporation,120.88,122.79,extreme
+2026-12-02,3,MU,Micron Technology,105.15,175.58,extreme
+2026-12-02,4,MRVL,Marvell Technology,82.32,99.57,extreme
+2026-12-02,5,FLEX,Flex Ltd.,81.34,66.29,high
+2026-12-02,6,LRCX,Lam Research,78.33,67.97,high
+2026-12-02,7,LITE,Lumentum,73.79,74.53,high
+2026-12-02,8,COIN,Coinbase,73.11,90.55,extreme
+2026-12-02,9,NOW,ServiceNow,72.84,125.26,extreme
+2026-12-02,10,WDC,Western Digital,72.7,103.93,extreme

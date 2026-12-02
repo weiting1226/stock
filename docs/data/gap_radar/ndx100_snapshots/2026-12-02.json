@@ -1,0 +1,702 @@
+{
+  "as_of": "2026-12-02",
+  "generated_at": "2026-12-02T18:24:59.051209Z",
+  "universe": "Nasdaq-100 (TradingView constituents)",
+  "source_generated_at": "2026-12-02T18:12:56.766923Z",
+  "counts": {
+    "universe": 101,
+    "candidates": 80,
+    "buy": 55,
+    "strong_buy": 25
+  },
+  "dispersion_stats": {
+    "median": 55.61,
+    "p75": 80.7,
+    "p90": 112.29
+  },
+  "median_upside_pct": 26.395,
+  "top10": [
+    {
+      "rank": 1,
+      "ticker": "SNDK",
+      "name": "Sandisk",
+      "sector": "Information Technology",
+      "close": 89.31,
+      "consensus_target": 238.9167,
+      "target_low": 85.0,
+      "target_high": 375.0,
+      "upside_pct": 167.51,
+      "target_dispersion_pct": 121.38,
+      "risk_tier": "extreme",
+      "recommendation_key": "strong_buy",
+      "recommendation_mean": 1.44,
+      "analyst_count": 24,
+      "market_cap": 101697044480.0,
+      "confidence": "中",
+      "prev_rank": 4,
+      "is_new": false
+    },
+    {
+      "rank": 2,
+      "ticker": "MSTR",
+      "name": "Strategy Inc",
+      "sector": "Unknown",
+      "close": 83.41,
+      "consensus_target": 222.375,
+      "target_low": 59.0,
+      "target_high": 435.0,
+      "upside_pct": 166.6,
+      "target_dispersion_pct": 169.08,
+      "risk_tier": "extreme",
+      "recommendation_key": "strong_buy",
+      "recommendation_mean": 1.375,
+      "analyst_count": 16,
+      "market_cap": 35500208128.0,
+      "confidence": "中",
+      "prev_rank": 1,
+      "is_new": false
+    },
+    {
+      "rank": 3,
+      "ticker": "NBIS",
+      "name": "Nebius Group N.V.",
+      "sector": "Unknown",
+      "close": 102.6601,
+      "consensus_target": 231.6,
+      "target_low": 84.0,
+      "target_high": 380.0,
+      "upside_pct": 125.6,
+      "target_dispersion_pct": 127.81,
+      "risk_tier": "extreme",
+      "recommendation_key": "buy",
+      "recommendation_mean": 1.77273,
+      "analyst_count": 20,
+      "market_cap": 30139658240.0,
+      "confidence": "中",
+      "prev_rank": 3,
+      "is_new": false
+    },
+    {
+      "rank": 4,
+      "ticker": "CRWV",
+      "name": "CoreWeave, Inc.",
+      "sector": "Unknown",
+      "close": 52.1662,
+      "consensus_target": 112.6667,
+      "target_low": 39.0,
+      "target_high": 268.0,
+      "upside_pct": 115.98,
+      "target_dispersion_pct": 203.25,
+      "risk_tier": "extreme",
+      "recommendation_key": "buy",
+      "recommendation_mean": 1.80952,
+      "analyst_count": 39,
+      "market_cap": 29057566720.0,
+      "confidence": "中",
+      "prev_rank": 2,
+      "is_new": false
+    },
+    {
+      "rank": 5,
+      "ticker": "MU",
+      "name": "Micron Technology",
+      "sector": "Information Technology",
+      "close": 733.34,
+      "consensus_target": 1503.0222,
+      "target_low": 361.0,
+      "target_high": 3000.0,
+      "upside_pct": 104.96,
+      "target_dispersion_pct": 175.58,
+      "risk_tier": "extreme",
+      "recommendation_key": "strong_buy",
+      "recommendation_mean": 1.36735,
+      "analyst_count": 45,
+      "market_cap": 832406224896.0,
+      "confidence": "中",
+      "prev_rank": 5,
+      "is_new": false
+    },
+    {
+      "rank": 6,
+      "ticker": "SPCX",
+      "name": "Space Exploration Technologies Corp",
+      "sector": "Unknown",
+      "close": 138.94,
+      "consensus_target": 255.1926,
+      "target_low": 70.0,
+      "target_high": 800.0,
+      "upside_pct": 83.67,
+      "target_dispersion_pct": 286.06,
+      "risk_tier": "extreme",
+      "recommendation_key": "buy",
+      "recommendation_mean": 1.68293,
+      "analyst_count": 38,
+      "market_cap": 1887088803840.0,
+      "confidence": "中",
+      "prev_rank": 10,
+      "is_new": false
+    },
+    {
+      "rank": 7,
+      "ticker": "MRVL",
+      "name": "Marvell Technology",
+      "sector": "Information Technology",
+      "close": 154.135,
+      "consensus_target": 281.1982,
+      "target_low": 170.0,
+      "target_high": 450.0,
+      "upside_pct": 82.44,
+      "target_dispersion_pct": 99.57,
+      "risk_tier": "high",
+      "recommendation_key": "strong_buy",
+      "recommendation_mean": 1.39535,
+      "analyst_count": 39,
+      "market_cap": 138680926208.0,
+      "confidence": "中",
+      "prev_rank": 6,
+      "is_new": false
+    },
+    {
+      "rank": 8,
+      "ticker": "LRCX",
+      "name": "Lam Research",
+      "sector": "Information Technology",
+      "close": 202.2125,
+      "consensus_target": 360.4333,
+      "target_low": 255.0,
+      "target_high": 500.0,
+      "upside_pct": 78.24,
+      "target_dispersion_pct": 67.97,
+      "risk_tier": "moderate",
+      "recommendation_key": "strong_buy",
+      "recommendation_mean": 1.38235,
+      "analyst_count": 30,
+      "market_cap": 252482420736.0,
+      "confidence": "中",
+      "prev_rank": null,
+      "is_new": true
+    },
+    {
+      "rank": 9,
+      "ticker": "LITE",
+      "name": "Lumentum",
+      "sector": "Information Technology",
+      "close": 588.5,
+      "consensus_target": 1022.3789,
+      "target_low": 638.0,
+      "target_high": 1400.0,
+      "upside_pct": 73.73,
+      "target_dispersion_pct": 74.53,
+      "risk_tier": "moderate",
+      "recommendation_key": "buy",
+      "recommendation_mean": 1.57692,
+      "analyst_count": 26,
+      "market_cap": 53394378752.0,
+      "confidence": "中",
+      "prev_rank": 8,
+      "is_new": false
+    },
+    {
+      "rank": 10,
+      "ticker": "ALNY",
+      "name": "Alnylam Pharmaceuticals, Inc.",
+      "sector": "Unknown",
+      "close": 165.17,
+      "consensus_target": 285.0,
+      "target_low": 180.0,
+      "target_high": 410.0,
+      "upside_pct": 72.55,
+      "target_dispersion_pct": 80.7,
+      "risk_tier": "moderate",
+      "recommendation_key": "buy",
+      "recommendation_mean": 1.83333,
+      "analyst_count": 27,
+      "market_cap": 22111754240.0,
+      "confidence": "中",
+      "prev_rank": null,
+      "is_new": true
+    }
+  ],
+  "background": [
+    {
+      "ticker": "AEP",
+      "upside_pct": 9.14,
+      "target_dispersion_pct": 19.72,
+      "market_cap": 70883721216.0
+    },
+    {
+      "ticker": "CRWD",
+      "upside_pct": 6.3,
+      "target_dispersion_pct": 58.73,
+      "market_cap": 240963780608.0
+    },
+    {
+      "ticker": "SNDK",
+      "upside_pct": 167.51,
+      "target_dispersion_pct": 121.38,
+      "market_cap": 101697044480.0
+    },
+    {
+      "ticker": "SNPS",
+      "upside_pct": 38.5,
+      "target_dispersion_pct": 38.04,
+      "market_cap": 81840340992.0
+    },
+    {
+      "ticker": "AMZN",
+      "upside_pct": 24.84,
+      "target_dispersion_pct": 53.6,
+      "market_cap": 2829149536256.0
+    },
+    {
+      "ticker": "MRVL",
+      "upside_pct": 82.44,
+      "target_dispersion_pct": 99.57,
+      "market_cap": 138680926208.0
+    },
+    {
+      "ticker": "PLTR",
+      "upside_pct": 22.08,
+      "target_dispersion_pct": 86.97,
+      "market_cap": 440383897600.0
+    },
+    {
+      "ticker": "ROP",
+      "upside_pct": -4.23,
+      "target_dispersion_pct": 45.82,
+      "market_cap": 48517947392.0
+    },
+    {
+      "ticker": "TTWO",
+      "upside_pct": 18.67,
+      "target_dispersion_pct": 62.79,
+      "market_cap": 45228904448.0
+    },
+    {
+      "ticker": "MSTR",
+      "upside_pct": 166.6,
+      "target_dispersion_pct": 169.08,
+      "market_cap": 35500208128.0
+    },
+    {
+      "ticker": "AXON",
+      "upside_pct": 55.62,
+      "target_dispersion_pct": 59.12,
+      "market_cap": 28336955392.0
+    },
+    {
+      "ticker": "CTAS",
+      "upside_pct": -3.01,
+      "target_dispersion_pct": 31.59,
+      "market_cap": 89437200384.0
+    },
+    {
+      "ticker": "MU",
+      "upside_pct": 104.96,
+      "target_dispersion_pct": 175.58,
+      "market_cap": 832406224896.0
+    },
+    {
+      "ticker": "TSLA",
+      "upside_pct": -0.72,
+      "target_dispersion_pct": 111.83,
+      "market_cap": 1679922167808.0
+    },
+    {
+      "ticker": "CRWV",
+      "upside_pct": 115.98,
+      "target_dispersion_pct": 203.25,
+      "market_cap": 29057566720.0
+    },
+    {
+      "ticker": "CSCO",
+      "upside_pct": 26.83,
+      "target_dispersion_pct": 39.52,
+      "market_cap": 401104666624.0
+    },
+    {
+      "ticker": "GILD",
+      "upside_pct": 0.44,
+      "target_dispersion_pct": 39.22,
+      "market_cap": 217220497408.0
+    },
+    {
+      "ticker": "HON",
+      "upside_pct": 8.27,
+      "target_dispersion_pct": 40.97,
+      "market_cap": 74411057152.0
+    },
+    {
+      "ticker": "TER",
+      "upside_pct": 60.33,
+      "target_dispersion_pct": 78.68,
+      "market_cap": 38414495744.0
+    },
+    {
+      "ticker": "ALNY",
+      "upside_pct": 72.55,
+      "target_dispersion_pct": 80.7,
+      "market_cap": 22111754240.0
+    },
+    {
+      "ticker": "AMAT",
+      "upside_pct": 65.88,
+      "target_dispersion_pct": 97.24,
+      "market_cap": 266670882816.0
+    },
+    {
+      "ticker": "CPRT",
+      "upside_pct": 28.67,
+      "target_dispersion_pct": 78.2,
+      "market_cap": 27633854464.0
+    },
+    {
+      "ticker": "DDOG",
+      "upside_pct": 45.87,
+      "target_dispersion_pct": 60.11,
+      "market_cap": 66448076800.0
+    },
+    {
+      "ticker": "FANG",
+      "upside_pct": 25.96,
+      "target_dispersion_pct": 34.12,
+      "market_cap": 52611973120.0
+    },
+    {
+      "ticker": "KDP",
+      "upside_pct": 10.06,
+      "target_dispersion_pct": 25.79,
+      "market_cap": 50273460224.0
+    },
+    {
+      "ticker": "RKLB",
+      "upside_pct": 54.37,
+      "target_dispersion_pct": 96.33,
+      "market_cap": 39409180672.0
+    },
+    {
+      "ticker": "ADSK",
+      "upside_pct": 21.45,
+      "target_dispersion_pct": 50.38,
+      "market_cap": 52671840256.0
+    },
+    {
+      "ticker": "MSFT",
+      "upside_pct": 34.14,
+      "target_dispersion_pct": 67.59,
+      "market_cap": 3522392489984.0
+    },
+    {
+      "ticker": "NVDA",
+      "upside_pct": 56.87,
+      "target_dispersion_pct": 99.96,
+      "market_cap": 3682176073728.0
+    },
+    {
+      "ticker": "SHOP",
+      "upside_pct": 24.29,
+      "target_dispersion_pct": 56.47,
+      "market_cap": 183276634112.0
+    },
+    {
+      "ticker": "SPCX",
+      "upside_pct": 83.67,
+      "target_dispersion_pct": 286.06,
+      "market_cap": 1887088803840.0
+    },
+    {
+      "ticker": "STX",
+      "upside_pct": 65.45,
+      "target_dispersion_pct": 108.17,
+      "market_cap": 137201778688.0
+    },
+    {
+      "ticker": "TXN",
+      "upside_pct": 17.86,
+      "target_dispersion_pct": 50.64,
+      "market_cap": 263312048128.0
+    },
+    {
+      "ticker": "ALAB",
+      "upside_pct": 67.14,
+      "target_dispersion_pct": 70.82,
+      "market_cap": 35466780672.0
+    },
+    {
+      "ticker": "ASML",
+      "upside_pct": 56.7,
+      "target_dispersion_pct": 97.24,
+      "market_cap": 509252468736.0
+    },
+    {
+      "ticker": "LIN",
+      "upside_pct": 6.59,
+      "target_dispersion_pct": 32.48,
+      "market_cap": 240027369472.0
+    },
+    {
+      "ticker": "MCHP",
+      "upside_pct": 36.32,
+      "target_dispersion_pct": 68.17,
+      "market_cap": 34008535040.0
+    },
+    {
+      "ticker": "SBUX",
+      "upside_pct": 0.09,
+      "target_dispersion_pct": 52.88,
+      "market_cap": 127087173632.0
+    },
+    {
+      "ticker": "DXCM",
+      "upside_pct": 15.62,
+      "target_dispersion_pct": 41.35,
+      "market_cap": 31986135040.0
+    },
+    {
+      "ticker": "NBIS",
+      "upside_pct": 125.6,
+      "target_dispersion_pct": 127.81,
+      "market_cap": 30139658240.0
+    },
+    {
+      "ticker": "LITE",
+      "upside_pct": 73.73,
+      "target_dispersion_pct": 74.53,
+      "market_cap": 53394378752.0
+    },
+    {
+      "ticker": "ROST",
+      "upside_pct": 25.95,
+      "target_dispersion_pct": 45.27,
+      "market_cap": 67511590912.0
+    },
+    {
+      "ticker": "WDC",
+      "upside_pct": 72.41,
+      "target_dispersion_pct": 103.93,
+      "market_cap": 125420748800.0
+    },
+    {
+      "ticker": "ADI",
+      "upside_pct": 22.15,
+      "target_dispersion_pct": 57.1,
+      "market_cap": 174347550720.0
+    },
+    {
+      "ticker": "BKR",
+      "upside_pct": 40.04,
+      "target_dispersion_pct": 49.07,
+      "market_cap": 49127591936.0
+    },
+    {
+      "ticker": "KLAC",
+      "upside_pct": 44.72,
+      "target_dispersion_pct": 60.14,
+      "market_cap": 194799403008.0
+    },
+    {
+      "ticker": "PANW",
+      "upside_pct": 2.54,
+      "target_dispersion_pct": 77.65,
+      "market_cap": 330074849280.0
+    },
+    {
+      "ticker": "REGN",
+      "upside_pct": -1.12,
+      "target_dispersion_pct": 36.53,
+      "market_cap": 103864238080.0
+    },
+    {
+      "ticker": "TRI",
+      "upside_pct": 17.7,
+      "target_dispersion_pct": 26.47,
+      "market_cap": 47296864256.0
+    },
+    {
+      "ticker": "XEL",
+      "upside_pct": 10.43,
+      "target_dispersion_pct": 29.71,
+      "market_cap": 52826267648.0
+    },
+    {
+      "ticker": "INTU",
+      "upside_pct": 30.38,
+      "target_dispersion_pct": 112.29,
+      "market_cap": 71977197568.0
+    },
+    {
+      "ticker": "NFLX",
+      "upside_pct": 40.12,
+      "target_dispersion_pct": 81.61,
+      "market_cap": 247673044992.0
+    },
+    {
+      "ticker": "ODFL",
+      "upside_pct": 15.25,
+      "target_dispersion_pct": 40.75,
+      "market_cap": 38168887296.0
+    },
+    {
+      "ticker": "PDD",
+      "upside_pct": 29.96,
+      "target_dispersion_pct": 59.0,
+      "market_cap": 124888801280.0
+    },
+    {
+      "ticker": "WDAY",
+      "upside_pct": 15.08,
+      "target_dispersion_pct": 90.87,
+      "market_cap": 41653571584.0
+    },
+    {
+      "ticker": "AAPL",
+      "upside_pct": -1.09,
+      "target_dispersion_pct": 50.38,
+      "market_cap": 5103411527680.0
+    },
+    {
+      "ticker": "ABNB",
+      "upside_pct": 12.89,
+      "target_dispersion_pct": 39.1,
+      "market_cap": 109520093184.0
+    },
+    {
+      "ticker": "GOOG",
+      "upside_pct": 34.08,
+      "target_dispersion_pct": 35.99,
+      "market_cap": 3565751631872.0
+    },
+    {
+      "ticker": "PCAR",
+      "upside_pct": 10.99,
+      "target_dispersion_pct": 37.16,
+      "market_cap": 58710614016.0
+    },
+    {
+      "ticker": "TMUS",
+      "upside_pct": 30.02,
+      "target_dispersion_pct": 56.51,
+      "market_cap": 183026417664.0
+    },
+    {
+      "ticker": "WMT",
+      "upside_pct": 6.65,
+      "target_dispersion_pct": 54.09,
+      "market_cap": 1015227088896.0
+    },
+    {
+      "ticker": "BKNG",
+      "upside_pct": 41.69,
+      "target_dispersion_pct": 54.4,
+      "market_cap": 112890126336.0
+    },
+    {
+      "ticker": "CCEP",
+      "upside_pct": -4.69,
+      "target_dispersion_pct": 28.42,
+      "market_cap": 51899113472.0
+    },
+    {
+      "ticker": "CDNS",
+      "upside_pct": 34.43,
+      "target_dispersion_pct": 41.27,
+      "market_cap": 84132839424.0
+    },
+    {
+      "ticker": "CSX",
+      "upside_pct": 2.88,
+      "target_dispersion_pct": 52.04,
+      "market_cap": 96418947072.0
+    },
+    {
+      "ticker": "MAR",
+      "upside_pct": -0.01,
+      "target_dispersion_pct": 41.65,
+      "market_cap": 109426499584.0
+    },
+    {
+      "ticker": "MDLZ",
+      "upside_pct": 5.08,
+      "target_dispersion_pct": 29.73,
+      "market_cap": 85070667776.0
+    },
+    {
+      "ticker": "META",
+      "upside_pct": 31.02,
+      "target_dispersion_pct": 43.23,
+      "market_cap": 1647471886336.0
+    },
+    {
+      "ticker": "APP",
+      "upside_pct": 9.05,
+      "target_dispersion_pct": 54.75,
+      "market_cap": 140285083648.0
+    },
+    {
+      "ticker": "LRCX",
+      "upside_pct": 78.24,
+      "target_dispersion_pct": 67.97,
+      "market_cap": 252482420736.0
+    },
+    {
+      "ticker": "MNST",
+      "upside_pct": 14.75,
+      "target_dispersion_pct": 39.83,
+      "market_cap": 85601992704.0
+    },
+    {
+      "ticker": "NXPI",
+      "upside_pct": 12.56,
+      "target_dispersion_pct": 74.45,
+      "market_cap": 67726643200.0
+    },
+    {
+      "ticker": "VRTX",
+      "upside_pct": 11.65,
+      "target_dispersion_pct": 62.99,
+      "market_cap": 135103889408.0
+    },
+    {
+      "ticker": "AMD",
+      "upside_pct": 39.82,
+      "target_dispersion_pct": 115.95,
+      "market_cap": 765782327296.0
+    },
+    {
+      "ticker": "AVGO",
+      "upside_pct": 52.26,
+      "target_dispersion_pct": 50.19,
+      "market_cap": 1633416773632.0
+    },
+    {
+      "ticker": "CEG",
+      "upside_pct": 29.05,
+      "target_dispersion_pct": 47.06,
+      "market_cap": 92065169408.0
+    },
+    {
+      "ticker": "GEHC",
+      "upside_pct": 5.27,
+      "target_dispersion_pct": 28.63,
+      "market_cap": 38137823232.0
+    },
+    {
+      "ticker": "GOOGL",
+      "upside_pct": 34.43,
+      "target_dispersion_pct": 50.72,
+      "market_cap": 3605952987136.0
+    },
+    {
+      "ticker": "ISRG",
+      "upside_pct": 17.44,
+      "target_dispersion_pct": 74.02,
+      "market_cap": 143962865664.0
+    },
+    {
+      "ticker": "MELI",
+      "upside_pct": 39.48,
+      "target_dispersion_pct": 51.19,
+      "market_cap": 78103486464.0
+    }
+  ]
+}
