@@ -166,7 +166,6 @@ AER,AerCap Holdings N.V. Ordinary Shares,N,False,common,nasdaqtrader
 AERO,"Grupo Aeromexico, S.A.B. de C.V. American Depositary Shares (each representing ten (10) Common Shares)",N,False,common,nasdaqtrader
 AERT,"Aeries Technology, Inc. - Class A Ordinary Share",NASDAQ,False,common,nasdaqtrader
 AERTW,"Aeries Technology, Inc. - Warrant",NASDAQ,False,warrant,nasdaqtrader
-AES,The AES Corporation Common Stock,N,False,common,nasdaqtrader
 AESI,Atlas Energy Solutions Inc. Common Stock,N,False,common,nasdaqtrader
 AESP,Aeon Acquisition I Corp. - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 AESPR,Aeon Acquisition I Corp. - Rights,NASDAQ,False,right,nasdaqtrader
@@ -226,6 +225,7 @@ AGPU,Axe Compute Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 AGRO,Adecoagro S.A. Common Shares,N,False,common,nasdaqtrader
 AGRZ,Agroz Inc. - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 AGX,"Argan, Inc. Common Stock",N,False,common,nasdaqtrader
+AGXI,"Ace Green Holdings, Inc. - Common stock",NASDAQ,False,common,nasdaqtrader
 AGYS,"Agilysys, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 AHCO,AdaptHealth Corp.  - Common Stock,NASDAQ,False,common,nasdaqtrader
 AHG,Akso Health Group - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
@@ -1704,7 +1704,6 @@ CRMD,CorMedix Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 CRML,Critical Metals Corp. - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 CRMLW,Critical Metals Corp. - Warrants,NASDAQ,False,warrant,nasdaqtrader
 CRMN,Skyline Builders Group Holding Limited - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
-CRMT,"America's Car-Mart, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 CRNC,Cerence Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 CRNT,Ceragon Networks Ltd. - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 CRON,Cronos Group Inc. - Common Share,NASDAQ,False,common,nasdaqtrader
@@ -2026,7 +2025,6 @@ DSACU,Daedalus Special Acquisition Corp. - Unit,NASDAQ,False,unit,nasdaqtrader
 DSACW,Daedalus Special Acquisition Corp. - Warrant,NASDAQ,False,warrant,nasdaqtrader
 DSC,DSC Holdings Ltd. - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
 DSGN,"Design Therapeutics, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
-DSGR,"Distribution Solutions Group, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 DSGX,The Descartes Systems Group Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 DSL,DoubleLine Income Solutions Fund Common Shares of Beneficial Interests,N,False,common,nasdaqtrader
 DSM,"BNY Mellon Strategic Municipal Bond Fund, Inc. Common Stock",N,False,common,nasdaqtrader
@@ -2956,7 +2954,6 @@ GPRO,"GoPro, Inc. - Class A Common Stock",NASDAQ,False,common,nasdaqtrader
 GPUS,"Hyperscale Data, Inc. Common Stock",A,False,common,nasdaqtrader
 GPUS-PD,"Hyperscale Data, Inc. 13.00% Series D Cumulative Redeemable Perpetual Preferred Stock",A,False,preferred,nasdaqtrader
 GRAB,Grab Holdings Limited - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
-GRABW,Grab Holdings Limited - Warrant,NASDAQ,False,warrant,nasdaqtrader
 GRAL,"GRAIL, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 GRAN,Grande Group Limited - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 GRBK,"Green Brick Partners, Inc. Common Stock",N,False,common,nasdaqtrader
@@ -4593,7 +4590,6 @@ NFG,National Fuel Gas Company Common Stock,N,False,common,nasdaqtrader
 NFGC,New Found Gold Corp Common Shares,A,False,common,nasdaqtrader
 NFJ,"Virtus Dividend, Interest & Premium Strategy Fund Common Shares of Beneficial Interest",N,False,common,nasdaqtrader
 NFLX,"Netflix, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
-NG,Novagold Resources Inc.,A,False,common,nasdaqtrader
 NGEN,NervGen Pharma Corp. - Common stock,NASDAQ,False,common,nasdaqtrader
 NGG,"National Grid Transco, PLC National Grid PLC (NEW) American Depositary Shares",N,False,common,nasdaqtrader
 NGL,NGL ENERGY PARTNERS LP Common Units representing Limited Partner Interests,N,False,common,nasdaqtrader
@@ -4636,6 +4632,7 @@ NKTX,"Nkarta, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 NKX,Nuveen California AMT-Free Quality Municipal Income Fund,N,False,common,nasdaqtrader
 NL,"NLI Holdings, Inc. Common Stock",N,False,common,nasdaqtrader
 NLOP,Net Lease Office Properties Common Shares of Beneficial Interest,N,False,common,nasdaqtrader
+NLST,"Netlist, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 NLY,Annaly Capital Management Inc. Common Stock,N,False,common,nasdaqtrader
 NLY-PF,Annaly Capital Management Inc 6.95% Series F,N,False,preferred,nasdaqtrader
 NLY-PG,Annaly Capital Management Inc 6.50% Series G Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock,N,False,preferred,nasdaqtrader
@@ -4661,7 +4658,6 @@ NMS,Nuveen Minnesota Quality Municipal Income Fund,N,False,common,nasdaqtrader
 NMT,Nuveen Massachusetts Quality Municipal Income Fund Common Stock,N,False,common,nasdaqtrader
 NMTC,NeuroOne Medical Technologies Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
 NMZ,"Nuveen Municipal High Income Opportunity Fund Common Stock, $0.01 par value, per share",N,False,common,nasdaqtrader
-NMZ-R,"Nuveen Municipal High Income Opportunity Fund Rights (expiring December 2, 2026) Rights",N,False,right,nasdaqtrader
 NN,NextNav Inc. - Common stock,NASDAQ,False,common,nasdaqtrader
 NNBR,"NN, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 NNDM,Nano Dimension Ltd. - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
@@ -5126,7 +5122,6 @@ PBM,Psyence Biomedical Ltd. - Common Shares,NASDAQ,False,common,nasdaqtrader
 PBMWW,Psyence Biomedical Ltd. - Warrant,NASDAQ,False,warrant,nasdaqtrader
 PBR,Petroleo Brasileiro S.A. Petrobras ADS,N,False,common,nasdaqtrader
 PBR-A,Petroleo Brasileiro S.A. Petrobras American Depositary Shares representing Preferred Shares,N,False,common,nasdaqtrader
-PBT,Permian Basin Royalty Trust Common Stock,N,False,common,nasdaqtrader
 PBYI,Puma Biotechnology Inc - Common Stock,NASDAQ,False,common,nasdaqtrader
 PC,Premium Catering (Holdings) Limited - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 PCAP,ProCap Acquisition Corp - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
@@ -5445,7 +5440,6 @@ PSIG,PS International Group Ltd. - Ordinary Shares,NASDAQ,False,common,nasdaqtra
 PSIX,"Power Solutions International, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 PSMT,"PriceSmart, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 PSN,Parsons Corporation Common Stock,N,False,common,nasdaqtrader
-PSNL,"Personalis, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 PSNY,Polestar Automotive Holding UK Limited - Class A ADS,NASDAQ,False,common,nasdaqtrader
 PSNYW,Polestar Automotive Holding UK Limited - Class C-1 ADS (ADW),NASDAQ,False,common,nasdaqtrader
 PSO,"Pearson, Plc Common Stock",N,False,common,nasdaqtrader
@@ -5559,6 +5553,7 @@ RAC-W,"Rithm Acquisition Corp. Redeemable warrants, each whole warrant exercisab
 RACC,Research Alliance Corporation III - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 RACD,Research Alliance Corporation IV - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 RACE,Ferrari N.V. Common Shares,N,False,common,nasdaqtrader
+RACV,Research Alliance Corporation V - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 RADX,Radiopharm Theranostics Limited - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
 RAIL,"Freightcar America, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 RAIN,"Rain Enhancement Technologies Holdco, Inc. - Class A Common Stock",NASDAQ,False,common,nasdaqtrader
@@ -6310,7 +6305,6 @@ SSMR,Sunshine Silver Mining & Refining Company Common Stock,N,False,common,nasda
 SSNC,"SS&C Technologies Holdings, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 SSP,E.W. Scripps Company (The) - Class A Common Stock,NASDAQ,False,common,nasdaqtrader
 SSRM,SSR Mining Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
-SST,"System1, Inc. Class A Common Stock",N,False,common,nasdaqtrader
 SSTK,"Shutterstock, Inc. Common Stock",N,False,common,nasdaqtrader
 SSYS,"Stratasys, Ltd. - Common Stock",NASDAQ,False,common,nasdaqtrader
 ST,Sensata Technologies Holding plc Ordinary Shares,N,False,common,nasdaqtrader
