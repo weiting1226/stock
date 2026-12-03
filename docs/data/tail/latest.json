@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "mode": "shadow",
   "shadow_note": "影子運行：只記錄、不下單。慢閘門檻未經真實資料校準，快閘的危機型事件樣本 n=1。",
   "base_alloc": {
@@ -7,7 +7,7 @@
     "qqq": 1.0,
     "sgov": 0.0,
     "source": {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "text": "100% QQQ"
     }
   },
@@ -22,19 +22,19 @@
   "slow": {
     "gate": "CreditProxyGate",
     "regime": "WATCH",
-    "score": 40.45,
+    "score": 40.94,
     "equity_ceiling": 0.75,
     "detail": {
-      "beta": 0.4517,
+      "beta": 0.4535,
       "beta_source": "rolling",
-      "stress_level": 0.0228,
-      "chg250_pctile": 2.4,
-      "hyg_lqd_chg60": -0.0093,
-      "index_last": 111.397,
+      "stress_level": 0.0223,
+      "chg250_pctile": 0.8,
+      "hyg_lqd_chg60": -0.01006,
+      "index_last": 111.45,
       "components": {
-        "stress": 8.38,
-        "chg_pctile": 29.28,
-        "quality_dispersion": 2.79
+        "stress": 8.16,
+        "chg_pctile": 29.76,
+        "quality_dispersion": 3.02
       },
       "uncalibrated": true
     }
@@ -44,14 +44,14 @@
     "gated_veto": 0,
     "n_categories": 0,
     "curve_inverted": false,
-    "vix9d": 18.45,
-    "vix": 18.85,
-    "vix3m": 20.67,
+    "vix9d": 18.23,
+    "vix": 18.65,
+    "vix3m": 20.5,
     "detail": {
       "triggered": [],
       "missing": [],
-      "vvix_pctile": 25.2,
-      "hy_chg20_bp": 10.999999999999988,
+      "vvix_pctile": 23.200000000000003,
+      "hy_chg20_bp": 16.000000000000014,
       "threshold_shift": -0.0,
       "vvix_trigger": 80.0,
       "hy_trigger_bp": 75.0,
@@ -59,12 +59,12 @@
     }
   },
   "crowding": {
-    "score": 12.19,
+    "score": 14.01,
     "threshold_shift": -0.0,
     "detail": {
       "components": {
         "low_vol": 0.0,
-        "trailing_gain": 0.244
+        "trailing_gain": 0.28
       },
       "missing": [
         "cftc_jpy_net_short",
@@ -76,13 +76,13 @@
   },
   "state": {
     "active_veto": 0,
-    "clean_days": 3,
+    "clean_days": 4,
     "consec_inversion": 0
   },
   "state_meta": {
     "found": true,
-    "as_of": "2026-12-01",
-    "saved_at": "2026-12-01T10:04:22+00:00",
+    "as_of": "2026-12-02",
+    "saved_at": "2026-12-02T16:55:37+00:00",
     "staleness_days": 1
   },
   "controller": {
@@ -468,17 +468,17 @@
   },
   "log_sources": {
     "backfill": 2513,
-    "live": 75
+    "live": 76
   },
   "calibration": {
-    "n_obs": 616,
-    "beta": 0.4517,
-    "corr_level_dd_vs_oas": 0.817,
-    "corr_change_60d": -0.9202,
-    "regime_agreement_rank": 0.459,
-    "regime_agreement_absolute": 0.2596,
-    "regime_agreement": 0.459,
-    "regime_agreement_expected": 0.5589,
+    "n_obs": 617,
+    "beta": 0.4535,
+    "corr_level_dd_vs_oas": 0.818,
+    "corr_change_60d": -0.9205,
+    "regime_agreement_rank": 0.4599,
+    "regime_agreement_absolute": 0.2592,
+    "regime_agreement": 0.4599,
+    "regime_agreement_expected": 0.5598,
     "regime_agreement_shortfall": -0.0999,
     "corr_needed_for_agreement_target": 0.928,
     "targets_are_mutually_consistent": false,
@@ -499,7 +499,6 @@
   "problems": [],
   "history": {
     "dates": [
-      "2026-03-13",
       "2026-03-16",
       "2026-03-17",
       "2026-03-18",
@@ -678,11 +677,11 @@
       "2026-11-27",
       "2026-11-28",
       "2026-12-01",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-03"
     ],
     "series": {
       "cp_score": [
-        35.035,
         33.965,
         27.533,
         34.596,
@@ -861,7 +860,8 @@
         46.91,
         44.051,
         43.9,
-        40.446
+        40.446,
+        40.938
       ],
       "state_active_veto": [
         1.0,
@@ -880,7 +880,6 @@
         1.0,
         1.0,
         1.0,
-        1.0,
         0.0,
         0.0,
         0.0,
@@ -1041,6 +1040,7 @@
         2.0,
         2.0,
         2.0,
+        0.0,
         0.0,
         0.0,
         0.0
@@ -1051,7 +1051,6 @@
         1.0,
         1.0,
         1.0,
-        1.0,
         2.0,
         2.0,
         1.0,
@@ -1223,12 +1222,12 @@
         2.0,
         2.0,
         2.0,
+        0.0,
         0.0,
         0.0,
         0.0
       ],
       "out_w_tqqq": [
-        0.0,
         0.0,
         0.0,
         0.0,
@@ -1407,6 +1406,7 @@
         0.0,
         0.0,
         0.0,
+        0.0,
         0.0
       ],
       "base_w_tqqq": [
@@ -1427,7 +1427,6 @@
         0.0,
         0.0,
         0.0,
-        0.0,
         0.25,
         0.25,
         0.25,
@@ -1515,6 +1514,7 @@
         0.25,
         0.25,
         0.25,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -1592,7 +1592,6 @@
         0.0
       ],
       "cr_score": [
-        67.89,
         67.32,
         71.71,
         64.5,
@@ -1771,7 +1770,8 @@
         6.14,
         9.37,
         11.9,
-        12.19
+        12.19,
+        14.01
       ]
     }
   },
