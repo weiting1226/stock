@@ -412,6 +412,19 @@
   "reference_date": "2026-07-01",
   "fred_id": "CIVPART"
  },
+ "JTSJOL@2026-10-01": {
+  "summary_zh": "2026年10月職缺數約為770萬個，較上月變化不大。職缺數在金融保險業及聯邦政府增加，但在州及地方政府（不含教育）部門減少。整體而言，職缺數、僱用數及總離職數在本期皆呈現變化不大的情況。",
+  "drivers": [
+   "finance and insurance (+162,000)",
+   "federal government (+28,000)",
+   "state and local government, excluding education (-69,000)"
+  ],
+  "evidence": "Job openings increased in finance and insurance (+162,000) and in federal government (+28,000) but decreased in state and local government, excluding education (-69,000).",
+  "source_url": "https://web.archive.org/web/2/https://www.bls.gov/news.release/jolts.nr0.htm",
+  "model": "claude-sonnet-5",
+  "reference_date": "2026-10-01",
+  "fred_id": "JTSJOL"
+ },
  "JTSJOL@2026-09-01": {
   "summary_zh": "2026年9月職缺數為750萬個，較上期變動不大，職缺率維持在4.5%。文件指出，州及地方政府（不含教育）的職缺增加了10.4萬個。整體而言，雇用與總離職人數同樣變動不大，但離職中的自願離職（quits）則有所增加。",
   "drivers": [
