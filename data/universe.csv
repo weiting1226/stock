@@ -1019,7 +1019,7 @@ BMRA,"Biomerica, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 BMRC,Bank of Marin Bancorp - Common Stock,NASDAQ,False,common,nasdaqtrader
 BMRN,BioMarin Pharmaceutical Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 BMY,Bristol-Myers Squibb Company Common Stock,N,False,common,nasdaqtrader
-BN,Brookfield Corporation Class A Limited Voting Shares,N,False,common,nasdaqtrader
+BN,Brookfield Corporation Ltd. Class A Limited Voting Shares,N,False,common,nasdaqtrader
 BNAI,Brand Engagement Network Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 BNAIW,Brand Engagement Network Inc. - Warrant,NASDAQ,False,warrant,nasdaqtrader
 BNC,BNB Standard Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
@@ -1033,7 +1033,6 @@ BNKK,"Bonk, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 BNL,"Broadstone Net Lease, Inc. Common Stock",N,False,common,nasdaqtrader
 BNR,Burning Rock Biotech Limited - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
 BNS,Bank Nova Scotia Halifax Pfd 3 Ordinary Shares,N,False,common,nasdaqtrader
-BNT,Brookfield Wealth Solutions Ltd. Class A Exchangeable Limited Voting Shares,N,False,common,nasdaqtrader
 BNTC,Benitec Biopharma Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 BNTX,BioNTech SE - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
 BNY,The Bank of New York Mellon Corporation Common Stock,N,False,common,nasdaqtrader
@@ -1204,7 +1203,6 @@ BZ,KANZHUN LIMITED - American Depository Shares,NASDAQ,False,common,nasdaqtrader
 BZAI,"Blaize Holdings, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 BZAIW,"Blaize Holdings, Inc. - Warrant",NASDAQ,False,warrant,nasdaqtrader
 BZFD,"BuzzFeed, Inc. - Class A Common Stock",NASDAQ,False,common,nasdaqtrader
-BZFDW,"BuzzFeed, Inc. - Warrant",NASDAQ,False,warrant,nasdaqtrader
 BZUN,Baozun Inc. - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
 C,"Citigroup, Inc. Common Stock",N,False,common,nasdaqtrader
 C-PN,Citigroup Capital XIII 7.875% Fixed rate Floating Rate trust Preferred Securities (TruPS),N,False,preferred,nasdaqtrader
@@ -1473,7 +1471,6 @@ CIMO,Chimera Investment Corporation 9.250% Senior Notes due 2029,N,False,note,na
 CIMP,Chimera Investment Corporation 8.875% Senior Notes due 2030,N,False,note,nasdaqtrader
 CINF,Cincinnati Financial Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
 CING,Cingulate Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
-CINGW,Cingulate Inc. - Warrants,NASDAQ,False,warrant,nasdaqtrader
 CINT,CI&T Inc Class A Common Shares,N,False,common,nasdaqtrader
 CION,CION Investment Corporation Common Stock,N,False,common,nasdaqtrader
 CIRC,"Circle8 Group, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
@@ -2187,6 +2184,8 @@ ELOG,Eastern International Ltd. - Ordinary Shares,NASDAQ,False,common,nasdaqtrad
 ELOX,"Eloxx Pharmaceuticals, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 ELPC,Companhia Paranaense de Energia (COPEL) American Depositary Shares (each representing four (4) Common Shares),N,False,common,nasdaqtrader
 ELPW,Elong Power Holding Limited - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
+ELRY,"Elroy Air, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
+ELRYW,"Elroy Air, Inc. - Warrant",NASDAQ,False,warrant,nasdaqtrader
 ELS,"Equity Lifestyle Properties, Inc. Common Stock",N,False,common,nasdaqtrader
 ELTK,Eltek Ltd. - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 ELTX,"Elicio Therapeutics, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
@@ -3488,9 +3487,6 @@ IPVVW,"InterPrivate Investment Partners V, Inc. - Warrants",NASDAQ,False,warrant
 IPW,iPower Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 IPWR,Ideal Power Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 IPX,IperionX Limited - American Depositary Share,NASDAQ,False,common,nasdaqtrader
-IPXG,Inection Point Acquisition Corp. VII  - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
-IPXGU,Inection Point Acquisition Corp. VII  - Unit,NASDAQ,False,unit,nasdaqtrader
-IPXGW,Inection Point Acquisition Corp. VII  - Warrant,NASDAQ,False,warrant,nasdaqtrader
 IQ,"iQIYI, Inc. - American Depositary Shares",NASDAQ,False,common,nasdaqtrader
 IQI,Invesco Quality Municipal Income Trust Common Stock,N,False,common,nasdaqtrader
 IQMX,IQM Quantum Computers Oyj - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
@@ -4590,6 +4586,7 @@ NFG,National Fuel Gas Company Common Stock,N,False,common,nasdaqtrader
 NFGC,New Found Gold Corp Common Shares,A,False,common,nasdaqtrader
 NFJ,"Virtus Dividend, Interest & Premium Strategy Fund Common Shares of Beneficial Interest",N,False,common,nasdaqtrader
 NFLX,"Netflix, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
+NG,NovaGold Corp Voting Common Stock,N,False,common,nasdaqtrader
 NGEN,NervGen Pharma Corp. - Common stock,NASDAQ,False,common,nasdaqtrader
 NGG,"National Grid Transco, PLC National Grid PLC (NEW) American Depositary Shares",N,False,common,nasdaqtrader
 NGL,NGL ENERGY PARTNERS LP Common Units representing Limited Partner Interests,N,False,common,nasdaqtrader
@@ -4777,7 +4774,7 @@ NVCT,"Nuvectis Pharma, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 NVDA,NVIDIA Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
 NVEC,NVE Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
 NVG,Nuveen AMT-Free Municipal Credit Income Fund,N,False,common,nasdaqtrader
-NVGS,Navigator Holdings Ltd. Ordinary Shares (Marshall Islands),N,False,common,nasdaqtrader
+NVGS,Navigator Gas plc Ordinary Shares,N,False,common,nasdaqtrader
 NVMI,Nova Ltd. - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 NVNO,enVVeno Medical Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
 NVO,Novo Nordisk A/S Common Stock,N,False,common,nasdaqtrader
@@ -5122,6 +5119,7 @@ PBM,Psyence Biomedical Ltd. - Common Shares,NASDAQ,False,common,nasdaqtrader
 PBMWW,Psyence Biomedical Ltd. - Warrant,NASDAQ,False,warrant,nasdaqtrader
 PBR,Petroleo Brasileiro S.A. Petrobras ADS,N,False,common,nasdaqtrader
 PBR-A,Petroleo Brasileiro S.A. Petrobras American Depositary Shares representing Preferred Shares,N,False,common,nasdaqtrader
+PBT,"PBT Land and Minerals, Inc. Class A Common Stock",N,False,common,nasdaqtrader
 PBYI,Puma Biotechnology Inc - Common Stock,NASDAQ,False,common,nasdaqtrader
 PC,Premium Catering (Holdings) Limited - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 PCAP,ProCap Acquisition Corp - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
@@ -5245,7 +5243,6 @@ PI,"Impinj, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 PICS,PicS N.V. - Class A Common Shares,NASDAQ,False,common,nasdaqtrader
 PII,Polaris Inc. Common Stock,N,False,common,nasdaqtrader
 PIII,P3 Health Partners Inc. - Class A Common Stock,NASDAQ,False,common,nasdaqtrader
-PIIIW,P3 Health Partners Inc. - Warrant,NASDAQ,False,warrant,nasdaqtrader
 PIM,Franklin Master Intermediate Income Trust Shares of Beneficial Interest,N,False,common,nasdaqtrader
 PINE,"Alpine Income Property Trust, Inc. Common Stock",N,False,common,nasdaqtrader
 PINE-PA,"Alpine Income Property Trust, Inc. 8.00% Series A Cumulative Redeemable Preferred Stock",N,False,preferred,nasdaqtrader
@@ -6112,7 +6109,6 @@ SLDB,Solid Biosciences Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 SLDE,"Slide Insurance Holdings, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 SLDP,"Solid Power, Inc. - Class A Common Stock",NASDAQ,False,common,nasdaqtrader
 SLDPW,"Solid Power, Inc. - Warrant",NASDAQ,False,warrant,nasdaqtrader
-SLE,"Super League Enterprise, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 SLF,Sun Life Financial Inc. Common Stock,N,False,common,nasdaqtrader
 SLG,SL Green Realty Corp Common Stock,N,False,common,nasdaqtrader
 SLG-PI,SL Green Realty Corporation Preferred Series I,N,False,preferred,nasdaqtrader
@@ -6371,6 +6367,7 @@ SUNB,"Sunbelt Rentals Holdings, Inc. Common Stock",N,False,common,nasdaqtrader
 SUNC,"SunocoCorp LLC Common Units, representing limited liability company interests",F,False,common,nasdaqtrader
 SUNE,"SUNation Energy, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 SUNS,"Sunrise Realty Trust, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
+SUPA,"Superplanet, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 SUPN,"Supernus, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 SUPV,Grupo Supervielle S.A. American Depositary Shares each Representing five Class B shares,N,False,common,nasdaqtrader
 SUPX,SuperX AI Technology Limited - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
@@ -6504,7 +6501,6 @@ TDY,Teledyne Technologies Incorporated Common Stock,N,False,common,nasdaqtrader
 TE,T1 Energy Inc. Common Stock,N,False,common,nasdaqtrader
 TEAD,Teads Holding Co. - Common Stock,NASDAQ,False,common,nasdaqtrader
 TEAM,Atlassian Corporation  - Class A Common Stock,NASDAQ,False,common,nasdaqtrader
-TECH,Bio-Techne Corp - Common Stock,NASDAQ,False,common,nasdaqtrader
 TECK,Teck Resources Ltd Ordinary Shares,N,False,common,nasdaqtrader
 TECX,"Tectonic Therapeutic, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 TEI,"Templeton Emerging Markets Income Fund, Inc. Common Stock",N,False,common,nasdaqtrader
