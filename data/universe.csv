@@ -236,12 +236,6 @@ AHMA,Ambitions Enterprise Management Co. L.L.C - Class A Ordinary Shares,NASDAQ,
 AHR,"American Healthcare REIT, Inc. Common Stock",N,False,common,nasdaqtrader
 AHRT,"AH Realty Trust, Inc. Common Stock",N,False,common,nasdaqtrader
 AHRT-PA,"AH Realty Trust, Inc. 6.75% Series A Cumulative Redeemable Perpetual Preferred Stock",N,False,preferred,nasdaqtrader
-AHT,Ashford Hospitality Trust Inc Common Stock,N,False,common,nasdaqtrader
-AHT-PD,Ashford Hospitality Trust Inc 8.45% Series D Cumulative Preferred Stock,N,False,preferred,nasdaqtrader
-AHT-PF,Ashford Hospitality Trust Inc 7.375% Series F Cumulative Preferred Stock,N,False,preferred,nasdaqtrader
-AHT-PG,Ashford Hospitality Trust Inc 7.375% Series G Cumulative Preferred Stock,N,False,preferred,nasdaqtrader
-AHT-PH,Ashford Hospitality Trust Inc 7.50% Series H Cumulative Preferred Stock,N,False,preferred,nasdaqtrader
-AHT-PI,Ashford Hospitality Trust Inc 7.50% Series I Cumulative Preferred Stock,N,False,preferred,nasdaqtrader
 AI,"C3.ai, Inc. Class A Common Stock",N,False,common,nasdaqtrader
 AIAI,AIAI Holdings Corporation - Class A common stock,NASDAQ,False,common,nasdaqtrader
 AIB,AIB Data Centers Inc. Common Stock,A,False,common,nasdaqtrader
@@ -761,7 +755,6 @@ BATRK,"Atlanta Braves Holdings, Inc. - Series C Common Stock",NASDAQ,False,commo
 BAX,Baxter International Inc. Common Stock,N,False,common,nasdaqtrader
 BB,BlackBerry Limited Common Stock,N,False,common,nasdaqtrader
 BBAI,"BigBear.ai, Inc. Common Stock",N,False,common,nasdaqtrader
-BBAI-W,"BigBear.ai, Inc. Redeemable Warrants, each exercisable for one share of Common Stock at an exercise price of $11.50 per share",N,False,warrant,nasdaqtrader
 BBAR,Banco BBVA Argentina S.A. ADS,N,False,common,nasdaqtrader
 BBCI,Bradbury Capital Inc. - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 BBCIW,Bradbury Capital Inc. - Warrants,NASDAQ,False,warrant,nasdaqtrader
@@ -1302,7 +1295,6 @@ CCEL,"Cryo-Cell International, Inc. Common Stock",A,False,common,nasdaqtrader
 CCEP,Coca-Cola Europacific Partners plc - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 CCG,Cheche Group Inc. - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 CCGWW,Cheche Group Inc. - Warrant,NASDAQ,False,warrant,nasdaqtrader
-CCHH,CCH Holdings Ltd - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 CCI,Crown Castle Inc. Common Stock,N,False,common,nasdaqtrader
 CCID,Carlyle Credit Income Fund 7.375% Series D Term Preferred Shares due 2028,N,False,preferred,nasdaqtrader
 CCIF,Carlyle Credit Income Fund Shares of Beneficial Interest,N,False,common,nasdaqtrader
@@ -2156,7 +2148,7 @@ EGP,"EastGroup Properties, Inc. Common Stock",N,False,common,nasdaqtrader
 EGY,"VAALCO Energy, Inc.  Common Stock",N,False,common,nasdaqtrader
 EH,EHang Holdings Limited - ADS,NASDAQ,False,common,nasdaqtrader
 EHC,Encompass Health Corporation Common Stock,N,False,common,nasdaqtrader
-EHGO,Eshallgo Inc. - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
+EHGO,Eshallgo International Inc - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 EHI,Western Asset Global High Income Fund Inc Common Stock,N,False,common,nasdaqtrader
 EHLD,Euroholdings Ltd. - Common Stock,NASDAQ,False,common,nasdaqtrader
 EHTH,"eHealth, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
@@ -2414,6 +2406,7 @@ FBIZ,"First Business Financial Services, Inc. - Common Stock",NASDAQ,False,commo
 FBK,FB Financial Corporation Common Stock,N,False,common,nasdaqtrader
 FBLA,"FB Bancorp, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 FBLG,"FibroBiologics, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
+FBLLU,Football Manager SPAC Inc. - Units,NASDAQ,False,unit,nasdaqtrader
 FBNC,First Bancorp - Common Stock,NASDAQ,False,common,nasdaqtrader
 FBP,First BanCorp. New Common Stock,N,False,common,nasdaqtrader
 FBRT,"Franklin BSP Realty Trust, Inc. Common Stock",N,False,common,nasdaqtrader
@@ -2453,6 +2446,7 @@ FDMT,"4D Molecular Therapeutics, Inc. - Common Stock",NASDAQ,False,common,nasdaq
 FDS,FactSet Research Systems Inc. Common Stock,N,False,common,nasdaqtrader
 FDSB,"Fifth District Bancorp, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 FDUS,Fidus Investment Corporation - Closed End Fund,NASDAQ,False,common,nasdaqtrader
+FDVS,Foodverse Holding Limited - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 FDX,FedEx Corporation Common Stock,N,False,common,nasdaqtrader
 FDXF,"FedEx Freight Holding Company, Inc. Common Stock",N,False,common,nasdaqtrader
 FE,FirstEnergy Corp. Common Stock,N,False,common,nasdaqtrader
@@ -2943,8 +2937,6 @@ GPGI,"GPGI, Inc. Class A Common Stock",N,False,common,nasdaqtrader
 GPI,"Group 1 Automotive, Inc. Common Stock",N,False,common,nasdaqtrader
 GPJA,"Georgia Power Company Series 2017A 5.00% Junior Subordinated Notes due October 1, 2077",N,False,note,nasdaqtrader
 GPK,Graphic Packaging Holding Company,N,False,common,nasdaqtrader
-GPMT,Granite Point Mortgage Trust Inc. Common Stock,N,False,common,nasdaqtrader
-GPMT-PA,Granite Point Mortgage Trust Inc. 7.00% Series A Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock,N,False,preferred,nasdaqtrader
 GPN,Global Payments Inc. Common Stock,N,False,common,nasdaqtrader
 GPOR,Gulfport Energy Corporation Common Shares,N,False,common,nasdaqtrader
 GPRE,"Green Plains, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
@@ -3591,7 +3583,7 @@ JFIN,Jiayin Group Inc. - American Depositary Shares,NASDAQ,False,common,nasdaqtr
 JFR,Nuveen Floating Rate Income Fund Common Stock,N,False,common,nasdaqtrader
 JFU,9F Inc. - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
 JG,Aurora Mobile Limited - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
-JGH,Nuveen Global High Income Fund Common Shares of Beneficial Interest,N,False,common,nasdaqtrader
+JGH,Nuveen Global Credit Income Fund Common Shares of Beneficial Interest,N,False,common,nasdaqtrader
 JHI,John Hancock Investors Trust Common Stock,N,False,common,nasdaqtrader
 JHS,John Hancock Income Securities Trust Common Stock,N,False,common,nasdaqtrader
 JHX,James Hardie Industries plc. Ordinary Shares,N,False,common,nasdaqtrader
@@ -3659,9 +3651,6 @@ KBONW,Karbon Capital Partners Corp. - Warrant,NASDAQ,False,warrant,nasdaqtrader
 KBR,"KBR, Inc. Common Stock",N,False,common,nasdaqtrader
 KBSX,FST Corp. - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 KC,Kingsoft Cloud Holdings Limited - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
-KCA-U,"Kensington Capital Acquisition Corp. VI New Units, each consisting of one Class A Ordinary Share and three-quarters of one Class 2 Redeemable Warrant",N,False,warrant,nasdaqtrader
-KCAC-U,"Kensington Capital Acquisition Corp. VI Units, each consisting of one Class A ordinary share, one-quarter of one Class 1 redeemable warrant and three-quarters of one Class 2 redeemable warrant",N,False,warrant,nasdaqtrader
-KCAC-W,"Kensington Capital Acquisition Corp. VI Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",N,False,warrant,nasdaqtrader
 KCHV,Kochav Defense Acquisition Corp. - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 KCHVR,Kochav Defense Acquisition Corp. - Right,NASDAQ,False,right,nasdaqtrader
 KCHVU,Kochav Defense Acquisition Corp. - Units,NASDAQ,False,unit,nasdaqtrader
@@ -4458,7 +4447,6 @@ MYFW,"First Western Financial, Inc. - Common Stock",NASDAQ,False,common,nasdaqtr
 MYGN,"Myriad Genetics, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 MYI,"Blackrock MuniYield Quality Fund III, Inc Common Stock",N,False,common,nasdaqtrader
 MYN,"Blackrock MuniYield New York Quality Fund, Inc.Common Stock",N,False,common,nasdaqtrader
-MYND,"Mynd.ai, Inc. American Depositary Shares",A,False,common,nasdaqtrader
 MYO,Myomo Inc. Common Stock,A,False,common,nasdaqtrader
 MYPS,"PLAYSTUDIOS, Inc.  - Class A Common Stock",NASDAQ,False,common,nasdaqtrader
 MYRG,"MYR Group, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
@@ -4476,7 +4464,7 @@ NA,Nano Labs Ltd - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 NAAS,NaaS Technology Inc. - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
 NABL,"N-able, Inc. Common Stock",N,False,common,nasdaqtrader
 NAC,Nuveen California Quality Municipal Income Fund,N,False,common,nasdaqtrader
-NAD,Nuveen Quality Municipal Income Fund Common Stock,N,False,common,nasdaqtrader
+NAD,Nuveen Municipal Income Fund Shares of Beneficial Interest,N,False,common,nasdaqtrader
 NAGE,"Niagen Bioscience, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 NAII,"Natural Alternatives International, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 NAK,"Northern Dynasty Minerals, Ltd. Common Stock",A,False,common,nasdaqtrader
@@ -4544,7 +4532,7 @@ NDSN,Nordson Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
 NE,Noble Corporation plc A Ordinary Shares,N,False,common,nasdaqtrader
 NE-A,Noble Corporation plc Tranche 2 Warrants,N,False,warrant,nasdaqtrader
 NE-W,Noble Corporation plc Tranche 1 Warrants,N,False,warrant,nasdaqtrader
-NEA,Nuveen AMT-Free Quality Municipal Income Fund Common Shares of Beneficial Interest Par Value $.01,N,False,common,nasdaqtrader
+NEA,Nuveen AMT-Free Municipal Income Fund Common Shares of Beneficial Interest,N,False,common,nasdaqtrader
 NECB,"NorthEast Community Bancorp, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 NEE,"NextEra Energy, Inc. Common Stock",N,False,common,nasdaqtrader
 NEE-PN,"NextEra Energy Capital Holdings Inc. Series N Junior Subordinated Debentures due March 1, 2079",N,False,preferred,nasdaqtrader
@@ -4641,7 +4629,7 @@ NMCO,Nuveen Municipal Credit Opportunities Fund Common Shares,N,False,common,nas
 NMFC,New Mountain Finance Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
 NMFCZ,New Mountain Finance Corporation - 8.250% Notes due 2028,NASDAQ,False,note,nasdaqtrader
 NMG,Nouveau Monde Graphite Inc. Common Shares,N,False,common,nasdaqtrader
-NMI,"Nuveen Municipal Income Fund, Inc. Common Stock",N,False,common,nasdaqtrader
+NMI,"Nuveen Municipal High Income Fund, Inc. Common Stock",N,False,common,nasdaqtrader
 NMIH,NMI Holdings Inc - Common Stock,NASDAQ,False,common,nasdaqtrader
 NML,Neuberger Energy Infrastructure and Income Fund Inc. Common Stock,A,False,common,nasdaqtrader
 NMM,Navios Maritime Partners LP Common Units Representing Limited Partner Interests,N,False,common,nasdaqtrader
@@ -4688,7 +4676,7 @@ NPACU,New Providence Acquisition Corp. III - Units,NASDAQ,False,unit,nasdaqtrade
 NPACW,New Providence Acquisition Corp. III - Warrants,NASDAQ,False,warrant,nasdaqtrader
 NPB,"Northpointe Bancshares, Inc. Common Stock",N,False,common,nasdaqtrader
 NPCE,"Neuropace, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
-NPCT,Nuveen Core Plus Impact Fund Common Shares of Beneficial Interest,N,False,common,nasdaqtrader
+NPCT,Nuveen Credit and Impact Bond Fund Common Shares of Beneficial Interest,N,False,common,nasdaqtrader
 NPFD,Nuveen Variable Rate Preferred & Income Fund Common Shares,N,False,common,nasdaqtrader
 NPK,"National Presto Industries, Inc. Common Stock",N,False,common,nasdaqtrader
 NPKI,NPK International Inc. Common Stock,N,False,common,nasdaqtrader
@@ -4736,6 +4724,8 @@ NTCL,NETCLASS TECHNOLOGY INC - Class A Ordinary Shares,NASDAQ,False,common,nasda
 NTCT,"NetScout Systems, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 NTES,"NetEase, Inc. - American Depositary Shares, each representing 5 ordinary shares",NASDAQ,False,common,nasdaqtrader
 NTGR,"NETGEAR, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
+NTH,"Nth Cycle Holdings, Inc. Common Stock",N,False,common,nasdaqtrader
+NTH-W,"Nth Cycle Holdings, Inc. Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",N,False,warrant,nasdaqtrader
 NTHI,"NeOnc Technologies Holdings, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 NTIC,Northern Technologies International Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
 NTIP,"Network-1 Technologies, Inc. Common Stock",A,False,common,nasdaqtrader
@@ -4967,7 +4957,7 @@ OPP,"RiverNorth/DoubleLine Strategic Opportunity Fund, Inc. Common Stock",N,Fals
 OPP-PA,"RiverNorth/DoubleLine Strategic Opportunity Fund, Inc. 4.375% Series A Cumulative Preferred Stock",N,False,preferred,nasdaqtrader
 OPP-PB,"RiverNorth/DoubleLine Strategic Opportunity Fund, Inc. 4.75% Series B Cumulative Preferred Stock",N,False,preferred,nasdaqtrader
 OPP-PC,"RiverNorth/DoubleLine Strategic Opportunity Fund, Inc. 6.00% Series C Term Preferred Stock (Liquidation Preference $10.00 per share)",A,False,preferred,nasdaqtrader
-OPRA,Opera Limited - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
+OPRA,Opera Limited - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 OPRT,Oportun Financial Corporation - common stock,NASDAQ,False,common,nasdaqtrader
 OPRX,OptimizeRx Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
 OPTH,Optimi Health Corp. - Common Shares,NASDAQ,False,common,nasdaqtrader
@@ -5040,7 +5030,6 @@ OXLCL,Oxford Lane Capital Corp. - 6.75% Notes due 2031,NASDAQ,False,note,nasdaqt
 OXLCM,"Oxford Lane Capital Corp. - Preferred Stock Shares, 8.25% Series 2031",NASDAQ,False,preferred,nasdaqtrader
 OXLCN,Oxford Lane Capital Corp. - 7.125% Series 2029 Term Preferred Stock,NASDAQ,False,preferred,nasdaqtrader
 OXLCO,"Oxford Lane Capital Corp. - Preferred Stock Shares, 6.00% Series 2029",NASDAQ,False,preferred,nasdaqtrader
-OXLCZ,Oxford Lane Capital Corp. - 5.00% Notes due 2027,NASDAQ,False,note,nasdaqtrader
 OXM,"Oxford Industries, Inc. Common Stock",N,False,common,nasdaqtrader
 OXSQ,Oxford Square Capital Corp. - Closed End Fund,NASDAQ,False,common,nasdaqtrader
 OXSQG,Oxford Square Capital Corp. - 5.50% Notes due 2028,NASDAQ,False,note,nasdaqtrader
@@ -6078,7 +6067,6 @@ SIND,Sinda Ltd. Common Stock,N,False,common,nasdaqtrader
 SINT,"SiNtx Technologies, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 SION,"Sionna Therapeutics, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 SIRI,SiriusXM Holdings Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
-SITC,SITE Centers Corp. Common Stock,N,False,common,nasdaqtrader
 SITE,"SiteOne Landscape Supply, Inc. Common Stock",N,False,common,nasdaqtrader
 SITM,SiTime Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
 SJ,Scienjoy Holding Corporation - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
