@@ -2657,7 +2657,6 @@ FTH,"Faeth Therapeutics, Inc.  - Common Stock",NASDAQ,False,common,nasdaqtrader
 FTHA,Forefront Tech Holdings Acquisition Corp - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 FTHAU,Forefront Tech Holdings Acquisition Corp - Unit,NASDAQ,False,unit,nasdaqtrader
 FTHAW,Forefront Tech Holdings Acquisition Corp - Warrant,NASDAQ,False,warrant,nasdaqtrader
-FTHM,Fathom Holdings Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 FTHY,First Trust High Yield Opportunities 2027 Term Fund Common Stock,N,False,common,nasdaqtrader
 FTI,TechnipFMC plc Ordinary Share,N,False,common,nasdaqtrader
 FTK,"Flotek Industries, Inc. Common Stock",N,False,common,nasdaqtrader
@@ -6521,7 +6520,6 @@ TGE,The Generation Essentials Group Class A Ordinary Shares,N,False,common,nasda
 TGE-W,"The Generation Essentials Group Warrants, each whole warrant exercisable for one Class A Ordinary Share",A,False,warrant,nasdaqtrader
 TGEN,Tecogen Inc. Common Stock,A,False,common,nasdaqtrader
 TGHL,The GrowHub Limited - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
-TGL,Treasure Global Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 TGLS,Tecnoglass Holdings Inc. Common Stock,N,False,common,nasdaqtrader
 TGS,Transportadora de Gas del Sur SA TGS Common Stock,N,False,common,nasdaqtrader
 TGT,Target Corporation Common Stock,N,False,common,nasdaqtrader
@@ -6697,6 +6695,7 @@ TSAT,Telesat Corporation - Class A Common Shares and Class B Variable Voting Sha
 TSBK,"Timberland Bancorp, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 TSCO,Tractor Supply Company - Common Stock,NASDAQ,False,common,nasdaqtrader
 TSEM,Tower Semiconductor Ltd. - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
+TSGB,Treasure Global Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 TSHA,"Taysha Gene Therapies, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 TSI,"TCW Strategic Income Fund, Inc. Common Stock",N,False,common,nasdaqtrader
 TSLA,"Tesla, Inc.  - Common Stock",NASDAQ,False,common,nasdaqtrader
