@@ -265,6 +265,20 @@
   "reference_date": "2026-06-01",
   "fred_id": "RSAFS"
  },
+ "UNRATE@2026-11-01": {
+  "summary_zh": "2026年11月失業率維持在4.0%,較上月變動不大,失業人數約690萬人,與去年同期的4.5%及780萬人相比呈現下降。同月非農就業人數幾乎無變化(減少6,000人),所有主要產業就業情況也大致持平。",
+  "drivers": [
+   "失業人數(690萬)變動不大",
+   "短期失業(少於5週)減少253,000人",
+   "長期失業人數變動不大,占整體失業人口28.0%",
+   "非農就業人數幾乎無變化(-6,000)"
+  ],
+  "evidence": "Both the unemployment rate, at 4.0 percent, and the number of unemployed people, at 6.9 million, changed little in November.",
+  "source_url": "https://web.archive.org/web/2/https://www.bls.gov/news.release/empsit.nr0.htm",
+  "model": "claude-sonnet-5",
+  "reference_date": "2026-11-01",
+  "fred_id": "UNRATE"
+ },
  "UNRATE@2026-10-01": {
   "summary_zh": "2026年10月失業率為4.1%，變動不大，失業人數約為710萬人。失業率自3月以來一直維持在4.1%至4.3%的窄幅區間內。長期失業人數（失業27週以上）約為200萬人，也變動不大。",
   "drivers": [
@@ -321,6 +335,20 @@
   "reference_date": "2026-07-01",
   "fred_id": "UNRATE"
  },
+ "PAYEMS@2026-11-01": {
+  "summary_zh": "2026年11月非農就業人數幾乎持平，僅減少6,000人，失業率維持在4.0%變化不大。各主要產業就業幾乎都無明顯變化。先前9月與10月數據則被下修，合計較原先公布數字低了78,000人。",
+  "drivers": [
+   "醫療保健就業持續上升（+17,000）",
+   "製造業就業持續上升（+13,000）",
+   "運輸倉儲業小幅下降（-13,000），快遞與信差減少22,000個職位",
+   "零售業變化不大（-6,000），運動用品、嗜好、樂器及書籍零售業流失17,000個職位"
+  ],
+  "evidence": "Total nonfarm payroll employment was essentially unchanged in November (-6,000), and the unemployment rate changed little at 4.0 percent",
+  "source_url": "https://web.archive.org/web/2/https://www.bls.gov/news.release/empsit.nr0.htm",
+  "model": "claude-sonnet-5",
+  "reference_date": "2026-11-01",
+  "fred_id": "PAYEMS"
+ },
  "PAYEMS@2026-10-01": {
   "summary_zh": "2026年10月非農就業人數增加16.5萬人，高於過去12個月平均每月增加4.8萬人的水準。就業成長主要來自專業與商業服務業、醫療保健業，以及運輸與倉儲業。失業率維持在4.1%，變化不大。",
   "drivers": [
@@ -376,6 +404,15 @@
   "model": "claude-sonnet-5",
   "reference_date": "2026-07-01",
   "fred_id": "PAYEMS"
+ },
+ "CIVPART@2026-11-01": {
+  "summary_zh": "2026年11月勞動參與率為61.8%，與前月相比變動不大。文件指出，該比率自今年1月以來並無明顯淨變化，顯示整體勞動力參與狀況維持穩定。",
+  "drivers": [],
+  "evidence": "the labor force participation rate changed little at 61.8 percent, and the employment-population ratio was unchanged at 59.3 percent. Both measures have shown little net change since January.",
+  "source_url": "https://web.archive.org/web/2/https://www.bls.gov/news.release/empsit.nr0.htm",
+  "model": "claude-sonnet-5",
+  "reference_date": "2026-11-01",
+  "fred_id": "CIVPART"
  },
  "CIVPART@2026-10-01": {
   "summary_zh": "2026年10月勞動參與率為61.9%，相較前期變動不大，自今年1月以來這項指標都呈現小幅變動的狀態，文件未提供具體驅動該指標變化的原因。",
