@@ -179,3 +179,13 @@ as_of,rank,ticker,name,upside_pct,target_dispersion_pct,risk_tier
 2026-12-02,8,COIN,Coinbase,73.11,90.55,extreme
 2026-12-02,9,NOW,ServiceNow,72.84,125.26,extreme
 2026-12-02,10,WDC,Western Digital,72.7,103.93,extreme
+2026-12-09,1,SNDK,Sandisk,163.39,122.88,extreme
+2026-12-09,2,ORCL,Oracle Corporation,139.82,128.72,extreme
+2026-12-09,3,MU,Micron Technology,119.75,180.54,extreme
+2026-12-09,4,FLEX,Flex Ltd.,106.94,66.29,high
+2026-12-09,5,WDC,Western Digital,90.77,105.36,extreme
+2026-12-09,6,STX,Seagate Technology,89.94,109.44,extreme
+2026-12-09,7,LRCX,Lam Research,89.13,70.51,high
+2026-12-09,8,LITE,Lumentum,84.13,74.27,high
+2026-12-09,9,NVDA,Nvidia,82.19,101.02,extreme
+2026-12-09,10,COIN,Coinbase,81.66,108.79,extreme

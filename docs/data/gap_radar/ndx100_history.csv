@@ -169,3 +169,13 @@ as_of,rank,ticker,name,upside_pct,target_dispersion_pct,risk_tier
 2026-12-02,8,LRCX,Lam Research,78.24,67.97,moderate
 2026-12-02,9,LITE,Lumentum,73.73,74.53,moderate
 2026-12-02,10,ALNY,"Alnylam Pharmaceuticals, Inc.",72.55,80.7,moderate
+2026-12-09,1,MSTR,Strategy Inc,262.22,115.75,extreme
+2026-12-09,2,SNDK,Sandisk,163.39,122.88,extreme
+2026-12-09,3,CRWV,"CoreWeave, Inc.",147.44,206.26,extreme
+2026-12-09,4,NBIS,Nebius Group N.V.,144.9,130.62,extreme
+2026-12-09,5,MU,Micron Technology,119.75,180.54,extreme
+2026-12-09,6,WDC,Western Digital,90.77,105.36,high
+2026-12-09,7,STX,Seagate Technology,89.94,109.44,high
+2026-12-09,8,LRCX,Lam Research,89.13,70.51,moderate
+2026-12-09,9,SPCX,Space Exploration Technologies Corp,88.85,286.06,extreme
+2026-12-09,10,ALAB,"Astera Labs, Inc.",87.01,70.82,moderate
