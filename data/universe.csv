@@ -566,9 +566,6 @@ ASMB,"Assembly Biosciences, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrade
 ASML,ASML Holding N.V. - New York Registry Shares,NASDAQ,False,common,nasdaqtrader
 ASND,Ascendis Pharma A/S - Ordinary Share,NASDAQ,False,common,nasdaqtrader
 ASO,"Academy Sports and Outdoors, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
-ASPC,A SPAC III Acquisition Corp. - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
-ASPCR,A SPAC III Acquisition Corp. - Right,NASDAQ,False,right,nasdaqtrader
-ASPCU,A SPAC III Acquisition Corp. - Unit,NASDAQ,False,unit,nasdaqtrader
 ASPE,"Aspen Neuroscience, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 ASPI,ASP Isotopes Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 ASPN,"Aspen Aerogels, Inc. Common Stock",N,False,common,nasdaqtrader
@@ -968,7 +965,7 @@ BLLN,"BillionToOne, Inc. - Class A common stock",NASDAQ,False,common,nasdaqtrade
 BLMN,"Bloomin' Brands, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 BLND,"Blend Labs, Inc. Class A Common Stock",N,False,common,nasdaqtrader
 BLNE,"Beeline Holdings, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
-BLNK,Blink Charging Co. - Common Stock,NASDAQ,False,common,nasdaqtrader
+BLNK,Blink Energy Co. - Common Stock,NASDAQ,False,common,nasdaqtrader
 BLRK,Bluerock Acquisition Corp. - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 BLRKU,Bluerock Acquisition Corp. - Units,NASDAQ,False,unit,nasdaqtrader
 BLRKW,Bluerock Acquisition Corp. - Warrants,NASDAQ,False,warrant,nasdaqtrader
@@ -3547,7 +3544,6 @@ JAGX,"Jaguar Health, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 JAKK,"JAKKS Pacific, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 JAN,"Janus Living, Inc. Class A-1 Common Stock",N,False,common,nasdaqtrader
 JANX,"Janux Therapeutics, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
-JATT,JATT II Acquisition Corp - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 JAZZ,Jazz Pharmaceuticals plc - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 JBGS,JBG SMITH Properties Common Shares,N,False,common,nasdaqtrader
 JBHT,"J.B. Hunt Transport Services, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
@@ -3787,7 +3783,6 @@ KYNB,"Kyntra Bio, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 KYTX,"Kyverna Therapeutics, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 KZIA,Kazia Therapeutics Limited - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
 L,Loews Corporation Common Stock,N,False,common,nasdaqtrader
-LAB,Standard BioTools Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 LABT,Lakewood-Amedex Biotherapeutics Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 LAC,Lithium Americas Corp. Common Shares,N,False,common,nasdaqtrader
 LAD,"Lithia Motors, Inc. Common Stock",N,False,common,nasdaqtrader
@@ -5683,6 +5678,7 @@ RITM-PC,Rithm Capital Corp. 6.375% Series C Fixed-to-Floating Rate Cumulative Re
 RITM-PD,Rithm Capital Corp. 7.00% Fixed-Rate Reset Series D Cumulative Redeemable Preferred Stock,N,False,preferred,nasdaqtrader
 RITM-PE,Rithm Capital Corp. 8.75% Series E Fixed-Rate Cumulative Redeemable Preferred Stock,N,False,preferred,nasdaqtrader
 RITM-PF,Rithm Capital Corp. 8.750% Series F Fixed-Rate Reset Cumulative Redeemable Preferred Stock,N,False,preferred,nasdaqtrader
+RITR,Reitar Logtech Holdings Limited - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 RIV,"RiverNorth Opportunities Fund, Inc. Common Stock",N,False,common,nasdaqtrader
 RIV-PA,"RiverNorth Opportunities Fund, Inc. 6.00% Series A Perpetual Preferred Stock",N,False,preferred,nasdaqtrader
 RIVN,"Rivian Automotive, Inc. - Class A Common Stock",NASDAQ,False,common,nasdaqtrader
@@ -6650,6 +6646,7 @@ TRI,Thomson Reuters Corp - Common Shares,NASDAQ,False,common,nasdaqtrader
 TRIB,Trinity Biotech plc - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
 TRIN,Trinity Capital Inc. Common Stock,N,False,common,nasdaqtrader
 TRIP,"TripAdvisor, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
+TRLN,"Treeline Biosciences, Inc.  - Common Stock",NASDAQ,False,common,nasdaqtrader
 TRLV,Trulieve Cannabis Corp. Subordinate Voting Shares,N,False,common,nasdaqtrader
 TRMB,Trimble Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 TRMD,TORM plc - Class A Common Stock,NASDAQ,False,common,nasdaqtrader
