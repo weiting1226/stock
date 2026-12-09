@@ -1,40 +1,40 @@
 {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "mode": "shadow",
   "shadow_note": "影子運行：只記錄、不下單。慢閘門檻未經真實資料校準，快閘的危機型事件樣本 n=1。",
   "base_alloc": {
     "tqqq": 0.0,
-    "qqq": 0.0,
-    "sgov": 1.0,
+    "qqq": 1.0,
+    "sgov": 0.0,
     "source": {
-      "as_of": "2026-12-05",
-      "text": "100% SGOV"
+      "as_of": "2026-12-08",
+      "text": "100% QQQ"
     }
   },
   "out_alloc": {
     "tqqq": 0.0,
-    "qqq": 0.0,
-    "sgov": 1.0
+    "qqq": 0.75,
+    "sgov": 0.25
   },
-  "changed": false,
+  "changed": true,
   "equity_ceiling": 0.75,
   "tqqq_hard_cap": 0.5,
   "slow": {
     "gate": "CreditProxyGate",
     "regime": "WATCH",
-    "score": 45.67,
+    "score": 44.68,
     "equity_ceiling": 0.75,
     "detail": {
-      "beta": 0.4475,
+      "beta": 0.4469,
       "beta_source": "rolling",
-      "stress_level": 0.0274,
-      "chg250_pctile": 0.4,
-      "hyg_lqd_chg60": -0.01917,
-      "index_last": 110.61,
+      "stress_level": 0.0263,
+      "chg250_pctile": 1.2,
+      "hyg_lqd_chg60": -0.01803,
+      "index_last": 110.897,
       "components": {
-        "stress": 10.04,
-        "chg_pctile": 29.88,
-        "quality_dispersion": 5.75
+        "stress": 9.63,
+        "chg_pctile": 29.64,
+        "quality_dispersion": 5.41
       },
       "uncalibrated": true
     }
@@ -44,14 +44,14 @@
     "gated_veto": 0,
     "n_categories": 0,
     "curve_inverted": false,
-    "vix9d": 25.38,
-    "vix": 23.26,
-    "vix3m": 23.8,
+    "vix9d": 23.37,
+    "vix": 21.83,
+    "vix3m": 22.82,
     "detail": {
       "triggered": [],
       "missing": [],
-      "vvix_pctile": 75.6,
-      "hy_chg20_bp": 12.99999999999999,
+      "vvix_pctile": 64.4,
+      "hy_chg20_bp": 29.000000000000004,
       "threshold_shift": -0.0,
       "vvix_trigger": 80.0,
       "hy_trigger_bp": 75.0,
@@ -59,12 +59,12 @@
     }
   },
   "crowding": {
-    "score": 6.12,
+    "score": 7.39,
     "threshold_shift": -0.0,
     "detail": {
       "components": {
         "low_vol": 0.0,
-        "trailing_gain": 0.122
+        "trailing_gain": 0.148
       },
       "missing": [
         "cftc_jpy_net_short",
@@ -76,14 +76,14 @@
   },
   "state": {
     "active_veto": 0,
-    "clean_days": 7,
+    "clean_days": 8,
     "consec_inversion": 0
   },
   "state_meta": {
     "found": true,
-    "as_of": "2026-12-05",
-    "saved_at": "2026-12-05T02:58:35+00:00",
-    "staleness_days": 3
+    "as_of": "2026-12-08",
+    "saved_at": "2026-12-08T07:12:11+00:00",
+    "staleness_days": 1
   },
   "controller": {
     "raw_veto": 0,
@@ -468,18 +468,18 @@
   },
   "log_sources": {
     "backfill": 2513,
-    "live": 79
+    "live": 80
   },
   "calibration": {
     "n_obs": 616,
-    "beta": 0.4475,
-    "corr_level_dd_vs_oas": 0.8216,
-    "corr_change_60d": -0.9227,
+    "beta": 0.4469,
+    "corr_level_dd_vs_oas": 0.8236,
+    "corr_change_60d": -0.9239,
     "regime_agreement_rank": 0.4623,
     "regime_agreement_absolute": 0.2596,
     "regime_agreement": 0.4623,
-    "regime_agreement_expected": 0.5631,
-    "regime_agreement_shortfall": -0.1008,
+    "regime_agreement_expected": 0.565,
+    "regime_agreement_shortfall": -0.1027,
     "corr_needed_for_agreement_target": 0.928,
     "targets_are_mutually_consistent": false,
     "targets": {
@@ -499,7 +499,6 @@
   "problems": [],
   "history": {
     "dates": [
-      "2026-03-19",
       "2026-03-20",
       "2026-03-23",
       "2026-03-24",
@@ -678,11 +677,11 @@
       "2026-12-03",
       "2026-12-04",
       "2026-12-05",
-      "2026-12-08"
+      "2026-12-08",
+      "2026-12-09"
     ],
     "series": {
       "cp_score": [
-        32.205,
         36.048,
         33.414,
         34.822,
@@ -861,7 +860,8 @@
         40.938,
         40.981,
         43.926,
-        45.668
+        45.668,
+        44.679
       ],
       "state_active_veto": [
         1.0,
@@ -876,7 +876,6 @@
         1.0,
         1.0,
         1.0,
-        1.0,
         0.0,
         0.0,
         0.0,
@@ -1037,6 +1036,7 @@
         2.0,
         2.0,
         2.0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -1047,7 +1047,6 @@
       ],
       "fg_n_categories": [
         1.0,
-        1.0,
         2.0,
         2.0,
         1.0,
@@ -1219,6 +1218,7 @@
         2.0,
         2.0,
         2.0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -1228,7 +1228,6 @@
         0.0
       ],
       "out_w_tqqq": [
-        0.0,
         0.0,
         0.0,
         0.0,
@@ -1407,6 +1406,7 @@
         0.0,
         0.0,
         0.0,
+        0.0,
         0.0
       ],
       "base_w_tqqq": [
@@ -1423,7 +1423,6 @@
         0.0,
         0.0,
         0.0,
-        0.0,
         0.25,
         0.25,
         0.25,
@@ -1511,6 +1510,7 @@
         0.25,
         0.25,
         0.25,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -1592,7 +1592,6 @@
         0.0
       ],
       "cr_score": [
-        64.59,
         58.03,
         55.3,
         54.12,
@@ -1771,7 +1770,8 @@
         14.01,
         14.01,
         8.53,
-        6.12
+        6.12,
+        7.39
       ]
     }
   },
