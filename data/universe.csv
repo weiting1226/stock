@@ -436,6 +436,7 @@ ANTA,Antalpha Platform Holding Company - Class A Ordinary Shares,NASDAQ,False,co
 ANTX,"AN2 Therapeutics, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 ANVS,"Annovis Bio, Inc. Common Stock",N,False,common,nasdaqtrader
 AOD,abrdn Total Dynamic Dividend Fund Common Shares of Beneficial Interest,N,False,common,nasdaqtrader
+AOMC,American Ocean Minerals Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
 AOMD,"Angel Oak Mortgage REIT, Inc. 9.750% Senior Notes due 2030",N,False,note,nasdaqtrader
 AOMN,"Angel Oak Mortgage REIT, Inc. 9.500% Senior Notes due 2029",N,False,note,nasdaqtrader
 AOMR,"Angel Oak Mortgage REIT, Inc. Common Stock",N,False,common,nasdaqtrader
@@ -882,6 +883,8 @@ BGX,Blackstone Long Short Credit Income Fund Common Shares,N,False,common,nasdaq
 BGY,Blackrock Enhanced International Dividend Trust,N,False,common,nasdaqtrader
 BH,Biglari Holdings Inc. Class B Common Stock,N,False,common,nasdaqtrader
 BH-A,Biglari Holdings Inc. Class A Common Stock,N,False,common,nasdaqtrader
+BHAI,BHAV Acquisition Corp II - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
+BHAIR,BHAV Acquisition Corp II - Rights,NASDAQ,False,right,nasdaqtrader
 BHAIU,BHAV Acquisition Corp II - Units,NASDAQ,False,unit,nasdaqtrader
 BHAV,BHAV Acquisition Corp - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 BHAVR,BHAV Acquisition Corp - Rights,NASDAQ,False,right,nasdaqtrader
@@ -4454,6 +4457,7 @@ NA,Nano Labs Ltd - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 NAAS,NaaS Technology Inc. - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
 NABL,"N-able, Inc. Common Stock",N,False,common,nasdaqtrader
 NAC,Nuveen California Quality Municipal Income Fund,N,False,common,nasdaqtrader
+NACB,"National Capital Bancorp, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 NAD,Nuveen Municipal Income Fund Shares of Beneficial Interest,N,False,common,nasdaqtrader
 NAGE,"Niagen Bioscience, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 NAII,"Natural Alternatives International, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
@@ -4903,7 +4907,6 @@ OMC,Omnicom Group Inc. Common Stock,N,False,common,nasdaqtrader
 OMCL,"Omnicell, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 OMDA,"Omada Health, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 OMER,Omeros Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
-OMEX,"Odyssey Marine Exploration, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 OMF,"OneMain Holdings, Inc. Common Stock",N,False,common,nasdaqtrader
 OMSE,OMS Energy Technologies Inc. - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 OMSW,Ohmyswift Limited - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
@@ -5752,7 +5755,6 @@ RPAY,Repay Holdings Corporation - Class A Common Stock,NASDAQ,False,common,nasda
 RPC,"Ridgepost Capital, Inc. Class A Common Stock",N,False,common,nasdaqtrader
 RPD,"Rapid7, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 RPGL,Republic Power Group Limited - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
-RPID,"Rapid Micro Biosystems, Inc. - Class A Common Stock",NASDAQ,False,common,nasdaqtrader
 RPM,RPM International Inc. Common Stock,N,False,common,nasdaqtrader
 RPRX,Royalty Pharma plc - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 RPT,Rithm Property Trust Inc. Common stock,N,False,common,nasdaqtrader
@@ -6511,7 +6513,6 @@ TGB,Trekor Metals Limited Common Shares,A,False,common,nasdaqtrader
 TGE,The Generation Essentials Group Class A Ordinary Shares,N,False,common,nasdaqtrader
 TGE-W,"The Generation Essentials Group Warrants, each whole warrant exercisable for one Class A Ordinary Share",A,False,warrant,nasdaqtrader
 TGEN,Tecogen Inc. Common Stock,A,False,common,nasdaqtrader
-TGHL,The GrowHub Limited - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 TGLS,Tecnoglass Holdings Inc. Common Stock,N,False,common,nasdaqtrader
 TGS,Transportadora de Gas del Sur SA TGS Common Stock,N,False,common,nasdaqtrader
 TGT,Target Corporation Common Stock,N,False,common,nasdaqtrader
@@ -6565,6 +6566,7 @@ TLS,Telos Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
 TLSA,Tiziana Life Sciences Ltd - Common Shares,NASDAQ,False,common,nasdaqtrader
 TLSI,"TriSalus Life Sciences, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 TLSIW,"TriSalus Life Sciences, Inc. - Warrant",NASDAQ,False,warrant,nasdaqtrader
+TLWR,Talawar Tx Inc. - Common stock,NASDAQ,False,common,nasdaqtrader
 TLX,Telix Pharmaceuticals Limited - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
 TLYS,"Tilly's, Inc. Common Stock",N,False,common,nasdaqtrader
 TM,Toyota Motor Corporation Common Stock,N,False,common,nasdaqtrader
