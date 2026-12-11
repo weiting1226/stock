@@ -143,6 +143,17 @@
   "reference_date": "2026-06-01",
   "fred_id": "HOUST"
  },
+ "MORTGAGE30US@2026-12-10": {
+  "summary_zh": "截至2026年12月10日,30年期固定利率房貸平均為7.23%,較前一週的7.21%略為上升,較去年同期的6.22%則明顯走高。這已是連續第四週利率維持在狹幅區間內波動。文件指出市場仍在持續消化近期公布的經濟數據。",
+  "drivers": [
+   "markets continue to digest incoming economic data"
+  ],
+  "evidence": "For the fourth week in a row, mortgage rates remain in a narrow range as markets continue to digest incoming economic data.",
+  "source_url": "https://www.freddiemac.com/pmms",
+  "model": "claude-sonnet-5",
+  "reference_date": "2026-12-10",
+  "fred_id": "MORTGAGE30US"
+ },
  "MORTGAGE30US@2026-12-03": {
   "summary_zh": "截至2026年12月3日，30年期固定房貸利率平均為7.21%，與前一週持平。文件指出近幾週房貸利率維持在狹幅區間內波動，為借款人帶來一定穩定性，並帶動過去兩週購屋貸款申請活動增加。相比一年前同期的6.19%，目前利率仍處於較高水準。",
   "drivers": [
@@ -200,19 +211,6 @@
   "source_url": "https://www.freddiemac.com/pmms",
   "model": "claude-sonnet-5",
   "reference_date": "2026-11-05",
-  "fred_id": "MORTGAGE30US"
- },
- "MORTGAGE30US@2026-10-29": {
-  "summary_zh": "截至2026年10月29日,30年期固定房貸利率平均為7.24%,較前一週的7.32%下降,為本月最低水準。文件指出此次下降略微提升了潛在購屋者的購買力。去年同期該利率為6.17%。",
-  "drivers": [
-   "較前一週下降(從7.32%降至7.24%)",
-   "達本月最低水準",
-   "略微提升購屋者購買力"
-  ],
-  "evidence": "The average 30-year fixed-rate mortgage declined again this week, reaching its lowest level this month and modestly boosting purchasing power for prospective buyers.",
-  "source_url": "https://www.freddiemac.com/pmms",
-  "model": "claude-sonnet-5",
-  "reference_date": "2026-10-29",
   "fred_id": "MORTGAGE30US"
  },
  "RSAFS@2026-10-01": {
@@ -517,6 +515,20 @@
   "reference_date": "2026-06-01",
   "fred_id": "JTSJOL"
  },
+ "CPILFESL@2026-11-01": {
+  "summary_zh": "2026年11月核心CPI（不含食物與能源）季調後月增0.2%，較前三個月連續上漲0.3%的速度略為趨緩。核心CPI在過去12個月上漲2.9%。主要推升項目包括居住、家庭用品與運營、汽車保險、通訊及個人護理，而二手車與卡車及服飾指數則下跌，抵銷部分漲幅。",
+  "drivers": [
+   "shelter index rose 0.4 percent",
+   "household furnishings and operations increased 0.7 percent",
+   "motor vehicle insurance index rose 0.8 percent",
+   "used cars and trucks declined 1.6 percent"
+  ],
+  "evidence": "The index for all items less food and energy rose 0.2 percent in November after rising 0.3 percent in each of the 3 preceding months.",
+  "source_url": "https://web.archive.org/web/2/https://www.bls.gov/news.release/cpi.nr0.htm",
+  "model": "claude-sonnet-5",
+  "reference_date": "2026-11-01",
+  "fred_id": "CPILFESL"
+ },
  "CPILFESL@2026-10-01": {
   "summary_zh": "核心CPI（不含食物與能源）在10月上漲0.3%，與9月及8月的漲幅相同。推升項目包括休閒、醫療保健、汽車保險、家庭用品及服務、教育等，而二手車與通訊指數則下降。",
   "drivers": [
@@ -628,6 +640,20 @@
   "model": "claude-sonnet-5",
   "reference_date": "2026-07-01",
   "fred_id": "FEDFUNDS"
+ },
+ "CPIAUCSL@2026-11-01": {
+  "summary_zh": "2026年11月CPI季調後較上月下降0.1%，但不含季調之12個月年增率為3.7%。能源指數因汽油價格大跌8.6%而下滑4.6%，抵銷了食品與核心物價的上漲；核心物價(不含食品與能源)月增0.2%，其中住房指數上漲0.4%。",
+  "drivers": [
+   "汽油價格下跌8.6%",
+   "能源指數下降4.6%",
+   "食品指數上漲0.5%",
+   "住房指數上漲0.4%"
+  ],
+  "evidence": "The all items index rose 3.7 percent for the 12 months ending November.",
+  "source_url": "https://web.archive.org/web/2/https://www.bls.gov/news.release/cpi.nr0.htm",
+  "model": "claude-sonnet-5",
+  "reference_date": "2026-11-01",
+  "fred_id": "CPIAUCSL"
  },
  "CPIAUCSL@2026-10-01": {
   "summary_zh": "2026年10月CPI-U季調後較前月上升0.4%,低於9月的0.6%漲幅。住房指數上漲0.3%,貢獻超過三成的整體漲幅;食品指數上漲0.5%;能源指數上漲0.7%。核心CPI(扣除食品與能源)連續第三個月上漲0.3%。",
