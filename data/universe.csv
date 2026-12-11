@@ -304,9 +304,6 @@ ALGS,"Aligos Therapeutics, Inc. - Common stock",NASDAQ,False,common,nasdaqtrader
 ALGT,Allegiant Travel Company - Common Stock,NASDAQ,False,common,nasdaqtrader
 ALH,Alliance Laundry Holdings Inc. Common Stock,N,False,common,nasdaqtrader
 ALHC,"Alignment Healthcare, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
-ALIS,Calisa Acquisition Corp - Ordinary shares,NASDAQ,False,common,nasdaqtrader
-ALISR,Calisa Acquisition Corp - Right,NASDAQ,False,right,nasdaqtrader
-ALISU,Calisa Acquisition Corp - Units,NASDAQ,False,unit,nasdaqtrader
 ALIT,"Alight, Inc. Class A Common Stock",N,False,common,nasdaqtrader
 ALK,"Alaska Air Group, Inc. Common Stock",N,False,common,nasdaqtrader
 ALKS,Alkermes plc - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
@@ -1149,7 +1146,6 @@ BULL,Webull Corporation - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrad
 BULLW,Webull Corporation - Warrants,NASDAQ,False,warrant,nasdaqtrader
 BUR,Burford Capital Limited Ordinary Shares,N,False,common,nasdaqtrader
 BURL,"Burlington Stores, Inc. Common Stock",N,False,common,nasdaqtrader
-BURU,"Nuburu, Inc. Common Stock",A,False,common,nasdaqtrader
 BUSE,First Busey Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
 BUSEP,"First Busey Corporation - Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.25% Fixed-Rate Series B Non-Cumulative Perpetual Preferred Stock, $0.001 par value",NASDAQ,False,preferred,nasdaqtrader
 BUUU,BUUU Group Limited - Class A Ordinary Share,NASDAQ,False,common,nasdaqtrader
@@ -2019,7 +2015,6 @@ DSU,"Blackrock Debt Strategies Fund, Inc. Common Stock",N,False,common,nasdaqtra
 DSWL,"Deswell Industries, Inc. - Common Shares",NASDAQ,False,common,nasdaqtrader
 DSX,Diana Shipping inc. common stock,N,False,common,nasdaqtrader
 DSX-PB,Diana Shipping Inc. Perpetual Preferred Shares Series B (Marshall Islands),N,False,preferred,nasdaqtrader
-DSX-W,Diana Shipping inc. Warrants,N,False,warrant,nasdaqtrader
 DSY,Big Tree Cloud Holdings Limited - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 DSYWW,Big Tree Cloud Holdings Limited - Warrants,NASDAQ,False,warrant,nasdaqtrader
 DT,"Dynatrace, Inc. Common Stock",N,False,common,nasdaqtrader
@@ -3024,6 +3019,7 @@ GUT,Gabelli Utility Trust (The) Common Stock,N,False,common,nasdaqtrader
 GUT-PC,Gabelli Utility Trust (The) 5.375% Series C Cumulative Preferred Shares,N,False,preferred,nasdaqtrader
 GUTS,"Fractyl Health, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 GVA,Granite Construction Incorporated Common Stock,N,False,common,nasdaqtrader
+GVAI,Goodvision AI Holding Limited - Class A Ordinary shares,NASDAQ,False,common,nasdaqtrader
 GVH,Globavend Holdings Limited - Ord Shares,NASDAQ,False,common,nasdaqtrader
 GWAV,"Greenwave Technology Solutions, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 GWRE,"Guidewire Software, Inc. Common Stock",N,False,common,nasdaqtrader
@@ -3132,7 +3128,6 @@ HIX,Western Asset High Income Fund II Inc. Common Stock,N,False,common,nasdaqtra
 HKD,AMTD Digital Inc. American Depositary Shares (every five of which represent two Class A Ordinary Shares),N,False,common,nasdaqtrader
 HKPD,"Cellyan Biotechnology Co., Ltd  - Class A Ordinary Shares",NASDAQ,False,common,nasdaqtrader
 HL,Hecla Mining Company Common Stock,N,False,common,nasdaqtrader
-HL-PB,Hecla Mining Company Preferred Stock,N,False,preferred,nasdaqtrader
 HLF,Herbalife Ltd. Common Shares,N,False,common,nasdaqtrader
 HLI,"Houlihan Lokey, Inc. Class A Common Stock",N,False,common,nasdaqtrader
 HLIO,"Helios Technologies, Inc. Common Stock",N,False,common,nasdaqtrader
@@ -3441,7 +3436,6 @@ INTT,inTest Corporation Common Stock,A,False,common,nasdaqtrader
 INTU,Intuit Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 INTZ,Intrusion Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 INUV,"Inuvo, Inc.",A,False,common,nasdaqtrader
-INV,"Innventure, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 INVA,"Innoviva, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 INVE,"INVE Technologies, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 INVH,Invitation Homes Inc. Common Stock,N,False,common,nasdaqtrader
@@ -5602,7 +5596,6 @@ RECT,Rectitude Holdings Ltd - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 REED,"Reed's, Inc. Common Stock",A,False,common,nasdaqtrader
 REF,Reformation Inc. Common Stock,N,False,common,nasdaqtrader
 REFI,"Chicago Atlantic Real Estate Finance, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
-REFR,Research Frontiers Incorporated - Common Stock,NASDAQ,False,common,nasdaqtrader
 REG,Regency Centers Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
 REGCO,Regency Centers Corporation - 5.875% Series B Cumulative Redeemable Preferred Stock,NASDAQ,False,preferred,nasdaqtrader
 REGCP,Regency Centers Corporation - 6.25% Series A Cumulative Redeemable Preferred Stock,NASDAQ,False,preferred,nasdaqtrader
@@ -5820,7 +5813,7 @@ RYAAY,"Ryanair Holdings plc - American Depositary Shares, each representing five
 RYAM,Rayonier Advanced Materials Inc. Common Stock,N,False,common,nasdaqtrader
 RYAN,"Ryan Specialty Holdings, Inc. Class A Common Stock",N,False,common,nasdaqtrader
 RYDE,Ryde Group Ltd. Class A Ordinary Shares,A,False,common,nasdaqtrader
-RYET,Ruanyun Edai Technology Inc. - Ordinary shares,NASDAQ,False,common,nasdaqtrader
+RYET,Ruanyun Edai Technology Inc. - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 RYM,"RYTHM, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 RYN,Rayonier Inc. REIT Common Stock,N,False,common,nasdaqtrader
 RYOJ,"rYojbaba Co., Ltd. - Common Shares",NASDAQ,False,common,nasdaqtrader
