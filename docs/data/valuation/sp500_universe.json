@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-12",
   "constituents": [
     {
       "ticker": "MMM",
@@ -42,12 +42,6 @@
       "name": "Advanced Micro Devices",
       "sector": "Information Technology",
       "sub_industry": "Semiconductors"
-    },
-    {
-      "ticker": "AES",
-      "name": "AES Corporation",
-      "sector": "Utilities",
-      "sub_industry": "Independent Power Producers & Energy Traders"
     },
     {
       "ticker": "AFL",
@@ -372,12 +366,6 @@
       "name": "Best Buy",
       "sector": "Consumer Discretionary",
       "sub_industry": "Computer & Electronics Retail"
-    },
-    {
-      "ticker": "TECH",
-      "name": "Bio-Techne",
-      "sector": "Health Care",
-      "sub_industry": "Life Sciences Tools & Services"
     },
     {
       "ticker": "BIIB",
@@ -2366,6 +2354,12 @@
       "sub_industry": "Investment Banking & Brokerage"
     },
     {
+      "ticker": "RKT",
+      "name": "Rocket Companies",
+      "sector": "Financials",
+      "sub_industry": "Commercial & Residential Mortgage Finance"
+    },
+    {
       "ticker": "ROK",
       "name": "Rockwell Automation",
       "sector": "Industrials",
@@ -2448,6 +2442,12 @@
       "name": "ServiceNow",
       "sector": "Information Technology",
       "sub_industry": "Systems Software"
+    },
+    {
+      "ticker": "SN",
+      "name": "SharkNinja",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Household Appliances"
     },
     {
       "ticker": "SHW",
