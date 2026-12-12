@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "mode": "shadow",
   "shadow_note": "影子運行：只記錄、不下單。慢閘門檻未經真實資料校準，快閘的危機型事件樣本 n=1。",
   "base_alloc": {
@@ -7,7 +7,7 @@
     "qqq": 1.0,
     "sgov": 0.0,
     "source": {
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "text": "100% QQQ"
     }
   },
@@ -22,39 +22,36 @@
   "slow": {
     "gate": "CreditProxyGate",
     "regime": "WATCH",
-    "score": 47.33,
+    "score": 45.35,
     "equity_ceiling": 0.75,
     "detail": {
-      "beta": 0.4264,
+      "beta": 0.4268,
       "beta_source": "rolling",
-      "stress_level": 0.0291,
-      "chg250_pctile": 0.4,
-      "hyg_lqd_chg60": -0.0226,
-      "index_last": 110.72,
+      "stress_level": 0.0279,
+      "chg250_pctile": 0.8,
+      "hyg_lqd_chg60": -0.01789,
+      "index_last": 110.753,
       "components": {
-        "stress": 10.67,
-        "chg_pctile": 29.88,
-        "quality_dispersion": 6.78
+        "stress": 10.22,
+        "chg_pctile": 29.76,
+        "quality_dispersion": 5.37
       },
       "uncalibrated": true
     }
   },
   "fast": {
-    "raw_veto": 2,
-    "gated_veto": 1,
-    "n_categories": 2,
-    "curve_inverted": true,
-    "vix9d": 28.34,
-    "vix": 26.07,
-    "vix3m": 25.83,
+    "raw_veto": 0,
+    "gated_veto": 0,
+    "n_categories": 0,
+    "curve_inverted": false,
+    "vix9d": 23.29,
+    "vix": 23.25,
+    "vix3m": 24.22,
     "detail": {
-      "triggered": [
-        "term_structure",
-        "vol_of_vol"
-      ],
+      "triggered": [],
       "missing": [],
-      "vvix_pctile": 88.0,
-      "hy_chg20_bp": 35.00000000000001,
+      "vvix_pctile": 75.6,
+      "hy_chg20_bp": 55.99999999999996,
       "threshold_shift": -0.0,
       "vvix_trigger": 80.0,
       "hy_trigger_bp": 75.0,
@@ -62,12 +59,12 @@
     }
   },
   "crowding": {
-    "score": 2.66,
+    "score": 8.14,
     "threshold_shift": -0.0,
     "detail": {
       "components": {
         "low_vol": 0.0,
-        "trailing_gain": 0.053
+        "trailing_gain": 0.163
       },
       "missing": [
         "cftc_jpy_net_short",
@@ -78,26 +75,24 @@
     }
   },
   "state": {
-    "active_veto": 1,
-    "clean_days": 0,
-    "consec_inversion": 1
+    "active_veto": 0,
+    "clean_days": 1,
+    "consec_inversion": 0
   },
   "state_meta": {
     "found": true,
-    "as_of": "2026-12-10",
-    "saved_at": "2026-12-10T09:51:19+00:00",
+    "as_of": "2026-12-11",
+    "saved_at": "2026-12-11T11:00:06+00:00",
     "staleness_days": 1
   },
   "controller": {
-    "raw_veto": 2,
-    "gated_veto": 1,
-    "effective_categories": [
-      "vol_of_vol"
-    ],
+    "raw_veto": 0,
+    "gated_veto": 0,
+    "effective_categories": [],
     "persist_days": 4,
     "reentry_clean_days": 0,
     "slow_ceiling": 0.75,
-    "veto_ceiling": 0.75,
+    "veto_ceiling": 1.0,
     "tqqq_hard_cap": 0.5
   },
   "ev": {
@@ -164,19 +159,11 @@
     }
   ],
   "whipsaw": {
-    "episodes": 147,
-    "mean_tqqq_minus_qqq": 0.00607,
-    "mean_whipsaw_cost": 0.00607,
+    "episodes": 148,
+    "mean_tqqq_minus_qqq": 0.00618,
+    "mean_whipsaw_cost": 0.00618,
     "direction_note": "正值＝否決期間 TQQQ 跑贏，但你沒持有，那是成本；負值＝閘門確實避開了下跌",
     "detail": [
-      {
-        "from": "2026-01-30",
-        "to": "2026-02-02",
-        "days": 1,
-        "tqqq_ret": 0.02037,
-        "qqq_ret": 0.00687,
-        "tqqq_minus_qqq": 0.0135
-      },
       {
         "from": "2026-02-04",
         "to": "2026-02-06",
@@ -248,6 +235,14 @@
         "tqqq_ret": -0.07882,
         "qqq_ret": -0.01626,
         "tqqq_minus_qqq": -0.06256
+      },
+      {
+        "from": "2026-12-11",
+        "to": "2026-12-12",
+        "days": 1,
+        "tqqq_ret": 0.0347,
+        "qqq_ret": 0.0126,
+        "tqqq_minus_qqq": 0.0221
       }
     ]
   },
@@ -473,18 +468,18 @@
   },
   "log_sources": {
     "backfill": 2513,
-    "live": 82
+    "live": 83
   },
   "calibration": {
     "n_obs": 618,
-    "beta": 0.4264,
-    "corr_level_dd_vs_oas": 0.8217,
-    "corr_change_60d": -0.9237,
-    "regime_agreement_rank": 0.4674,
+    "beta": 0.4268,
+    "corr_level_dd_vs_oas": 0.8245,
+    "corr_change_60d": -0.925,
+    "regime_agreement_rank": 0.4691,
     "regime_agreement_absolute": 0.2588,
-    "regime_agreement": 0.4674,
-    "regime_agreement_expected": 0.5632,
-    "regime_agreement_shortfall": -0.0958,
+    "regime_agreement": 0.4691,
+    "regime_agreement_expected": 0.5658,
+    "regime_agreement_shortfall": -0.0967,
     "corr_needed_for_agreement_target": 0.928,
     "targets_are_mutually_consistent": false,
     "targets": {
@@ -504,7 +499,6 @@
   "problems": [],
   "history": {
     "dates": [
-      "2026-03-24",
       "2026-03-25",
       "2026-03-26",
       "2026-03-27",
@@ -683,11 +677,11 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-12"
     ],
     "series": {
       "cp_score": [
-        34.822,
         32.34,
         34.819,
         35.091,
@@ -866,7 +860,8 @@
         45.668,
         44.679,
         43.631,
-        47.331
+        47.331,
+        45.35
       ],
       "state_active_veto": [
         1.0,
@@ -878,7 +873,6 @@
         1.0,
         1.0,
         1.0,
-        1.0,
         0.0,
         0.0,
         0.0,
@@ -1048,10 +1042,10 @@
         0.0,
         0.0,
         0.0,
-        1.0
+        1.0,
+        0.0
       ],
       "fg_n_categories": [
-        2.0,
         1.0,
         1.0,
         1.0,
@@ -1230,10 +1224,10 @@
         0.0,
         0.0,
         0.0,
-        2.0
+        2.0,
+        0.0
       ],
       "out_w_tqqq": [
-        0.0,
         0.0,
         0.0,
         0.0,
@@ -1412,6 +1406,7 @@
         0.0,
         0.0,
         0.0,
+        0.0,
         0.0
       ],
       "base_w_tqqq": [
@@ -1425,7 +1420,6 @@
         0.0,
         0.0,
         0.0,
-        0.0,
         0.25,
         0.25,
         0.25,
@@ -1513,6 +1507,7 @@
         0.25,
         0.25,
         0.25,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -1597,7 +1592,6 @@
         0.0
       ],
       "cr_score": [
-        54.12,
         61.47,
         53.64,
         52.23,
@@ -1776,7 +1770,8 @@
         6.12,
         7.39,
         7.74,
-        2.66
+        2.66,
+        8.14
       ]
     }
   },
