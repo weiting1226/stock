@@ -25,6 +25,7 @@ AAP,Advance Auto Parts Inc.,N,False,common,nasdaqtrader
 AAPG,Ascentage Pharma Group International - American Depository Shares,NASDAQ,False,common,nasdaqtrader
 AAPL,Apple Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 AARD,"Aardvark Therapeutics, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
+AASE,Agassi Sports Entertainment Corp. - Common stock,NASDAQ,False,common,nasdaqtrader
 AAT,"American Assets Trust, Inc. Common Stock",N,False,common,nasdaqtrader
 AAUC,Allied Gold Corporation Common Shares,N,False,common,nasdaqtrader
 AB,AllianceBernstein Holding L.P.  Units,N,False,common,nasdaqtrader
@@ -660,6 +661,7 @@ AVNW,"Aviat Networks, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 AVO,"Mission Produce, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 AVPT,"AvePoint, Inc. - Class A Common Stock",NASDAQ,False,common,nasdaqtrader
 AVR,Anteris Technologies Global Corp. - Common Stock,NASDAQ,False,common,nasdaqtrader
+AVRX,"Avere Therapeutics, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 AVT,"Avnet, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 AVTR,"Avantor, Inc. Common Stock",N,False,common,nasdaqtrader
 AVTX,"Avalo Therapeutics, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
@@ -2397,7 +2399,9 @@ FBIZ,"First Business Financial Services, Inc. - Common Stock",NASDAQ,False,commo
 FBK,FB Financial Corporation Common Stock,N,False,common,nasdaqtrader
 FBLA,"FB Bancorp, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 FBLG,"FibroBiologics, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
+FBLL,Football Manager SPAC Inc. - Class A ordinary shares,NASDAQ,False,common,nasdaqtrader
 FBLLU,Football Manager SPAC Inc. - Units,NASDAQ,False,unit,nasdaqtrader
+FBLLW,Football Manager SPAC Inc. - Warrants,NASDAQ,False,warrant,nasdaqtrader
 FBNC,First Bancorp - Common Stock,NASDAQ,False,common,nasdaqtrader
 FBP,First BanCorp. New Common Stock,N,False,common,nasdaqtrader
 FBRT,"Franklin BSP Realty Trust, Inc. Common Stock",N,False,common,nasdaqtrader
@@ -2556,6 +2560,7 @@ FMC,FMC Corporation Common Stock,N,False,common,nasdaqtrader
 FMFC,Kandal M Venture Limited - Class A ordinary Shares,NASDAQ,False,common,nasdaqtrader
 FMN,Federated Hermes Premier Municipal Income Fund,N,False,common,nasdaqtrader
 FMNB,Farmers National Banc Corp. - Common Stock,NASDAQ,False,common,nasdaqtrader
+FMND,Formind Group Inc. - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 FMS,Fresenius Medical Care AG American Depositary Shares (Each representing 1/2 of an Ordinary Share),N,False,common,nasdaqtrader
 FMST,Foremost Clean Energy Ltd. - Common Shares,NASDAQ,False,common,nasdaqtrader
 FMSTW,Foremost Clean Energy Ltd. - Warrant,NASDAQ,False,warrant,nasdaqtrader
@@ -4797,7 +4802,6 @@ NXPL,NextPlat Corp - Common Stock,NASDAQ,False,common,nasdaqtrader
 NXRT,"NexPoint Residential Trust, Inc. Common Stock",N,False,common,nasdaqtrader
 NXST,"Nexstar Media Group, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 NXT,Nextpower Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
-NXTC,"NextCure, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 NXTS,Nexentis Technologies Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 NXTT,Next Technology Holding Inc. - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 NYAX,Nayax Ltd. - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
@@ -5813,7 +5817,6 @@ RYAAY,"Ryanair Holdings plc - American Depositary Shares, each representing five
 RYAM,Rayonier Advanced Materials Inc. Common Stock,N,False,common,nasdaqtrader
 RYAN,"Ryan Specialty Holdings, Inc. Class A Common Stock",N,False,common,nasdaqtrader
 RYDE,Ryde Group Ltd. Class A Ordinary Shares,A,False,common,nasdaqtrader
-RYET,Ruanyun Edai Technology Inc. - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 RYM,"RYTHM, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 RYN,Rayonier Inc. REIT Common Stock,N,False,common,nasdaqtrader
 RYOJ,"rYojbaba Co., Ltd. - Common Shares",NASDAQ,False,common,nasdaqtrader
@@ -6573,7 +6576,6 @@ TMO,Thermo Fisher Scientific Inc Common Stock,N,False,common,nasdaqtrader
 TMP,Tompkins Financial Corporation Common Stock,A,False,common,nasdaqtrader
 TMQ,Trilogy Metals Inc. Common Stock,A,False,common,nasdaqtrader
 TMS,Teamshares Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
-TMSWW,Teamshares Inc. - Warrants,NASDAQ,False,warrant,nasdaqtrader
 TMTS,Spartacus Acquisition Corp. II - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 TMTSU,Spartacus Acquisition Corp. II - Unit,NASDAQ,False,unit,nasdaqtrader
 TMTSW,Spartacus Acquisition Corp. II - Warrants,NASDAQ,False,warrant,nasdaqtrader
