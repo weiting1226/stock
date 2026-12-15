@@ -1997,7 +1997,6 @@ DRH,Diamondrock Hospitality Company - Common Stock,NASDAQ,False,common,nasdaqtra
 DRI,"Darden Restaurants, Inc. Common Stock",N,False,common,nasdaqtrader
 DRIO,DarioHealth Corp. - Common Stock,NASDAQ,False,common,nasdaqtrader
 DRK,DarkHorse Technologies Inc. - Common Shares,NASDAQ,False,common,nasdaqtrader
-DRMA,"Dermata Therapeutics, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 DRS,"Leonardo DRS, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 DRTS,Alpha Tau Medical Ltd. - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 DRTSW,Alpha Tau Medical Ltd. - Warrant,NASDAQ,False,warrant,nasdaqtrader
@@ -2670,7 +2669,6 @@ FUBO,FuboTV Inc. Class A Common Stock,N,False,common,nasdaqtrader
 FUFU,BitFuFu Inc. - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 FUFUW,BitFuFu Inc. - Warrant,NASDAQ,False,warrant,nasdaqtrader
 FUL,H. B. Fuller Company Common Stock,N,False,common,nasdaqtrader
-FULC,"Fulcrum Therapeutics, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 FULT,Fulton Financial Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
 FULTP,"Fulton Financial Corporation - Depositary Shares Each Representing a 1/40th Interest in a Share of Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series A",NASDAQ,False,preferred,nasdaqtrader
 FUN,Six Flags Entertainment Corporation Common Stock New,N,False,common,nasdaqtrader
@@ -3538,9 +3536,6 @@ IZEA,"IZEA Worldwide, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 IZM,ICZOOM Group Inc. - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 J,Jacobs Solutions Inc. Common Stock,N,False,common,nasdaqtrader
 JACK,Jack In The Box Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
-JACS,Jackson Acquisition Company II Class A Ordinary Shares,N,False,common,nasdaqtrader
-JACS-R,"Jackson Acquisition Company II Rights, each right to acquire one-tenth (1/10) of one Class A ordinary share",N,False,right,nasdaqtrader
-JACS-U,"Jackson Acquisition Company II Units, each consisting of one Class A ordinary share and one right to acquire one-tenth (1/10) of one Class A ordinary share",N,False,unit,nasdaqtrader
 JAGU,Jaguar Uranium Corp. Class A Common Shares,A,False,common,nasdaqtrader
 JAGX,"Jaguar Health, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 JAKK,"JAKKS Pacific, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
@@ -3659,7 +3654,6 @@ KEP,Korea Electric Power Corporation Common Stock,N,False,common,nasdaqtrader
 KEQU,Kewaunee Scientific Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
 KEX,Kirby Corporation Common Stock,N,False,common,nasdaqtrader
 KEY,KeyCorp Common Stock,N,False,common,nasdaqtrader
-KEY-PI,"KeyCorp Depositary Shares Each Representing a 1/40th Ownership Interest in a Share of Fixed-to-Floating Rate Perpetual Non-Cumulative Preferred Stock, Series E",N,False,preferred,nasdaqtrader
 KEY-PJ,"KeyCorp Depositary Shares each representing a 1/40th ownership interest in a share of Fixed Rate Perpetual Non-Cumulative Preferred Stock, Series F",N,False,preferred,nasdaqtrader
 KEY-PK,"KeyCorp Depositary Shares, each representing a 1/40th ownership interest in a share of Fixed Rate Perpetual Non-Cumulative Preferred Stock, Series G",N,False,preferred,nasdaqtrader
 KEY-PL,"KeyCorp Depositary Shares each representing a 1/40th ownership interest in a share of Fixed Rate Perpetual Non-Cumulative Preferred Stock, Series H",N,False,preferred,nasdaqtrader
@@ -4871,7 +4865,6 @@ OGEN,Oragenics Inc. Common Stock,A,False,common,nasdaqtrader
 OGG,Osisko Gold Group Inc. Common Shares,N,False,common,nasdaqtrader
 OGGWZ,Osisko Gold Group Inc. - Warrant,NASDAQ,False,warrant,nasdaqtrader
 OGI,Organigram Global Inc. - Common Shares,NASDAQ,False,common,nasdaqtrader
-OGN,Organon & Co. Common Stock,N,False,common,nasdaqtrader
 OGS,"ONE Gas, Inc. Common Stock",N,False,common,nasdaqtrader
 OHAC,Oceanhawk Acquisition Corp. - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 OHACR,Oceanhawk Acquisition Corp. - Rights,NASDAQ,False,right,nasdaqtrader
@@ -6106,6 +6099,7 @@ SLRC,SLR Investment Corp. - Closed End Fund,NASDAQ,False,common,nasdaqtrader
 SLS,"SELLAS Life Sciences Group, Inc.  - Common Stock",NASDAQ,False,common,nasdaqtrader
 SLSN,"Solesence, Inc. - Common stock",NASDAQ,False,common,nasdaqtrader
 SLSR,Solaris Resources Inc. Common Shares,A,False,common,nasdaqtrader
+SLTE,"Slate Medicines, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 SLVM,Sylvamo Corporation Common Stock,N,False,common,nasdaqtrader
 SLXN,Silexion Therapeutics Corp - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 SLXNW,Silexion Therapeutics Corp - Warrant,NASDAQ,False,warrant,nasdaqtrader
@@ -6158,7 +6152,6 @@ SNSC,SunScout Holding Limited Class A Ordinary Shares,A,False,common,nasdaqtrade
 SNT,Senstar Technologies Corporation - Common Shares,NASDAQ,False,common,nasdaqtrader
 SNTG,Sentage Holdings Inc. - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 SNTI,"Senti Biosciences Holdings, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
-SNUS-PH,"Santander Holdings USA, Inc. Depositary Shares, Each Representing a 1/1,000th Interest in a Share of Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series H",N,False,preferred,nasdaqtrader
 SNWV,"SANUWAVE Health, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 SNX,TD SYNNEX Corporation Common Stock,N,False,common,nasdaqtrader
 SNY,Sanofi - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
@@ -6288,7 +6281,6 @@ STBA,"S&T Bancorp, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 STC,Stewart Information Services Corporation Common Stock,N,False,common,nasdaqtrader
 STDN,"Standard Nuclear, Inc. Class A Common Stock",N,False,common,nasdaqtrader
 STE,STERIS plc (Ireland) Ordinary Shares,N,False,common,nasdaqtrader
-STEM,"Stem, Inc. Class A Common Stock",N,False,common,nasdaqtrader
 STEP,StepStone Group Inc. - Class A Common Stock,NASDAQ,False,common,nasdaqtrader
 STEW,"SRH Total Return Fund, Inc. Common Stock",N,False,common,nasdaqtrader
 STEX,Streamex Corp. - Common Stock,NASDAQ,False,common,nasdaqtrader
@@ -7121,7 +7113,6 @@ WGS,GeneDx Holdings Corp. - Class A Common Stock,NASDAQ,False,common,nasdaqtrade
 WH,"Wyndham Hotels & Resorts, Inc. Common Stock",N,False,common,nasdaqtrader
 WHD,"Cactus, Inc. Class A Common Stock",N,False,common,nasdaqtrader
 WHF,"WhiteHorse Finance, Inc. - Closed End Fund",NASDAQ,False,common,nasdaqtrader
-WHFCL,"WhiteHorse Finance, Inc. - 7.875% Notes due 2028",NASDAQ,False,note,nasdaqtrader
 WHG,Westwood Holdings Group Inc Common Stock,N,False,common,nasdaqtrader
 WHK,WhiteHawk Minerals Corp Class A Common Stock,N,False,common,nasdaqtrader
 WHLR,"Wheeler Real Estate Investment Trust, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
