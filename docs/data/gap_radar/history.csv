@@ -189,3 +189,13 @@ as_of,rank,ticker,name,upside_pct,target_dispersion_pct,risk_tier
 2026-12-09,8,LITE,Lumentum,84.13,74.27,high
 2026-12-09,9,NVDA,Nvidia,82.19,101.02,extreme
 2026-12-09,10,COIN,Coinbase,81.66,108.79,extreme
+2026-12-16,1,SNDK,Sandisk,170.63,124.31,extreme
+2026-12-16,2,ORCL,Oracle Corporation,111.44,143.9,extreme
+2026-12-16,3,FLEX,Flex Ltd.,99.13,67.39,high
+2026-12-16,4,LRCX,Lam Research,97.38,85.95,extreme
+2026-12-16,5,NOW,ServiceNow,92.05,130.86,extreme
+2026-12-16,6,MU,Micron Technology,88.55,189.23,extreme
+2026-12-16,7,NVDA,Nvidia,87.73,92.64,extreme
+2026-12-16,8,STX,Seagate Technology,85.63,109.44,extreme
+2026-12-16,9,COIN,Coinbase,85.11,111.25,extreme
+2026-12-16,10,VRT,Vertiv,85.01,68.44,high

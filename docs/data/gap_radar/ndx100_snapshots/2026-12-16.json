@@ -1,0 +1,20 @@
+{
+  "as_of": "2026-12-16",
+  "generated_at": "2026-12-16T10:15:47.461700Z",
+  "universe": "Nasdaq-100 (TradingView constituents)",
+  "source_generated_at": "2026-12-16T10:15:07.927235Z",
+  "counts": {
+    "universe": 101,
+    "candidates": 0,
+    "buy": 0,
+    "strong_buy": 0
+  },
+  "dispersion_stats": {
+    "median": null,
+    "p75": null,
+    "p90": null
+  },
+  "median_upside_pct": null,
+  "top10": [],
+  "background": []
+}
