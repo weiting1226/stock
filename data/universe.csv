@@ -3623,6 +3623,7 @@ JYD,Jayud Global Logistics Limited - Class A Ordinary Shares,NASDAQ,False,common
 JYNT,The Joint Corp. - Common Stock,NASDAQ,False,common,nasdaqtrader
 JZ,Jianzhi Education Technology Group Company Limited - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
 JZXN,"Jiuzi Holdings, Inc. - Ordinary Shares",NASDAQ,False,common,nasdaqtrader
+KACQ-U,"Kartoon Studios Acquisition Corp. Units, each consisting of one Class A ordinary share and one redeemable warrant",N,False,warrant,nasdaqtrader
 KAI,Kadant Inc Common Stock,N,False,common,nasdaqtrader
 KALA,"KALA BIO, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 KALU,Kaiser Aluminum Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
@@ -3727,9 +3728,6 @@ KPET-W,"KPET Ultra Paceline Corporation Warrants, each whole warrant exercisable
 KPLT,"Katapult Holdings, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 KPRX,"Kiora Pharmaceuticals, Inc.  - Common Stock",NASDAQ,False,common,nasdaqtrader
 KR,Kroger Company (The) Common Stock,N,False,common,nasdaqtrader
-KRAQ,KRAKacquisition Corp - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
-KRAQU,KRAKacquisition Corp - Unit,NASDAQ,False,unit,nasdaqtrader
-KRAQW,KRAKacquisition Corp - Warrants,NASDAQ,False,warrant,nasdaqtrader
 KRC,Kilroy Realty Corporation Common Stock,N,False,common,nasdaqtrader
 KREF,KKR Real Estate Finance Trust Inc. Common Stock,N,False,common,nasdaqtrader
 KREF-PA,KKR Real Estate Finance Trust Inc. 6.50% Series A Cumulative Redeemable Preferred Stock,N,False,preferred,nasdaqtrader
@@ -4706,6 +4704,9 @@ NSTR,"NorthStar Earth & Space Enterprises, Inc. Common Shares",A,False,common,na
 NSTR-W,"NorthStar Earth & Space Enterprises, Inc. Warrants",A,False,warrant,nasdaqtrader
 NSYS,Nortech Systems Incorporated - Common Stock,NASDAQ,False,common,nasdaqtrader
 NTAP,"NetApp, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
+NTAQ,KRAKacquisition Corp - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
+NTAQU,KRAKacquisition Corp - Unit,NASDAQ,False,unit,nasdaqtrader
+NTAQW,KRAKacquisition Corp - Warrants,NASDAQ,False,warrant,nasdaqtrader
 NTB,Bank of N.T. Butterfield & Son Limited (The) Voting Ordinary Shares,N,False,common,nasdaqtrader
 NTCL,NETCLASS TECHNOLOGY INC - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 NTCT,"NetScout Systems, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
