@@ -1,4 +1,18 @@
 {
+ "INDPRO@2026-11-01": {
+  "summary_zh": "工業生產指數(IP)在11月小幅下降0.1%，延續10月下降0.4%的趨勢。製造業產出下滑0.2%，礦業產出上升2.1%，但公用事業產出下降2.2%。整體而言，11月工業生產總指數較去年同期上升1.8%。",
+  "drivers": [
+   "製造業產出下降0.2%",
+   "礦業產出上升2.1%",
+   "公用事業產出下降2.2%",
+   "耐久財製造業下滑0.6%"
+  ],
+  "evidence": "Industrial production (IP) edged down 0.1 percent in November after falling 0.4 percent in October.",
+  "source_url": "https://www.federalreserve.gov/releases/g17/current/default.htm",
+  "model": "claude-sonnet-5",
+  "reference_date": "2026-11-01",
+  "fred_id": "INDPRO"
+ },
  "INDPRO@2026-10-01": {
   "summary_zh": "工業生產指數在2026年10月較9月下降0.4%，而9月原本上升0.7%。其中製造業產出上升0.3%，但礦業產出下降0.8%，公用事業指數大幅下滑4.3%，三者互相抵消後使總指數轉為負成長。整體而言，10月工業生產指數較去年同期高出2.1%，產能利用率降至76.4%。",
   "drivers": [
@@ -212,6 +226,15 @@
   "model": "claude-sonnet-5",
   "reference_date": "2026-11-05",
   "fred_id": "MORTGAGE30US"
+ },
+ "RSAFS@2026-11-01": {
+  "summary_zh": "2026年11月零售與餐飲服務銷售額為7487億美元，季節調整後較前一月變動不大，但較2025年11月成長6.2%。2026年9月至11月期間的銷售總額較去年同期成長6.6%。9月至10月的變動率也由原先上修的0.2%修正為0.3%。",
+  "drivers": [],
+  "evidence": "up 6.2 percent (&plusmn;0.7 percent) from November 2025. Total sales for the September 2026 through November 2026 period were up 6.6 percent",
+  "source_url": "https://www.census.gov/retail/sales.html",
+  "model": "claude-sonnet-5",
+  "reference_date": "2026-11-01",
+  "fred_id": "RSAFS"
  },
  "RSAFS@2026-10-01": {
   "summary_zh": "2026年10月美國零售及餐飲服務銷售額為7,482億美元，較上月上升0.2%，較2025年10月同期上升6.8%。2026年8月至10月期間的銷售總額較去年同期上升6.4%，8月至9月的變動率維持在上升0.8%不變。",
