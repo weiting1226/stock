@@ -3893,6 +3893,7 @@ LINE,"Lineage, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 LINK,"Interlink Electronics, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 LION,Lionsgate Studios Corp Common Shares,N,False,common,nasdaqtrader
 LIQT,"LiqTech International, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
+LIS,LIS Technologies Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 LITB,"LightInTheBox Holding Co., Ltd. American Depositary Shares, each representing twelve ordinary shares",N,False,common,nasdaqtrader
 LITE,Lumentum Holdings Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 LITS,"Lite Strategy, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
@@ -5171,7 +5172,6 @@ PFAI,Pinnacle Food Group Limited - Class A Common Shares,NASDAQ,False,common,nas
 PFBC,Preferred Bank - Common Stock,NASDAQ,False,common,nasdaqtrader
 PFD,Flaherty & Crumrine Preferred and Income Fund Incorporated,N,False,preferred,nasdaqtrader
 PFE,"Pfizer, Inc. Common Stock",N,False,common,nasdaqtrader
-PFFL,"ETRACS 2xMonthly Pay Leveraged Preferred Stock Index ETN due September 25, 2048",P,False,preferred,nasdaqtrader
 PFG,Principal Financial Group Inc - Common Stock,NASDAQ,False,common,nasdaqtrader
 PFGC,Performance Food Group Company Common Stock,N,False,common,nasdaqtrader
 PFH,"Prudential Financial, Inc. 4.125% Junior Subordinated Notes due 2060",N,False,note,nasdaqtrader
@@ -5784,7 +5784,6 @@ RVI,Robinhood Ventures Fund I Common Shares of Beneficial Interest,N,False,commo
 RVII,Robinhood Ventures Fund II Common Shares of Beneficial Interest,N,False,common,nasdaqtrader
 RVLV,"Revolve Group, Inc. Class A Common Stock",N,False,common,nasdaqtrader
 RVMD,"Revolution Medicines, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
-RVMDW,"Revolution Medicines, Inc. - Warrant",NASDAQ,False,warrant,nasdaqtrader
 RVP,"Retractable Technologies, Inc. Common Stock",A,False,common,nasdaqtrader
 RVSB,Riverview Bancorp Inc - Common Stock,NASDAQ,False,common,nasdaqtrader
 RVSN,Rail Vision Ltd. - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
@@ -6114,7 +6113,6 @@ SMCIP,"Super Micro Computer, Inc. - Depositary Shares Each Representing a 1/20th
 SMDS,"DS Smith plc American Depositary Shares, each representing five (5) ordinary shares",N,False,common,nasdaqtrader
 SMFG,Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Shares (Japan),N,False,common,nasdaqtrader
 SMG,Scotts Miracle-Gro Company (The) Common Stock,N,False,common,nasdaqtrader
-SMHB,ETRACS Monthly Pay 2x Leveraged Small Cap High Dividend ETN Series B,P,False,common,nasdaqtrader
 SMHI,SEACOR Marine Holdings Inc. Common Stock,N,False,common,nasdaqtrader
 SMID,Smith-Midland Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
 SMJF,SMJ International Holdings Inc. Class A Ordinary Shares,A,False,common,nasdaqtrader
@@ -6392,7 +6390,7 @@ SYNA,Synaptics Incorporated - Common Stock,NASDAQ,False,common,nasdaqtrader
 SYNX,Silynxcom Ltd. Ordinary Shares,A,False,common,nasdaqtrader
 SYPR,"Sypris Solutions, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 SYRE,"Spyre Therapeutics, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
-SYY,Sysco Corporation Common Stock,N,False,common,nasdaqtrader
+SYY,Sysco Holdings Corporation Common Stock,N,False,common,nasdaqtrader
 SZZL,Sizzle Acquisition Corp. II - Class A ordinary shares,NASDAQ,False,common,nasdaqtrader
 SZZLR,Sizzle Acquisition Corp. II - Right,NASDAQ,False,right,nasdaqtrader
 SZZLU,Sizzle Acquisition Corp. II - Unit,NASDAQ,False,unit,nasdaqtrader
