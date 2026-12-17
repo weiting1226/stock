@@ -92,6 +92,19 @@
   "reference_date": "2026-06-01",
   "fred_id": "PCEPI"
  },
+ "HOUST@2026-11-01": {
+  "summary_zh": "2026年11月新屋開工季節調整年率為119.1萬戶，較修正後的10月估計值128.2萬戶下降7.1%，較2025年11月的131.9萬戶下降9.7%。其中單戶住宅開工率為78.6萬戶，較10月下降6.5%；五戶以上建築單位開工率為38.9萬戶。",
+  "drivers": [
+   "單戶住宅開工較10月下降6.5%",
+   "五戶以上建築單位開工率為389,000",
+   "較去年同期下降9.7%"
+  ],
+  "evidence": "Privately-owned housing starts in November were at a seasonally adjusted annual rate of 1,191,000. This is 7.1 percent (&plusmn;12.6 percent)* below the revised October estimate of 1,282,000",
+  "source_url": "https://www.census.gov/construction/nrc/current/index.html",
+  "model": "claude-sonnet-5",
+  "reference_date": "2026-11-01",
+  "fred_id": "HOUST"
+ },
  "HOUST@2026-10-01": {
   "summary_zh": "2026年10月新屋開工季調後年化率為130.9萬戶，較9月修正後的119.1萬戶上升9.9%，也較2025年10月的127.3萬戶上升2.8%。其中單戶住宅開工率為86.4萬戶，較9月上升4.0%；五戶以上建築開工率為43.3萬戶。",
   "drivers": [
@@ -157,6 +170,20 @@
   "reference_date": "2026-06-01",
   "fred_id": "HOUST"
  },
+ "MORTGAGE30US@2026-12-17": {
+  "summary_zh": "根據官方發布，截至2026年12月17日的一週，30年期固定利率房貸平均為7.15%，較前一週的7.23%下降，為逾一個月來最低水準。相較於一年前同期的6.21%，目前利率仍明顯偏高。文件指出此次下降對準備進入新一年購屋的購屋者而言是正面轉變。近三個月利率上升0.2個百分點。",
+  "drivers": [
+   "30年期固定利率房貸較上週7.23%下降至7.15%",
+   "為逾一個月來最低水準",
+   "一年前同期利率為6.21%，顯示整體仍處相對高檔",
+   "15年期固定利率房貸則由6.51%升至6.55%"
+  ],
+  "evidence": "The average 30-year fixed-rate mortgage declined to its lowest level in over a month, a positive shift for prospective homebuyers heading into the new year.",
+  "source_url": "https://www.freddiemac.com/pmms",
+  "model": "claude-sonnet-5",
+  "reference_date": "2026-12-17",
+  "fred_id": "MORTGAGE30US"
+ },
  "MORTGAGE30US@2026-12-10": {
   "summary_zh": "截至2026年12月10日,30年期固定利率房貸平均為7.23%,較前一週的7.21%略為上升,較去年同期的6.22%則明顯走高。這已是連續第四週利率維持在狹幅區間內波動。文件指出市場仍在持續消化近期公布的經濟數據。",
   "drivers": [
@@ -213,18 +240,6 @@
   "source_url": "https://www.freddiemac.com/pmms",
   "model": "claude-sonnet-5",
   "reference_date": "2026-11-12",
-  "fred_id": "MORTGAGE30US"
- },
- "MORTGAGE30US@2026-11-05": {
-  "summary_zh": "文件指出30年期房貸利率連續第三週下滑，由上週的7.24%降至本期的7.18%，相較去年同期的6.22%有所上升。文件說明此次利率下降是在強勁經濟成長的背景下發生，改善了潛在購屋者的環境。",
-  "drivers": [
-   "強勁經濟成長",
-   "利率連續第三週下滑"
-  ],
-  "evidence": "Mortgage rates continued their downward trajectory this week, improving the environment for prospective homebuyers against a backdrop of strong economic growth.",
-  "source_url": "https://www.freddiemac.com/pmms",
-  "model": "claude-sonnet-5",
-  "reference_date": "2026-11-05",
   "fred_id": "MORTGAGE30US"
  },
  "RSAFS@2026-11-01": {
