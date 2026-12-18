@@ -1,0 +1,4141 @@
+{
+  "as_of": "2026-12-18",
+  "generated_at": "2026-12-18T02:11:46.376224Z",
+  "universe": "Nasdaq-100 (TradingView constituents)",
+  "sources_available": [
+    "yahoo"
+  ],
+  "finnhub_enabled": true,
+  "fmp_enabled": true,
+  "firm_source_error_count": 101,
+  "firm_source_error_sample": "FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源",
+  "disabled_sources": {
+    "finnhub": "連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+    "fmp": "FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+  },
+  "counts": {
+    "universe": 101,
+    "with_target_and_price": 101,
+    "missing": 0,
+    "per_firm_basis": 0,
+    "duplicate_firms_removed": 0
+  },
+  "coverage_note": "101/101 檔同時取得共識目標價與收盤價；其餘標記暫缺，未以任何方式填補。",
+  "multi_source_note": "共識模式：資料源僅提供彙總後的共識值，無法依機構去重，consensus_target 為各啟用來源之共識價平均。　啟用來源：Yahoo Finance、Finnhub、FMP（逐機構）。　⚠️ finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用　⚠️ fmp：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源",
+  "sector_summary": [
+    {
+      "sector": "Unknown",
+      "count": 14,
+      "median_upside_pct": 53.45,
+      "mean_upside_pct": 54.21
+    },
+    {
+      "sector": "Energy",
+      "count": 2,
+      "median_upside_pct": 49.05,
+      "mean_upside_pct": 49.05
+    },
+    {
+      "sector": "Communication Services",
+      "count": 8,
+      "median_upside_pct": 41.8,
+      "mean_upside_pct": 33.87
+    },
+    {
+      "sector": "Information Technology",
+      "count": 35,
+      "median_upside_pct": 39.2,
+      "mean_upside_pct": 41.29
+    },
+    {
+      "sector": "Consumer Discretionary",
+      "count": 9,
+      "median_upside_pct": 23.83,
+      "mean_upside_pct": 25.49
+    },
+    {
+      "sector": "Utilities",
+      "count": 4,
+      "median_upside_pct": 17.62,
+      "mean_upside_pct": 20.14
+    },
+    {
+      "sector": "Health Care",
+      "count": 9,
+      "median_upside_pct": 14.81,
+      "mean_upside_pct": 6.99
+    },
+    {
+      "sector": "Industrials",
+      "count": 11,
+      "median_upside_pct": 14.47,
+      "mean_upside_pct": 15.02
+    },
+    {
+      "sector": "Consumer Staples",
+      "count": 6,
+      "median_upside_pct": 14.44,
+      "mean_upside_pct": 12.89
+    },
+    {
+      "sector": "Materials",
+      "count": 1,
+      "median_upside_pct": 14.39,
+      "mean_upside_pct": 14.39
+    },
+    {
+      "sector": "Financials",
+      "count": 1,
+      "median_upside_pct": 6.35,
+      "mean_upside_pct": 6.35
+    }
+  ],
+  "rows": [
+    {
+      "ticker": "SNPS",
+      "name": "Synopsys",
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "close": 451.12,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -1.36,
+      "change_1m_pct": 2.22,
+      "consensus_target": 595.0676,
+      "target_median": 600.0,
+      "target_high": 700.0,
+      "target_low": 475.0,
+      "target_dispersion_pct": 37.81,
+      "range_source": "yahoo",
+      "analyst_count": 25,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.30769,
+      "recommendation_key": "strong_buy",
+      "book_value": 160.664,
+      "price_to_book": 2.808,
+      "book_value_issue": null,
+      "market_cap": 90369818624.0,
+      "market_cap_issue": null,
+      "upside_pct": 31.91,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 595.0676
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：RuntimeError: Finnhub 回應 200 但不是 JSON（方案可能不支援此端點）：<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"/>\n    <me",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "WDC",
+      "name": "Western Digital",
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "close": 347.8,
+      "close_date": "2026-12-16",
+      "change_1w_pct": 10.37,
+      "change_1m_pct": 23.8,
+      "consensus_target": 569.5,
+      "target_median": 607.5,
+      "target_high": 900.0,
+      "target_low": 300.0,
+      "target_dispersion_pct": 105.36,
+      "range_source": "yahoo",
+      "analyst_count": 24,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.5,
+      "recommendation_key": "strong_buy",
+      "book_value": 24.995,
+      "price_to_book": 13.915,
+      "book_value_issue": null,
+      "market_cap": 142254063616.0,
+      "market_cap_issue": null,
+      "upside_pct": 63.74,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 569.5
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：RuntimeError: Finnhub 回應 200 但不是 JSON（方案可能不支援此端點）：<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"/>\n    <me",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "ABNB",
+      "name": "Airbnb",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Hotels, Resorts & Cruise Lines",
+      "close": 182.21,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -3.89,
+      "change_1m_pct": -2.14,
+      "consensus_target": 208.3795,
+      "target_median": 213.0,
+      "target_high": 245.0,
+      "target_low": 164.0,
+      "target_dispersion_pct": 38.87,
+      "range_source": "yahoo",
+      "analyst_count": 40,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.81818,
+      "recommendation_key": "buy",
+      "book_value": 15.81,
+      "price_to_book": 11.525,
+      "book_value_issue": null,
+      "market_cap": 108875612160.0,
+      "market_cap_issue": null,
+      "upside_pct": 14.36,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 208.3795
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：RuntimeError: Finnhub 回應 200 但不是 JSON（方案可能不支援此端點）：<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"/>\n    <me",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "HONA",
+      "name": "Honeywell Aerospace",
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "close": 166.48,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -2.86,
+      "change_1m_pct": 1.91,
+      "consensus_target": 190.5625,
+      "target_median": 187.5,
+      "target_high": 261.0,
+      "target_low": 165.0,
+      "target_dispersion_pct": 50.38,
+      "range_source": "yahoo",
+      "analyst_count": 16,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.55556,
+      "recommendation_key": "hold",
+      "book_value": -8.113,
+      "price_to_book": null,
+      "book_value_issue": "negative",
+      "market_cap": 53575213056.0,
+      "market_cap_issue": null,
+      "upside_pct": 14.47,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 190.5625
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：RuntimeError: Finnhub 回應 200 但不是 JSON（方案可能不支援此端點）：<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"/>\n    <me",
+        "每股淨值為負（-8.11），股價淨值比不適用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "ADI",
+      "name": "Analog Devices",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "close": 339.24,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -1.81,
+      "change_1m_pct": -11.46,
+      "consensus_target": 441.6562,
+      "target_median": 437.5,
+      "target_high": 575.0,
+      "target_low": 323.0,
+      "target_dispersion_pct": 57.06,
+      "range_source": "yahoo",
+      "analyst_count": 32,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.37143,
+      "recommendation_key": "strong_buy",
+      "book_value": 70.251,
+      "price_to_book": 4.829,
+      "book_value_issue": null,
+      "market_cap": 175143960576.0,
+      "market_cap_issue": null,
+      "upside_pct": 30.19,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 441.6562
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "close": 454.45,
+      "close_date": "2026-12-16",
+      "change_1w_pct": 3.79,
+      "change_1m_pct": -9.88,
+      "consensus_target": 643.1306,
+      "target_median": 650.0,
+      "target_high": 1250.0,
+      "target_low": 500.0,
+      "target_dispersion_pct": 116.62,
+      "range_source": "yahoo",
+      "analyst_count": 49,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.33333,
+      "recommendation_key": "strong_buy",
+      "book_value": 41.701,
+      "price_to_book": 10.898,
+      "book_value_issue": null,
+      "market_cap": 839416152064.0,
+      "market_cap_issue": null,
+      "upside_pct": 41.52,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 643.1306
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "MDLZ",
+      "name": "Mondelez International",
+      "sector": "Consumer Staples",
+      "sub_industry": "Packaged Foods & Meats",
+      "close": 62.59,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -5.88,
+      "change_1m_pct": -7.33,
+      "consensus_target": 71.6087,
+      "target_median": 72.0,
+      "target_high": 77.0,
+      "target_low": 56.0,
+      "target_dispersion_pct": 29.33,
+      "range_source": "yahoo",
+      "analyst_count": 23,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.79167,
+      "recommendation_key": "buy",
+      "book_value": 20.948,
+      "price_to_book": 2.988,
+      "book_value_issue": null,
+      "market_cap": 79266791424.0,
+      "market_cap_issue": null,
+      "upside_pct": 14.41,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 71.6087
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "MPWR",
+      "name": "Monolithic Power Systems",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "close": 1382.66,
+      "close_date": "2026-12-16",
+      "change_1w_pct": 1.83,
+      "change_1m_pct": 5.23,
+      "consensus_target": 1831.3572,
+      "target_median": 1810.0,
+      "target_high": 2163.0,
+      "target_low": 1500.0,
+      "target_dispersion_pct": 36.2,
+      "range_source": "yahoo",
+      "analyst_count": 14,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": null,
+      "recommendation_key": "none",
+      "book_value": 76.524,
+      "price_to_book": 18.068,
+      "book_value_issue": null,
+      "market_cap": 75101257728.0,
+      "market_cap_issue": null,
+      "upside_pct": 32.45,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 1831.3572
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "PEP",
+      "name": "PepsiCo",
+      "sector": "Consumer Staples",
+      "sub_industry": "Soft Drinks & Non-alcoholic Beverages",
+      "close": 136.1,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -0.26,
+      "change_1m_pct": -7.05,
+      "consensus_target": 141.1818,
+      "target_median": 140.5,
+      "target_high": 165.0,
+      "target_low": 106.0,
+      "target_dispersion_pct": 41.79,
+      "range_source": "yahoo",
+      "analyst_count": 22,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.8,
+      "recommendation_key": "hold",
+      "book_value": 16.343,
+      "price_to_book": 8.328,
+      "book_value_issue": null,
+      "market_cap": 185973276672.0,
+      "market_cap_issue": null,
+      "upside_pct": 3.73,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 141.1818
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir Technologies",
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "close": 182.96,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -2.89,
+      "change_1m_pct": 14.07,
+      "consensus_target": 222.5764,
+      "target_median": 235.0,
+      "target_high": 274.0,
+      "target_low": 80.0,
+      "target_dispersion_pct": 87.16,
+      "range_source": "yahoo",
+      "analyst_count": 31,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.72222,
+      "recommendation_key": "buy",
+      "book_value": 4.661,
+      "price_to_book": 39.253,
+      "book_value_issue": null,
+      "market_cap": 469370142720.0,
+      "market_cap_issue": null,
+      "upside_pct": 21.65,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 222.5764
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "SHOP",
+      "name": "Shopify Inc.",
+      "sector": "Unknown",
+      "sub_industry": "",
+      "close": 168.26,
+      "close_date": "2026-12-16",
+      "change_1w_pct": 9.2,
+      "change_1m_pct": 13.84,
+      "consensus_target": 177.7204,
+      "target_median": 180.0,
+      "target_high": 220.0,
+      "target_low": 120.0,
+      "target_dispersion_pct": 56.27,
+      "range_source": "yahoo",
+      "analyst_count": 50,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.69643,
+      "recommendation_key": "buy",
+      "book_value": 9.911,
+      "price_to_book": 16.977,
+      "book_value_issue": null,
+      "market_cap": 214373171200.0,
+      "market_cap_issue": null,
+      "upside_pct": 5.62,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 177.7204
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "TRI",
+      "name": "Thomson Reuters Corp",
+      "sector": "Unknown",
+      "sub_industry": "",
+      "close": 98.95,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -11.36,
+      "change_1m_pct": -8.62,
+      "consensus_target": 128.5769,
+      "target_median": 130.0,
+      "target_high": 146.0,
+      "target_low": 112.0,
+      "target_dispersion_pct": 26.44,
+      "range_source": "yahoo",
+      "analyst_count": 13,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.78947,
+      "recommendation_key": "buy",
+      "book_value": 25.894,
+      "price_to_book": 3.821,
+      "book_value_issue": null,
+      "market_cap": 43016458240.0,
+      "market_cap_issue": null,
+      "upside_pct": 29.94,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 128.5769
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "AMAT",
+      "name": "Applied Materials",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductor Materials & Equipment",
+      "close": 304.9,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -6.47,
+      "change_1m_pct": -12.95,
+      "consensus_target": 543.1143,
+      "target_median": 560.0,
+      "target_high": 800.0,
+      "target_low": 370.0,
+      "target_dispersion_pct": 79.17,
+      "range_source": "yahoo",
+      "analyst_count": 35,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.45,
+      "recommendation_key": "strong_buy",
+      "book_value": 33.046,
+      "price_to_book": 9.227,
+      "book_value_issue": null,
+      "market_cap": 257052246016.0,
+      "market_cap_issue": null,
+      "upside_pct": 78.13,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 543.1143
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "AXON",
+      "name": "Axon Enterprise",
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "close": 391.28,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -4.54,
+      "change_1m_pct": 27.69,
+      "consensus_target": 521.85,
+      "target_median": 503.5,
+      "target_high": 700.0,
+      "target_low": 380.0,
+      "target_dispersion_pct": 61.32,
+      "range_source": "yahoo",
+      "analyst_count": 20,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.72727,
+      "recommendation_key": "buy",
+      "book_value": 46.221,
+      "price_to_book": 8.465,
+      "book_value_issue": null,
+      "market_cap": 33762816000.0,
+      "market_cap_issue": null,
+      "upside_pct": 33.37,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 521.85
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "BKNG",
+      "name": "Booking Holdings",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Hotels, Resorts & Cruise Lines",
+      "close": 146.09,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -6.0,
+      "change_1m_pct": -7.26,
+      "consensus_target": 214.2,
+      "target_median": 211.0,
+      "target_high": 267.0,
+      "target_low": 150.0,
+      "target_dispersion_pct": 54.62,
+      "range_source": "yahoo",
+      "analyst_count": 35,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.54054,
+      "recommendation_key": "buy",
+      "book_value": -13.95,
+      "price_to_book": null,
+      "book_value_issue": "negative",
+      "market_cap": 110223966208.0,
+      "market_cap_issue": null,
+      "upside_pct": 46.62,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 214.2
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "每股淨值為負（-13.95），股價淨值比不適用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "ISRG",
+      "name": "Intuitive Surgical",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "close": 407.17,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -1.32,
+      "change_1m_pct": -6.99,
+      "consensus_target": 488.4769,
+      "target_median": 500.0,
+      "target_high": 685.0,
+      "target_low": 324.0,
+      "target_dispersion_pct": 73.9,
+      "range_source": "yahoo",
+      "analyst_count": 32,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.72222,
+      "recommendation_key": "buy",
+      "book_value": 46.123,
+      "price_to_book": 8.828,
+      "book_value_issue": null,
+      "market_cap": 142200176640.0,
+      "market_cap_issue": null,
+      "upside_pct": 19.97,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 488.4769
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "WDAY",
+      "name": "Workday, Inc.",
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "close": 160.31,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -6.93,
+      "change_1m_pct": -17.39,
+      "consensus_target": 200.6857,
+      "target_median": 203.37,
+      "target_high": 275.0,
+      "target_low": 92.0,
+      "target_dispersion_pct": 91.19,
+      "range_source": "yahoo",
+      "analyst_count": 37,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.28571,
+      "recommendation_key": "buy",
+      "book_value": 26.255,
+      "price_to_book": 6.106,
+      "book_value_issue": null,
+      "market_cap": 38672621568.0,
+      "market_cap_issue": null,
+      "upside_pct": 25.19,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 200.6857
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "ALAB",
+      "name": "Astera Labs, Inc.",
+      "sector": "Unknown",
+      "sub_industry": "",
+      "close": 207.41,
+      "close_date": "2026-12-16",
+      "change_1w_pct": 7.92,
+      "change_1m_pct": 2.51,
+      "consensus_target": 327.6621,
+      "target_median": 315.0,
+      "target_high": 465.0,
+      "target_low": 200.0,
+      "target_dispersion_pct": 80.88,
+      "range_source": "yahoo",
+      "analyst_count": 23,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.77778,
+      "recommendation_key": "buy",
+      "book_value": 11.442,
+      "price_to_book": 18.127,
+      "book_value_issue": null,
+      "market_cap": 41564925952.0,
+      "market_cap_issue": null,
+      "upside_pct": 57.98,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 327.6621
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "CCEP",
+      "name": "Coca-Cola Europacific Partners plc",
+      "sector": "Unknown",
+      "sub_industry": "",
+      "close": 117.29,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -3.68,
+      "change_1m_pct": -1.59,
+      "consensus_target": 118.6122,
+      "target_median": 117.80008,
+      "target_high": 130.7537,
+      "target_low": 94.91732,
+      "target_dispersion_pct": 30.21,
+      "range_source": "yahoo",
+      "analyst_count": 12,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.07692,
+      "recommendation_key": "buy",
+      "book_value": 20.984362,
+      "price_to_book": 5.589,
+      "book_value_issue": null,
+      "market_cap": 51221393408.0,
+      "market_cap_issue": null,
+      "upside_pct": 1.13,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 118.6122
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "CSCO",
+      "name": "Cisco",
+      "sector": "Information Technology",
+      "sub_industry": "Communications Equipment",
+      "close": 120.15,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -0.35,
+      "change_1m_pct": 27.12,
+      "consensus_target": 129.0417,
+      "target_median": 130.0,
+      "target_high": 160.0,
+      "target_low": 109.0,
+      "target_dispersion_pct": 39.52,
+      "range_source": "yahoo",
+      "analyst_count": 24,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.82143,
+      "recommendation_key": "buy",
+      "book_value": 13.115,
+      "price_to_book": 9.161,
+      "book_value_issue": null,
+      "market_cap": 493673349120.0,
+      "market_cap_issue": null,
+      "upside_pct": 7.4,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 129.0417
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "CTAS",
+      "name": "Cintas",
+      "sector": "Industrials",
+      "sub_industry": "Diversified Support Services",
+      "close": 217.59,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -2.87,
+      "change_1m_pct": -2.93,
+      "consensus_target": 221.875,
+      "target_median": 228.5,
+      "target_high": 250.0,
+      "target_low": 181.0,
+      "target_dispersion_pct": 31.1,
+      "range_source": "yahoo",
+      "analyst_count": 16,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.25,
+      "recommendation_key": "buy",
+      "book_value": 13.027,
+      "price_to_book": 16.703,
+      "book_value_issue": null,
+      "market_cap": 89496756224.0,
+      "market_cap_issue": null,
+      "upside_pct": 1.97,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 221.875
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "close": 53.65,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -6.78,
+      "change_1m_pct": -3.28,
+      "consensus_target": 87.5238,
+      "target_median": 84.0,
+      "target_high": 160.0,
+      "target_low": 60.0,
+      "target_dispersion_pct": 114.25,
+      "range_source": "yahoo",
+      "analyst_count": 42,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.5,
+      "recommendation_key": "buy",
+      "book_value": 21.641,
+      "price_to_book": 2.479,
+      "book_value_issue": null,
+      "market_cap": 311405838336.0,
+      "market_cap_issue": null,
+      "upside_pct": 63.14,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 87.5238
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "INTU",
+      "name": "Intuit",
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "close": 269.89,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -5.12,
+      "change_1m_pct": -21.9,
+      "consensus_target": 356.2084,
+      "target_median": 332.5,
+      "target_high": 670.0,
+      "target_low": 270.0,
+      "target_dispersion_pct": 112.29,
+      "range_source": "yahoo",
+      "analyst_count": 32,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.14286,
+      "recommendation_key": "buy",
+      "book_value": 68.928,
+      "price_to_book": 3.916,
+      "book_value_issue": null,
+      "market_cap": 72195874816.0,
+      "market_cap_issue": null,
+      "upside_pct": 31.98,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 356.2084
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "MAR",
+      "name": "Marriott International",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Hotels, Resorts & Cruise Lines",
+      "close": 395.77,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -7.17,
+      "change_1m_pct": -7.03,
+      "consensus_target": 425.7692,
+      "target_median": 435.0,
+      "target_high": 479.0,
+      "target_low": 302.0,
+      "target_dispersion_pct": 41.57,
+      "range_source": "yahoo",
+      "analyst_count": 26,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.27586,
+      "recommendation_key": "buy",
+      "book_value": -19.675,
+      "price_to_book": null,
+      "book_value_issue": "negative",
+      "market_cap": 102543400960.0,
+      "market_cap_issue": null,
+      "upside_pct": 7.58,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 425.7692
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "每股淨值為負（-19.68），股價淨值比不適用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "MRNA",
+      "name": "Moderna",
+      "sector": "Health Care",
+      "sub_industry": "Biotechnology",
+      "close": 220.83,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -11.8,
+      "change_1m_pct": 2.58,
+      "consensus_target": 158.3333,
+      "target_median": 160.0,
+      "target_high": 270.0,
+      "target_low": 45.0,
+      "target_dispersion_pct": 142.11,
+      "range_source": "yahoo",
+      "analyst_count": 18,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 3.0,
+      "recommendation_key": "hold",
+      "book_value": 16.923,
+      "price_to_book": 13.049,
+      "book_value_issue": null,
+      "market_cap": 97938505728.0,
+      "market_cap_issue": null,
+      "upside_pct": -28.3,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 158.3333
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "CDNS",
+      "name": "Cadence Design Systems",
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "close": 307.23,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -1.49,
+      "change_1m_pct": -0.71,
+      "consensus_target": 409.2846,
+      "target_median": 420.0,
+      "target_high": 470.0,
+      "target_low": 300.0,
+      "target_dispersion_pct": 41.54,
+      "range_source": "yahoo",
+      "analyst_count": 24,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.32,
+      "recommendation_key": "strong_buy",
+      "book_value": 25.057,
+      "price_to_book": 12.261,
+      "book_value_issue": null,
+      "market_cap": 88393940992.0,
+      "market_cap_issue": null,
+      "upside_pct": 33.22,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 409.2846
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "COST",
+      "name": "Costco",
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "close": 1013.51,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -6.26,
+      "change_1m_pct": -9.0,
+      "consensus_target": 1117.4445,
+      "target_median": 1135.0,
+      "target_high": 1315.0,
+      "target_low": 770.0,
+      "target_dispersion_pct": 48.77,
+      "range_source": "yahoo",
+      "analyst_count": 36,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.09756,
+      "recommendation_key": "buy",
+      "book_value": 53.776,
+      "price_to_book": 18.847,
+      "book_value_issue": null,
+      "market_cap": 452543873024.0,
+      "market_cap_issue": null,
+      "upside_pct": 10.25,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 1117.4445
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "CRWV",
+      "name": "CoreWeave, Inc.",
+      "sector": "Unknown",
+      "sub_industry": "",
+      "close": 47.16,
+      "close_date": "2026-12-16",
+      "change_1w_pct": 0.47,
+      "change_1m_pct": -5.45,
+      "consensus_target": 106.0976,
+      "target_median": 101.0,
+      "target_high": 268.0,
+      "target_low": 39.0,
+      "target_dispersion_pct": 215.84,
+      "range_source": "yahoo",
+      "analyst_count": 41,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.81395,
+      "recommendation_key": "buy",
+      "book_value": 7.265,
+      "price_to_book": 6.491,
+      "book_value_issue": null,
+      "market_cap": 29062918144.0,
+      "market_cap_issue": null,
+      "upside_pct": 124.97,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 106.0976
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "ADP",
+      "name": "Automatic Data Processing",
+      "sector": "Industrials",
+      "sub_industry": "Human Resource & Employment Services",
+      "close": 304.89,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -5.28,
+      "change_1m_pct": -2.72,
+      "consensus_target": 314.0588,
+      "target_median": 322.0,
+      "target_high": 370.0,
+      "target_low": 250.0,
+      "target_dispersion_pct": 38.21,
+      "range_source": "yahoo",
+      "analyst_count": 17,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.55,
+      "recommendation_key": "hold",
+      "book_value": 12.872,
+      "price_to_book": 23.686,
+      "book_value_issue": null,
+      "market_cap": 120997715968.0,
+      "market_cap_issue": null,
+      "upside_pct": 3.01,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 314.0588
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "ALNY",
+      "name": "Alnylam Pharmaceuticals, Inc.",
+      "sector": "Unknown",
+      "sub_industry": "",
+      "close": 170.12,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -5.25,
+      "change_1m_pct": 6.5,
+      "consensus_target": 284.1852,
+      "target_median": 287.0,
+      "target_high": 410.0,
+      "target_low": 180.0,
+      "target_dispersion_pct": 80.93,
+      "range_source": "yahoo",
+      "analyst_count": 27,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.83333,
+      "recommendation_key": "buy",
+      "book_value": 26.92,
+      "price_to_book": 6.319,
+      "book_value_issue": null,
+      "market_cap": 22932791296.0,
+      "market_cap_issue": null,
+      "upside_pct": 67.05,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 284.1852
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "DASH",
+      "name": "DoorDash",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Specialized Consumer Services",
+      "close": 166.06,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -3.74,
+      "change_1m_pct": -2.19,
+      "consensus_target": 248.7144,
+      "target_median": 250.0,
+      "target_high": 340.0,
+      "target_low": 185.0,
+      "target_dispersion_pct": 62.32,
+      "range_source": "yahoo",
+      "analyst_count": 39,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.47619,
+      "recommendation_key": "strong_buy",
+      "book_value": 24.583,
+      "price_to_book": 6.755,
+      "book_value_issue": null,
+      "market_cap": 74089897984.0,
+      "market_cap_issue": null,
+      "upside_pct": 49.77,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 248.7144
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "GEHC",
+      "name": "GE HealthCare",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "close": 77.18,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -4.16,
+      "change_1m_pct": -6.97,
+      "consensus_target": 89.497,
+      "target_median": 90.0,
+      "target_high": 100.43,
+      "target_low": 75.0,
+      "target_dispersion_pct": 28.41,
+      "range_source": "yahoo",
+      "analyst_count": 23,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.04,
+      "recommendation_key": "buy",
+      "book_value": 25.687,
+      "price_to_book": 3.005,
+      "book_value_issue": null,
+      "market_cap": 34692538368.0,
+      "market_cap_issue": null,
+      "upside_pct": 15.96,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 89.497
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc. (Class A)",
+      "sector": "Communication Services",
+      "sub_industry": "Interactive Media & Services",
+      "close": 266.0,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -5.85,
+      "change_1m_pct": -6.25,
+      "consensus_target": 391.4331,
+      "target_median": 387.0,
+      "target_high": 500.0,
+      "target_low": 300.0,
+      "target_dispersion_pct": 51.09,
+      "range_source": "yahoo",
+      "analyst_count": 55,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.40984,
+      "recommendation_key": "strong_buy",
+      "book_value": 53.646,
+      "price_to_book": 4.958,
+      "book_value_issue": null,
+      "market_cap": 3441336516608.0,
+      "market_cap_issue": null,
+      "upside_pct": 47.16,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 391.4331
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "AEP",
+      "name": "American Electric Power",
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "close": 121.53,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -4.81,
+      "change_1m_pct": -6.04,
+      "consensus_target": 141.8637,
+      "target_median": 145.0,
+      "target_high": 154.0,
+      "target_low": 119.0,
+      "target_dispersion_pct": 24.67,
+      "range_source": "yahoo",
+      "analyst_count": 22,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.86957,
+      "recommendation_key": "buy",
+      "book_value": 60.192,
+      "price_to_book": 2.019,
+      "book_value_issue": null,
+      "market_cap": 67270782976.0,
+      "market_cap_issue": null,
+      "upside_pct": 16.73,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 141.8637
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "KLAC",
+      "name": "KLA Corporation",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductor Materials & Equipment",
+      "close": 140.91,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -1.87,
+      "change_1m_pct": -2.12,
+      "consensus_target": 207.9615,
+      "target_median": 205.0,
+      "target_high": 260.0,
+      "target_low": 145.0,
+      "target_dispersion_pct": 55.3,
+      "range_source": "yahoo",
+      "analyst_count": 26,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.75862,
+      "recommendation_key": "buy",
+      "book_value": 5.005,
+      "price_to_book": 28.154,
+      "book_value_issue": null,
+      "market_cap": 197138219008.0,
+      "market_cap_issue": null,
+      "upside_pct": 47.58,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 207.9615
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "LITE",
+      "name": "Lumentum",
+      "sector": "Information Technology",
+      "sub_industry": "Communications Equipment",
+      "close": 630.44,
+      "close_date": "2026-12-16",
+      "change_1w_pct": 8.21,
+      "change_1m_pct": 15.47,
+      "consensus_target": 1027.074,
+      "target_median": 1132.0,
+      "target_high": 1400.0,
+      "target_low": 638.0,
+      "target_dispersion_pct": 74.19,
+      "range_source": "yahoo",
+      "analyst_count": 25,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.52,
+      "recommendation_key": "buy",
+      "book_value": 50.47,
+      "price_to_book": 12.491,
+      "book_value_issue": null,
+      "market_cap": 63426838528.0,
+      "market_cap_issue": null,
+      "upside_pct": 62.91,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 1027.074
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "MELI",
+      "name": "MercadoLibre, Inc.",
+      "sector": "Unknown",
+      "sub_industry": "",
+      "close": 1418.38,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -2.98,
+      "change_1m_pct": -2.99,
+      "consensus_target": 2129.6824,
+      "target_median": 2100.0,
+      "target_high": 2700.0,
+      "target_low": 1600.0,
+      "target_dispersion_pct": 51.65,
+      "range_source": "yahoo",
+      "analyst_count": 26,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.52,
+      "recommendation_key": "buy",
+      "book_value": 161.746,
+      "price_to_book": 8.769,
+      "book_value_issue": null,
+      "market_cap": 73273098240.0,
+      "market_cap_issue": null,
+      "upside_pct": 50.15,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 2129.6824
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "close": 801.79,
+      "close_date": "2026-12-16",
+      "change_1w_pct": 8.48,
+      "change_1m_pct": 11.51,
+      "consensus_target": 1394.5778,
+      "target_median": 1500.0,
+      "target_high": 3000.0,
+      "target_low": 361.0,
+      "target_dispersion_pct": 189.23,
+      "range_source": "yahoo",
+      "analyst_count": 45,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.375,
+      "recommendation_key": "strong_buy",
+      "book_value": 122.35,
+      "price_to_book": 6.553,
+      "book_value_issue": null,
+      "market_cap": 975827828736.0,
+      "market_cap_issue": null,
+      "upside_pct": 73.93,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 1394.5778
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "NXPI",
+      "name": "NXP Semiconductors",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "close": 252.66,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -3.59,
+      "change_1m_pct": -0.6,
+      "consensus_target": 301.2069,
+      "target_median": 300.0,
+      "target_high": 400.0,
+      "target_low": 175.0,
+      "target_dispersion_pct": 74.7,
+      "range_source": "yahoo",
+      "analyst_count": 29,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.9,
+      "recommendation_key": "buy",
+      "book_value": 47.958,
+      "price_to_book": 5.268,
+      "book_value_issue": null,
+      "market_cap": 68749975552.0,
+      "market_cap_issue": null,
+      "upside_pct": 19.21,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 301.2069
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "PAYX",
+      "name": "Paychex",
+      "sector": "Industrials",
+      "sub_industry": "Human Resource & Employment Services",
+      "close": 107.13,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -7.17,
+      "change_1m_pct": -9.03,
+      "consensus_target": 117.4375,
+      "target_median": 114.0,
+      "target_high": 150.0,
+      "target_low": 96.0,
+      "target_dispersion_pct": 45.98,
+      "range_source": "yahoo",
+      "analyst_count": 16,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.90476,
+      "recommendation_key": "hold",
+      "book_value": 10.409,
+      "price_to_book": 10.292,
+      "book_value_issue": null,
+      "market_cap": 38388932608.0,
+      "market_cap_issue": null,
+      "upside_pct": 9.62,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 117.4375
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "SBUX",
+      "name": "Starbucks",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Restaurants",
+      "close": 100.61,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -6.91,
+      "change_1m_pct": -7.46,
+      "consensus_target": 111.5807,
+      "target_median": 111.0,
+      "target_high": 141.0,
+      "target_low": 82.0,
+      "target_dispersion_pct": 52.88,
+      "range_source": "yahoo",
+      "analyst_count": 31,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.32432,
+      "recommendation_key": "buy",
+      "book_value": -6.727,
+      "price_to_book": null,
+      "book_value_issue": "negative",
+      "market_cap": 117179473920.0,
+      "market_cap_issue": null,
+      "upside_pct": 10.9,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 111.5807
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "每股淨值為負（-6.73），股價淨值比不適用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "CEG",
+      "name": "Constellation Energy",
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "close": 252.0,
+      "close_date": "2026-12-16",
+      "change_1w_pct": 3.99,
+      "change_1m_pct": -9.29,
+      "consensus_target": 333.41,
+      "target_median": 344.5,
+      "target_high": 400.0,
+      "target_low": 238.0,
+      "target_dispersion_pct": 48.59,
+      "range_source": "yahoo",
+      "analyst_count": 24,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.72,
+      "recommendation_key": "buy",
+      "book_value": 93.036,
+      "price_to_book": 2.709,
+      "book_value_issue": null,
+      "market_cap": 94241628160.0,
+      "market_cap_issue": null,
+      "upside_pct": 32.31,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 333.41
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet Inc. (Class C)",
+      "sector": "Communication Services",
+      "sub_industry": "Interactive Media & Services",
+      "close": 261.96,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -5.97,
+      "change_1m_pct": -6.86,
+      "consensus_target": 388.625,
+      "target_median": 380.0,
+      "target_high": 460.0,
+      "target_low": 320.0,
+      "target_dispersion_pct": 36.02,
+      "range_source": "yahoo",
+      "analyst_count": 16,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.43548,
+      "recommendation_key": "strong_buy",
+      "book_value": 53.646,
+      "price_to_book": 4.883,
+      "book_value_issue": null,
+      "market_cap": 3384415354880.0,
+      "market_cap_issue": null,
+      "upside_pct": 48.35,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 388.625
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "HON",
+      "name": "Honeywell Technologies",
+      "sector": "Industrials",
+      "sub_industry": "Industrial Conglomerates",
+      "close": 215.94,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -8.43,
+      "change_1m_pct": -0.92,
+      "consensus_target": 255.3913,
+      "target_median": 256.0,
+      "target_high": 290.0,
+      "target_low": 186.0,
+      "target_dispersion_pct": 40.72,
+      "range_source": "yahoo",
+      "analyst_count": 23,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.08333,
+      "recommendation_key": "buy",
+      "book_value": 70.636,
+      "price_to_book": 3.057,
+      "book_value_issue": null,
+      "market_cap": 70171148288.0,
+      "market_cap_issue": null,
+      "upside_pct": 18.27,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 255.3913
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "MNST",
+      "name": "Monster Beverage",
+      "sector": "Consumer Staples",
+      "sub_industry": "Soft Drinks & Non-alcoholic Beverages",
+      "close": 43.94,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -0.36,
+      "change_1m_pct": -4.06,
+      "consensus_target": 50.2917,
+      "target_median": 50.5,
+      "target_high": 57.0,
+      "target_low": 37.0,
+      "target_dispersion_pct": 39.77,
+      "range_source": "yahoo",
+      "analyst_count": 24,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.92308,
+      "recommendation_key": "buy",
+      "book_value": 5.027,
+      "price_to_book": 8.741,
+      "book_value_issue": null,
+      "market_cap": 85758599168.0,
+      "market_cap_issue": null,
+      "upside_pct": 14.46,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 50.2917
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "name": "Nvidia",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "close": 123.28,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -7.18,
+      "change_1m_pct": -21.05,
+      "consensus_target": 232.0731,
+      "target_median": 230.0,
+      "target_high": 350.0,
+      "target_low": 135.0,
+      "target_dispersion_pct": 92.64,
+      "range_source": "yahoo",
+      "analyst_count": 58,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.66154,
+      "recommendation_key": "buy",
+      "book_value": 11.082,
+      "price_to_book": 11.124,
+      "book_value_issue": null,
+      "market_cap": 3306480205824.0,
+      "market_cap_issue": null,
+      "upside_pct": 88.25,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 232.0731
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "PDD",
+      "name": "PDD Holdings Inc.",
+      "sector": "Unknown",
+      "sub_industry": "",
+      "close": 86.53,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -2.91,
+      "change_1m_pct": 10.78,
+      "consensus_target": 113.5954,
+      "target_median": 111.824715,
+      "target_high": 151.25896,
+      "target_low": 84.57684,
+      "target_dispersion_pct": 58.7,
+      "range_source": "yahoo",
+      "analyst_count": 33,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.67647,
+      "recommendation_key": "buy",
+      "book_value": 50.59554,
+      "price_to_book": 1.71,
+      "book_value_issue": null,
+      "market_cap": 122824884224.0,
+      "market_cap_issue": null,
+      "upside_pct": 31.28,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 113.5954
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "ROST",
+      "name": "Ross Stores",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Apparel Retail",
+      "close": 197.99,
+      "close_date": "2026-12-16",
+      "change_1w_pct": 1.54,
+      "change_1m_pct": -11.21,
+      "consensus_target": 264.7895,
+      "target_median": 275.0,
+      "target_high": 307.0,
+      "target_low": 187.0,
+      "target_dispersion_pct": 45.32,
+      "range_source": "yahoo",
+      "analyst_count": 19,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.57143,
+      "recommendation_key": "buy",
+      "book_value": 21.743,
+      "price_to_book": 9.106,
+      "book_value_issue": null,
+      "market_cap": 63039070208.0,
+      "market_cap_issue": null,
+      "upside_pct": 33.74,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 264.7895
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "SNDK",
+      "name": "Sandisk",
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "close": 92.01,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -1.51,
+      "change_1m_pct": -9.03,
+      "consensus_target": 223.0729,
+      "target_median": 228.125,
+      "target_high": 375.0,
+      "target_low": 85.0,
+      "target_dispersion_pct": 130.0,
+      "range_source": "yahoo",
+      "analyst_count": 24,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.48,
+      "recommendation_key": "strong_buy",
+      "book_value": 15.741,
+      "price_to_book": 5.845,
+      "book_value_issue": null,
+      "market_cap": 109904306176.0,
+      "market_cap_issue": null,
+      "upside_pct": 142.44,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 223.0729
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
+      "sector": "Information Technology",
+      "sub_industry": "Systems Software",
+      "close": 455.27,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -0.13,
+      "change_1m_pct": 44.03,
+      "consensus_target": 428.8033,
+      "target_median": 430.0,
+      "target_high": 550.0,
+      "target_low": 190.0,
+      "target_dispersion_pct": 83.95,
+      "range_source": "yahoo",
+      "analyst_count": 51,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.64815,
+      "recommendation_key": "buy",
+      "book_value": 35.0,
+      "price_to_book": 13.008,
+      "book_value_issue": null,
+      "market_cap": 382577770496.0,
+      "market_cap_issue": null,
+      "upside_pct": -5.81,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 428.8033
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "SPCX",
+      "name": "Space Exploration Technologies Corp",
+      "sector": "Unknown",
+      "sub_industry": "",
+      "close": 147.21,
+      "close_date": "2026-12-16",
+      "change_1w_pct": 6.69,
+      "change_1m_pct": 7.17,
+      "consensus_target": 252.4185,
+      "target_median": 245.0,
+      "target_high": 800.0,
+      "target_low": 70.0,
+      "target_dispersion_pct": 289.2,
+      "range_source": "yahoo",
+      "analyst_count": 39,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.7381,
+      "recommendation_key": "buy",
+      "book_value": 13.018,
+      "price_to_book": 11.308,
+      "book_value_issue": null,
+      "market_cap": 2069890072576.0,
+      "market_cap_issue": null,
+      "upside_pct": 71.47,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 252.4185
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "TTWO",
+      "name": "Take-Two Interactive",
+      "sector": "Communication Services",
+      "sub_industry": "Interactive Home Entertainment",
+      "close": 201.58,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -16.19,
+      "change_1m_pct": -5.57,
+      "consensus_target": 290.14,
+      "target_median": 295.5,
+      "target_high": 350.0,
+      "target_low": 170.0,
+      "target_dispersion_pct": 62.04,
+      "range_source": "yahoo",
+      "analyst_count": 28,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.21429,
+      "recommendation_key": "strong_buy",
+      "book_value": 19.624,
+      "price_to_book": 10.272,
+      "book_value_issue": null,
+      "market_cap": 38470500352.0,
+      "market_cap_issue": null,
+      "upside_pct": 43.93,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 290.14
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "VRTX",
+      "name": "Vertex Pharmaceuticals",
+      "sector": "Health Care",
+      "sub_industry": "Biotechnology",
+      "close": 516.94,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -4.46,
+      "change_1m_pct": -3.88,
+      "consensus_target": 598.1429,
+      "target_median": 619.5,
+      "target_high": 725.0,
+      "target_low": 350.0,
+      "target_dispersion_pct": 62.69,
+      "range_source": "yahoo",
+      "analyst_count": 28,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.5625,
+      "recommendation_key": "buy",
+      "book_value": 82.468,
+      "price_to_book": 6.268,
+      "book_value_issue": null,
+      "market_cap": 133956624384.0,
+      "market_cap_issue": null,
+      "upside_pct": 15.71,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 598.1429
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "ADSK",
+      "name": "Autodesk",
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "close": 216.81,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -8.69,
+      "change_1m_pct": -18.35,
+      "consensus_target": 306.9497,
+      "target_median": 307.5,
+      "target_high": 370.0,
+      "target_low": 215.0,
+      "target_dispersion_pct": 50.5,
+      "range_source": "yahoo",
+      "analyst_count": 34,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.5,
+      "recommendation_key": "strong_buy",
+      "book_value": 18.361,
+      "price_to_book": 11.808,
+      "book_value_issue": null,
+      "market_cap": 45454241792.0,
+      "market_cap_issue": null,
+      "upside_pct": 41.58,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 306.9497
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "ARM",
+      "name": "Arm Holdings plc",
+      "sector": "Unknown",
+      "sub_industry": "",
+      "close": 170.79,
+      "close_date": "2026-12-16",
+      "change_1w_pct": 5.99,
+      "change_1m_pct": -2.43,
+      "consensus_target": 267.73,
+      "target_median": 265.0,
+      "target_high": 500.0,
+      "target_low": 125.0,
+      "target_dispersion_pct": 140.07,
+      "range_source": "yahoo",
+      "analyst_count": 40,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.88636,
+      "recommendation_key": "buy",
+      "book_value": 8.493,
+      "price_to_book": 20.11,
+      "book_value_issue": null,
+      "market_cap": 206081998848.0,
+      "market_cap_issue": null,
+      "upside_pct": 56.76,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 267.73
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "FTNT",
+      "name": "Fortinet",
+      "sector": "Information Technology",
+      "sub_industry": "Systems Software",
+      "close": 174.13,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -0.96,
+      "change_1m_pct": 41.26,
+      "consensus_target": 150.3686,
+      "target_median": 141.5,
+      "target_high": 240.0,
+      "target_low": 110.0,
+      "target_dispersion_pct": 86.45,
+      "range_source": "yahoo",
+      "analyst_count": 36,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.86047,
+      "recommendation_key": "hold",
+      "book_value": 3.059,
+      "price_to_book": 56.924,
+      "book_value_issue": null,
+      "market_cap": 131865706496.0,
+      "market_cap_issue": null,
+      "upside_pct": -13.65,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 150.3686
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "GILD",
+      "name": "Gilead Sciences",
+      "sector": "Health Care",
+      "sub_industry": "Biotechnology",
+      "close": 155.24,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -9.52,
+      "change_1m_pct": -7.36,
+      "consensus_target": 178.2308,
+      "target_median": 182.5,
+      "target_high": 200.0,
+      "target_low": 131.0,
+      "target_dispersion_pct": 38.71,
+      "range_source": "yahoo",
+      "analyst_count": 26,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.72414,
+      "recommendation_key": "buy",
+      "book_value": 10.508,
+      "price_to_book": 14.774,
+      "book_value_issue": null,
+      "market_cap": 191706726400.0,
+      "market_cap_issue": null,
+      "upside_pct": 14.81,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 178.2308
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "LIN",
+      "name": "Linde plc",
+      "sector": "Materials",
+      "sub_industry": "Industrial Gases",
+      "close": 487.91,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -6.16,
+      "change_1m_pct": -6.79,
+      "consensus_target": 558.1259,
+      "target_median": 565.0,
+      "target_high": 610.0,
+      "target_low": 420.0,
+      "target_dispersion_pct": 34.04,
+      "range_source": "yahoo",
+      "analyst_count": 27,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.65517,
+      "recommendation_key": "buy",
+      "book_value": 85.871,
+      "price_to_book": 5.682,
+      "book_value_issue": null,
+      "market_cap": 225979400192.0,
+      "market_cap_issue": null,
+      "upside_pct": 14.39,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 558.1259
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "CMCSA",
+      "name": "Comcast",
+      "sector": "Communication Services",
+      "sub_industry": "Cable & Satellite",
+      "close": 25.59,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -5.82,
+      "change_1m_pct": -0.04,
+      "consensus_target": 29.2727,
+      "target_median": 30.25,
+      "target_high": 42.0,
+      "target_low": 17.0,
+      "target_dispersion_pct": 85.4,
+      "range_source": "yahoo",
+      "analyst_count": 22,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.46154,
+      "recommendation_key": "buy",
+      "book_value": 26.071,
+      "price_to_book": 0.982,
+      "book_value_issue": null,
+      "market_cap": 90692698112.0,
+      "market_cap_issue": null,
+      "upside_pct": 14.39,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 29.2727
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "EXC",
+      "name": "Exelon",
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "close": 42.79,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -5.25,
+      "change_1m_pct": -7.9,
+      "consensus_target": 48.3529,
+      "target_median": 48.0,
+      "target_high": 58.0,
+      "target_low": 44.0,
+      "target_dispersion_pct": 28.95,
+      "range_source": "yahoo",
+      "analyst_count": 17,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.72727,
+      "recommendation_key": "hold",
+      "book_value": 29.116,
+      "price_to_book": 1.47,
+      "book_value_issue": null,
+      "market_cap": 44790329344.0,
+      "market_cap_issue": null,
+      "upside_pct": 13.0,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 48.3529
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group N.V.",
+      "sector": "Unknown",
+      "sub_industry": "",
+      "close": 93.4,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -6.7,
+      "change_1m_pct": -12.82,
+      "consensus_target": 220.8637,
+      "target_median": 219.0,
+      "target_high": 380.0,
+      "target_low": 84.0,
+      "target_dispersion_pct": 134.02,
+      "range_source": "yahoo",
+      "analyst_count": 22,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.83333,
+      "recommendation_key": "buy",
+      "book_value": 41.987,
+      "price_to_book": 2.224,
+      "book_value_issue": null,
+      "market_cap": 29975629824.0,
+      "market_cap_issue": null,
+      "upside_pct": 136.47,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 220.8637
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "ODFL",
+      "name": "Old Dominion",
+      "sector": "Industrials",
+      "sub_industry": "Cargo Ground Transportation",
+      "close": 162.42,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -8.31,
+      "change_1m_pct": -6.81,
+      "consensus_target": 212.1905,
+      "target_median": 212.0,
+      "target_high": 245.0,
+      "target_low": 158.0,
+      "target_dispersion_pct": 41.0,
+      "range_source": "yahoo",
+      "analyst_count": 21,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.08333,
+      "recommendation_key": "buy",
+      "book_value": 22.609,
+      "price_to_book": 7.184,
+      "book_value_issue": null,
+      "market_cap": 34548768768.0,
+      "market_cap_issue": null,
+      "upside_pct": 30.64,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 212.1905
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "TXN",
+      "name": "Texas Instruments",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "close": 273.26,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -3.96,
+      "change_1m_pct": -7.12,
+      "consensus_target": 341.5517,
+      "target_median": 340.0,
+      "target_high": 422.0,
+      "target_low": 278.0,
+      "target_dispersion_pct": 42.16,
+      "range_source": "yahoo",
+      "analyst_count": 29,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.91429,
+      "recommendation_key": "buy",
+      "book_value": 20.99,
+      "price_to_book": 13.019,
+      "book_value_issue": null,
+      "market_cap": 265797517312.0,
+      "market_cap_issue": null,
+      "upside_pct": 24.99,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 341.5517
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "XEL",
+      "name": "Xcel Energy",
+      "sector": "Utilities",
+      "sub_industry": "Multi-Utilities",
+      "close": 76.7,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -3.27,
+      "change_1m_pct": -5.55,
+      "consensus_target": 90.9,
+      "target_median": 92.0,
+      "target_high": 103.0,
+      "target_low": 76.0,
+      "target_dispersion_pct": 29.7,
+      "range_source": "yahoo",
+      "analyst_count": 20,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.42857,
+      "recommendation_key": "strong_buy",
+      "book_value": 40.152,
+      "price_to_book": 1.91,
+      "book_value_issue": null,
+      "market_cap": 49783779328.0,
+      "market_cap_issue": null,
+      "upside_pct": 18.51,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 90.9
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "CSX",
+      "name": "CSX Corporation",
+      "sector": "Industrials",
+      "sub_industry": "Rail Transportation",
+      "close": 46.82,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -5.79,
+      "change_1m_pct": -10.01,
+      "consensus_target": 53.503,
+      "target_median": 54.57,
+      "target_high": 60.0,
+      "target_low": 32.0,
+      "target_dispersion_pct": 52.33,
+      "range_source": "yahoo",
+      "analyst_count": 23,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.08,
+      "recommendation_key": "buy",
+      "book_value": 7.804,
+      "price_to_book": 5.999,
+      "book_value_issue": null,
+      "market_cap": 87008403456.0,
+      "market_cap_issue": null,
+      "upside_pct": 14.27,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 53.503
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "MRVL",
+      "name": "Marvell Technology",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "close": 159.15,
+      "close_date": "2026-12-16",
+      "change_1w_pct": 3.42,
+      "change_1m_pct": 9.49,
+      "consensus_target": 254.8569,
+      "target_median": 250.0,
+      "target_high": 370.0,
+      "target_low": 145.0,
+      "target_dispersion_pct": 88.28,
+      "range_source": "yahoo",
+      "analyst_count": 38,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.40476,
+      "recommendation_key": "strong_buy",
+      "book_value": 16.887,
+      "price_to_book": 9.424,
+      "book_value_issue": null,
+      "market_cap": 159012601856.0,
+      "market_cap_issue": null,
+      "upside_pct": 60.14,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 254.8569
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "REGN",
+      "name": "Regeneron Pharmaceuticals",
+      "sector": "Health Care",
+      "sub_industry": "Biotechnology",
+      "close": 1022.52,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -2.8,
+      "change_1m_pct": 7.36,
+      "consensus_target": 1030.1589,
+      "target_median": 1045.0,
+      "target_high": 1242.0,
+      "target_low": 812.0,
+      "target_dispersion_pct": 41.74,
+      "range_source": "yahoo",
+      "analyst_count": 28,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.7931,
+      "recommendation_key": "buy",
+      "book_value": 333.926,
+      "price_to_book": 3.062,
+      "book_value_issue": null,
+      "market_cap": 105901637632.0,
+      "market_cap_issue": null,
+      "upside_pct": 0.75,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 1030.1589
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "RKLB",
+      "name": "Rocket Lab Corporation",
+      "sector": "Unknown",
+      "sub_industry": "",
+      "close": 53.79,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -7.35,
+      "change_1m_pct": -6.24,
+      "consensus_target": 90.3182,
+      "target_median": 95.0,
+      "target_high": 127.0,
+      "target_low": 40.0,
+      "target_dispersion_pct": 96.33,
+      "range_source": "yahoo",
+      "analyst_count": 22,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.77273,
+      "recommendation_key": "buy",
+      "book_value": 9.078,
+      "price_to_book": 5.925,
+      "book_value_issue": null,
+      "market_cap": 38191169536.0,
+      "market_cap_issue": null,
+      "upside_pct": 67.91,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 90.3182
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "WMT",
+      "name": "Walmart",
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "close": 119.43,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -5.38,
+      "change_1m_pct": -6.99,
+      "consensus_target": 136.8049,
+      "target_median": 140.0,
+      "target_high": 155.0,
+      "target_low": 81.0,
+      "target_dispersion_pct": 54.09,
+      "range_source": "yahoo",
+      "analyst_count": 41,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.54545,
+      "recommendation_key": "buy",
+      "book_value": 12.651,
+      "price_to_book": 9.44,
+      "book_value_issue": null,
+      "market_cap": 951166631936.0,
+      "market_cap_issue": null,
+      "upside_pct": 14.55,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 136.8049
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "close": 326.57,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -7.3,
+      "change_1m_pct": -7.43,
+      "consensus_target": 350.3321,
+      "target_median": 360.0,
+      "target_high": 425.0,
+      "target_low": 250.0,
+      "target_dispersion_pct": 49.95,
+      "range_source": "yahoo",
+      "analyst_count": 38,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.15909,
+      "recommendation_key": "buy",
+      "book_value": 7.713,
+      "price_to_book": 42.34,
+      "book_value_issue": null,
+      "market_cap": 4777164406784.0,
+      "market_cap_issue": null,
+      "upside_pct": 7.28,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 350.3321
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "APP",
+      "name": "AppLovin",
+      "sector": "Communication Services",
+      "sub_industry": "Advertising",
+      "close": 448.21,
+      "close_date": "2026-12-16",
+      "change_1w_pct": 2.57,
+      "change_1m_pct": 7.95,
+      "consensus_target": 487.1591,
+      "target_median": 470.0,
+      "target_high": 655.0,
+      "target_low": 347.0,
+      "target_dispersion_pct": 63.22,
+      "range_source": "yahoo",
+      "analyst_count": 34,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.5,
+      "recommendation_key": "strong_buy",
+      "book_value": 9.956,
+      "price_to_book": 45.019,
+      "book_value_issue": null,
+      "market_cap": 149121433600.0,
+      "market_cap_issue": null,
+      "upside_pct": 8.69,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 487.1591
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "FANG",
+      "name": "Diamondback Energy",
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Exploration & Production",
+      "close": 162.59,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -10.79,
+      "change_1m_pct": -8.35,
+      "consensus_target": 233.5333,
+      "target_median": 230.5,
+      "target_high": 265.0,
+      "target_low": 185.0,
+      "target_dispersion_pct": 34.26,
+      "range_source": "yahoo",
+      "analyst_count": 30,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.5,
+      "recommendation_key": "strong_buy",
+      "book_value": 139.542,
+      "price_to_book": 1.165,
+      "book_value_issue": null,
+      "market_cap": 46478655488.0,
+      "market_cap_issue": null,
+      "upside_pct": 43.63,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 233.5333
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "IDXX",
+      "name": "Idexx Laboratories",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "close": 699.07,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -2.84,
+      "change_1m_pct": -0.23,
+      "consensus_target": 724.6667,
+      "target_median": 737.5,
+      "target_high": 810.0,
+      "target_low": 470.0,
+      "target_dispersion_pct": 46.92,
+      "range_source": "yahoo",
+      "analyst_count": 12,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.21429,
+      "recommendation_key": "buy",
+      "book_value": 23.724,
+      "price_to_book": 29.467,
+      "book_value_issue": null,
+      "market_cap": 55694012416.0,
+      "market_cap_issue": null,
+      "upside_pct": 3.66,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 724.6667
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "KDP",
+      "name": "Keurig Dr Pepper",
+      "sector": "Consumer Staples",
+      "sub_industry": "Soft Drinks & Non-alcoholic Beverages",
+      "close": 32.33,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -5.41,
+      "change_1m_pct": -9.13,
+      "consensus_target": 38.775,
+      "target_median": 40.0,
+      "target_high": 42.0,
+      "target_low": 32.0,
+      "target_dispersion_pct": 25.79,
+      "range_source": "yahoo",
+      "analyst_count": 20,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.90476,
+      "recommendation_key": "buy",
+      "book_value": 18.683,
+      "price_to_book": 1.73,
+      "book_value_issue": null,
+      "market_cap": 46797217792.0,
+      "market_cap_issue": null,
+      "upside_pct": 19.94,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 38.775
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms",
+      "sector": "Communication Services",
+      "sub_industry": "Interactive Media & Services",
+      "close": 677.91,
+      "close_date": "2026-12-16",
+      "change_1w_pct": 4.11,
+      "change_1m_pct": 8.22,
+      "consensus_target": 841.3071,
+      "target_median": 850.0,
+      "target_high": 1050.0,
+      "target_low": 685.0,
+      "target_dispersion_pct": 43.38,
+      "range_source": "yahoo",
+      "analyst_count": 59,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.39683,
+      "recommendation_key": "strong_buy",
+      "book_value": 106.567,
+      "price_to_book": 6.361,
+      "book_value_issue": null,
+      "market_cap": 1799082475520.0,
+      "market_cap_issue": null,
+      "upside_pct": 24.1,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 841.3071
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "MSTR",
+      "name": "Strategy Inc",
+      "sector": "Unknown",
+      "sub_industry": "",
+      "close": 53.63,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -23.5,
+      "change_1m_pct": -47.95,
+      "consensus_target": 224.2667,
+      "target_median": 200.0,
+      "target_high": 435.0,
+      "target_low": 160.0,
+      "target_dispersion_pct": 122.62,
+      "range_source": "yahoo",
+      "analyst_count": 15,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.25,
+      "recommendation_key": "strong_buy",
+      "book_value": 131.384,
+      "price_to_book": 0.408,
+      "book_value_issue": null,
+      "market_cap": 25615204352.0,
+      "market_cap_issue": null,
+      "upside_pct": 318.17,
+      "implausible": true,
+      "source_targets": {
+        "yahoo": 224.2667
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "目標價相對現價偏離 318%，疑似資料異常，已標記但未剔除",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "PCAR",
+      "name": "Paccar",
+      "sector": "Industrials",
+      "sub_industry": "Construction Machinery & Heavy Transportation Equipment",
+      "close": 103.07,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -7.04,
+      "change_1m_pct": -2.33,
+      "consensus_target": 125.9762,
+      "target_median": 121.5,
+      "target_high": 150.0,
+      "target_low": 113.0,
+      "target_dispersion_pct": 29.37,
+      "range_source": "yahoo",
+      "analyst_count": 16,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.0,
+      "recommendation_key": "buy",
+      "book_value": 39.756,
+      "price_to_book": 2.593,
+      "book_value_issue": null,
+      "market_cap": 54366941184.0,
+      "market_cap_issue": null,
+      "upside_pct": 22.22,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 125.9762
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "CPRT",
+      "name": "Copart",
+      "sector": "Industrials",
+      "sub_industry": "Diversified Support Services",
+      "close": 32.84,
+      "close_date": "2026-12-16",
+      "change_1w_pct": 7.39,
+      "change_1m_pct": 2.37,
+      "consensus_target": 38.4545,
+      "target_median": 36.0,
+      "target_high": 55.0,
+      "target_low": 23.0,
+      "target_dispersion_pct": 83.22,
+      "range_source": "yahoo",
+      "analyst_count": 11,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.15385,
+      "recommendation_key": "buy",
+      "book_value": 9.701,
+      "price_to_book": 3.385,
+      "book_value_issue": null,
+      "market_cap": 28409587712.0,
+      "market_cap_issue": null,
+      "upside_pct": 17.1,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 38.4545
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike",
+      "sector": "Information Technology",
+      "sub_industry": "Systems Software",
+      "close": 235.13,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -4.56,
+      "change_1m_pct": 5.34,
+      "consensus_target": 256.1638,
+      "target_median": 260.0,
+      "target_high": 320.0,
+      "target_low": 174.0,
+      "target_dispersion_pct": 56.99,
+      "range_source": "yahoo",
+      "analyst_count": 47,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.5625,
+      "recommendation_key": "buy",
+      "book_value": 5.737,
+      "price_to_book": 40.985,
+      "book_value_issue": null,
+      "market_cap": 248476827648.0,
+      "market_cap_issue": null,
+      "upside_pct": 8.95,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 256.1638
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "AMGN",
+      "name": "Amgen",
+      "sector": "Health Care",
+      "sub_industry": "Biotechnology",
+      "close": 466.91,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -3.11,
+      "change_1m_pct": 0.99,
+      "consensus_target": 445.0457,
+      "target_median": 446.0,
+      "target_high": 550.0,
+      "target_low": 230.0,
+      "target_dispersion_pct": 71.9,
+      "range_source": "yahoo",
+      "analyst_count": 30,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.6,
+      "recommendation_key": "hold",
+      "book_value": 26.534,
+      "price_to_book": 17.597,
+      "book_value_issue": null,
+      "market_cap": 255283183616.0,
+      "market_cap_issue": null,
+      "upside_pct": -4.68,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 445.0457
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Broadline Retail",
+      "close": 250.29,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -2.82,
+      "change_1m_pct": -2.89,
+      "consensus_target": 327.2036,
+      "target_median": 330.0,
+      "target_high": 405.0,
+      "target_low": 230.0,
+      "target_dispersion_pct": 53.48,
+      "range_source": "yahoo",
+      "analyst_count": 61,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.31746,
+      "recommendation_key": "strong_buy",
+      "book_value": 56.757,
+      "price_to_book": 4.41,
+      "book_value_issue": null,
+      "market_cap": 2805252227072.0,
+      "market_cap_issue": null,
+      "upside_pct": 30.73,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 327.2036
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "BKR",
+      "name": "Baker Hughes",
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Equipment & Services",
+      "close": 44.39,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -8.89,
+      "change_1m_pct": -7.41,
+      "consensus_target": 68.5652,
+      "target_median": 70.0,
+      "target_high": 85.0,
+      "target_low": 50.0,
+      "target_dispersion_pct": 51.05,
+      "range_source": "yahoo",
+      "analyst_count": 23,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.5,
+      "recommendation_key": "strong_buy",
+      "book_value": 20.281,
+      "price_to_book": 2.189,
+      "book_value_issue": null,
+      "market_cap": 45423411200.0,
+      "market_cap_issue": null,
+      "upside_pct": 54.46,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 68.5652
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "DXCM",
+      "name": "Dexcom",
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "close": 77.87,
+      "close_date": "2026-12-16",
+      "change_1w_pct": 0.01,
+      "change_1m_pct": -4.58,
+      "consensus_target": 97.3333,
+      "target_median": 96.0,
+      "target_high": 115.0,
+      "target_low": 78.0,
+      "target_dispersion_pct": 38.01,
+      "range_source": "yahoo",
+      "analyst_count": 27,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.51724,
+      "recommendation_key": "buy",
+      "book_value": 6.797,
+      "price_to_book": 11.457,
+      "book_value_issue": null,
+      "market_cap": 29649598464.0,
+      "market_cap_issue": null,
+      "upside_pct": 24.99,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 97.3333
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "FAST",
+      "name": "Fastenal",
+      "sector": "Industrials",
+      "sub_industry": "Trading Companies & Distributors",
+      "close": 51.24,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -4.12,
+      "change_1m_pct": -7.02,
+      "consensus_target": 51.3769,
+      "target_median": 53.0,
+      "target_high": 60.0,
+      "target_low": 39.9,
+      "target_dispersion_pct": 39.12,
+      "range_source": "yahoo",
+      "analyst_count": 13,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.94444,
+      "recommendation_key": "hold",
+      "book_value": 3.617,
+      "price_to_book": 14.166,
+      "book_value_issue": null,
+      "market_cap": 59476111360.0,
+      "market_cap_issue": null,
+      "upside_pct": 0.27,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 51.3769
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "MCHP",
+      "name": "Microchip Technology",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "close": 59.3,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -2.64,
+      "change_1m_pct": 1.13,
+      "consensus_target": 84.88,
+      "target_median": 85.0,
+      "target_high": 120.0,
+      "target_low": 62.0,
+      "target_dispersion_pct": 68.33,
+      "range_source": "yahoo",
+      "analyst_count": 25,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.5,
+      "recommendation_key": "strong_buy",
+      "book_value": 12.202,
+      "price_to_book": 4.86,
+      "book_value_issue": null,
+      "market_cap": 34612621312.0,
+      "market_cap_issue": null,
+      "upside_pct": 43.14,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 84.88
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "ADBE",
+      "name": "Adobe Inc.",
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "close": 201.28,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -3.28,
+      "change_1m_pct": -18.18,
+      "consensus_target": 232.0006,
+      "target_median": 220.0,
+      "target_high": 360.0,
+      "target_low": 140.0,
+      "target_dispersion_pct": 94.83,
+      "range_source": "yahoo",
+      "analyst_count": 32,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 3.0,
+      "recommendation_key": "hold",
+      "book_value": 31.424,
+      "price_to_book": 6.405,
+      "book_value_issue": null,
+      "market_cap": 78793539584.0,
+      "market_cap_issue": null,
+      "upside_pct": 15.26,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 232.0006
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "close": 360.68,
+      "close_date": "2026-12-16",
+      "change_1w_pct": 14.01,
+      "change_1m_pct": 8.18,
+      "consensus_target": 502.0651,
+      "target_median": 490.0,
+      "target_high": 690.0,
+      "target_low": 350.0,
+      "target_dispersion_pct": 67.72,
+      "range_source": "yahoo",
+      "analyst_count": 47,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.28,
+      "recommendation_key": "strong_buy",
+      "book_value": 23.538,
+      "price_to_book": 15.323,
+      "book_value_issue": null,
+      "market_cap": 1857180663808.0,
+      "market_cap_issue": null,
+      "upside_pct": 39.2,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 502.0651
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "DDOG",
+      "name": "Datadog",
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "close": 186.3,
+      "close_date": "2026-12-16",
+      "change_1w_pct": 0.8,
+      "change_1m_pct": 7.78,
+      "consensus_target": 267.5073,
+      "target_median": 275.0,
+      "target_high": 330.0,
+      "target_low": 168.75,
+      "target_dispersion_pct": 60.28,
+      "range_source": "yahoo",
+      "analyst_count": 48,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.40816,
+      "recommendation_key": "strong_buy",
+      "book_value": 13.062,
+      "price_to_book": 14.263,
+      "book_value_issue": null,
+      "market_cap": 72652595200.0,
+      "market_cap_issue": null,
+      "upside_pct": 43.59,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 267.5073
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Netflix",
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "close": 59.6,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -0.57,
+      "change_1m_pct": -1.89,
+      "consensus_target": 83.2409,
+      "target_median": 80.5,
+      "target_high": 126.0,
+      "target_low": 57.0,
+      "target_dispersion_pct": 82.89,
+      "range_source": "yahoo",
+      "analyst_count": 44,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.96154,
+      "recommendation_key": "buy",
+      "book_value": 7.132,
+      "price_to_book": 8.357,
+      "book_value_issue": null,
+      "market_cap": 248350588928.0,
+      "market_cap_issue": null,
+      "upside_pct": 39.67,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 83.2409
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "ORLY",
+      "name": "O'Reilly Automotive",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automotive Retail",
+      "close": 85.93,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -5.72,
+      "change_1m_pct": -7.3,
+      "consensus_target": 106.4074,
+      "target_median": 108.0,
+      "target_high": 122.0,
+      "target_low": 91.0,
+      "target_dispersion_pct": 29.13,
+      "range_source": "yahoo",
+      "analyst_count": 27,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.56667,
+      "recommendation_key": "buy",
+      "book_value": -2.601,
+      "price_to_book": null,
+      "book_value_issue": "negative",
+      "market_cap": 69858443264.0,
+      "market_cap_issue": null,
+      "upside_pct": 23.83,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 106.4074
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "每股淨值為負（-2.60），股價淨值比不適用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "ROP",
+      "name": "Roper Technologies",
+      "sector": "Information Technology",
+      "sub_industry": "Electronic Equipment & Instruments",
+      "close": 445.35,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -7.93,
+      "change_1m_pct": -7.93,
+      "consensus_target": 471.8207,
+      "target_median": 485.0,
+      "target_high": 550.0,
+      "target_low": 335.0,
+      "target_dispersion_pct": 45.57,
+      "range_source": "yahoo",
+      "analyst_count": 14,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.36842,
+      "recommendation_key": "buy",
+      "book_value": 193.663,
+      "price_to_book": 2.3,
+      "book_value_issue": null,
+      "market_cap": 44112809984.0,
+      "market_cap_issue": null,
+      "upside_pct": 5.94,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 471.8207
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "STX",
+      "name": "Seagate Technology",
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "close": 567.56,
+      "close_date": "2026-12-16",
+      "change_1w_pct": 5.51,
+      "change_1m_pct": 13.74,
+      "consensus_target": 975.875,
+      "target_median": 1000.0,
+      "target_high": 1588.0,
+      "target_low": 520.0,
+      "target_dispersion_pct": 109.44,
+      "range_source": "yahoo",
+      "analyst_count": 24,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.5,
+      "recommendation_key": "strong_buy",
+      "book_value": 15.032,
+      "price_to_book": 37.757,
+      "book_value_issue": null,
+      "market_cap": 144802562048.0,
+      "market_cap_issue": null,
+      "upside_pct": 71.94,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 975.875
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "PYPL",
+      "name": "PayPal",
+      "sector": "Financials",
+      "sub_industry": "Transaction & Payment Processing Services",
+      "close": 53.67,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -5.53,
+      "change_1m_pct": -8.77,
+      "consensus_target": 57.0771,
+      "target_median": 58.0,
+      "target_high": 80.0,
+      "target_low": 36.0,
+      "target_dispersion_pct": 77.09,
+      "range_source": "yahoo",
+      "analyst_count": 35,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 3.02222,
+      "recommendation_key": "hold",
+      "book_value": 23.277,
+      "price_to_book": 2.306,
+      "book_value_issue": null,
+      "market_cap": 45054906368.0,
+      "market_cap_issue": null,
+      "upside_pct": 6.35,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 57.0771
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "TER",
+      "name": "Teradyne",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductor Materials & Equipment",
+      "close": 237.69,
+      "close_date": "2026-12-16",
+      "change_1w_pct": 3.95,
+      "change_1m_pct": 2.5,
+      "consensus_target": 376.8125,
+      "target_median": 387.5,
+      "target_high": 500.0,
+      "target_low": 240.0,
+      "target_dispersion_pct": 69.0,
+      "range_source": "yahoo",
+      "analyst_count": 16,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.55556,
+      "recommendation_key": "buy",
+      "book_value": 23.618,
+      "price_to_book": 10.064,
+      "book_value_issue": null,
+      "market_cap": 39843037184.0,
+      "market_cap_issue": null,
+      "upside_pct": 58.53,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 376.8125
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "TMUS",
+      "name": "T-Mobile US",
+      "sector": "Communication Services",
+      "sub_industry": "Wireless Telecommunication Services",
+      "close": 154.07,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -5.57,
+      "change_1m_pct": -9.38,
+      "consensus_target": 222.8333,
+      "target_median": 222.5,
+      "target_high": 296.0,
+      "target_low": 170.0,
+      "target_dispersion_pct": 56.54,
+      "range_source": "yahoo",
+      "analyst_count": 24,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.55556,
+      "recommendation_key": "buy",
+      "book_value": 52.978,
+      "price_to_book": 2.908,
+      "book_value_issue": null,
+      "market_cap": 165754961920.0,
+      "market_cap_issue": null,
+      "upside_pct": 44.63,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 222.8333
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "close": 363.56,
+      "close_date": "2026-12-16",
+      "change_1w_pct": 4.17,
+      "change_1m_pct": -4.26,
+      "consensus_target": 406.7221,
+      "target_median": 430.0,
+      "target_high": 600.0,
+      "target_low": 128.11,
+      "target_dispersion_pct": 116.02,
+      "range_source": "yahoo",
+      "analyst_count": 43,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.31915,
+      "recommendation_key": "buy",
+      "book_value": 22.588,
+      "price_to_book": 16.095,
+      "book_value_issue": null,
+      "market_cap": 1486355562496.0,
+      "market_cap_issue": null,
+      "upside_pct": 11.87,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 406.7221
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V. - New York Registry Shares",
+      "sector": "Unknown",
+      "sub_industry": "",
+      "close": 1329.46,
+      "close_date": "2026-12-16",
+      "change_1w_pct": 1.54,
+      "change_1m_pct": -5.5,
+      "consensus_target": 1979.4816,
+      "target_median": 2040.702,
+      "target_high": 2822.1653,
+      "target_low": 830.62054,
+      "target_dispersion_pct": 100.61,
+      "range_source": "yahoo",
+      "analyst_count": 16,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.36585,
+      "recommendation_key": "strong_buy",
+      "book_value": 1.1646203,
+      "price_to_book": 1141.539,
+      "book_value_issue": null,
+      "market_cap": 538120224768.0,
+      "market_cap_issue": null,
+      "upside_pct": 48.89,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 1979.4816
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "FER",
+      "name": "Ferrovial N.V.",
+      "sector": "Unknown",
+      "sub_industry": "",
+      "close": 61.58,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -0.31,
+      "change_1m_pct": -0.29,
+      "consensus_target": 67.3198,
+      "target_median": 68.2886,
+      "target_high": 75.58621,
+      "target_low": 58.0846,
+      "target_dispersion_pct": 26.0,
+      "range_source": "yahoo",
+      "analyst_count": 3,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.66667,
+      "recommendation_key": "hold",
+      "book_value": 8.915462,
+      "price_to_book": 6.907,
+      "book_value_issue": null,
+      "market_cap": 43064385536.0,
+      "market_cap_issue": null,
+      "upside_pct": 9.32,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 67.3198
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "低",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "LRCX",
+      "name": "Lam Research",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductor Materials & Equipment",
+      "close": 184.87,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -3.57,
+      "change_1m_pct": -12.31,
+      "consensus_target": 334.7333,
+      "target_median": 345.0,
+      "target_high": 435.0,
+      "target_low": 204.0,
+      "target_dispersion_pct": 69.01,
+      "range_source": "yahoo",
+      "analyst_count": 30,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.38235,
+      "recommendation_key": "strong_buy",
+      "book_value": 11.134,
+      "price_to_book": 16.604,
+      "book_value_issue": null,
+      "market_cap": 249396969472.0,
+      "market_cap_issue": null,
+      "upside_pct": 81.06,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 334.7333
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "sector": "Information Technology",
+      "sub_industry": "Systems Software",
+      "close": 422.29,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -7.77,
+      "change_1m_pct": -18.48,
+      "consensus_target": 634.695,
+      "target_median": 630.0,
+      "target_high": 870.0,
+      "target_low": 440.0,
+      "target_dispersion_pct": 67.75,
+      "range_source": "yahoo",
+      "analyst_count": 54,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 1.34483,
+      "recommendation_key": "strong_buy",
+      "book_value": 63.351,
+      "price_to_book": 6.666,
+      "book_value_issue": null,
+      "market_cap": 3261584637952.0,
+      "market_cap_issue": null,
+      "upside_pct": 50.3,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 634.695
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    },
+    {
+      "ticker": "QCOM",
+      "name": "Qualcomm",
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "close": 157.21,
+      "close_date": "2026-12-16",
+      "change_1w_pct": -2.34,
+      "change_1m_pct": -6.71,
+      "consensus_target": 185.4286,
+      "target_median": 177.5,
+      "target_high": 305.0,
+      "target_low": 100.0,
+      "target_dispersion_pct": 110.55,
+      "range_source": "yahoo",
+      "analyst_count": 28,
+      "basis": "consensus",
+      "firm_targets": [],
+      "duplicates_removed": 0,
+      "recommendation_mean": 2.62162,
+      "recommendation_key": "hold",
+      "book_value": 28.359,
+      "price_to_book": 5.544,
+      "book_value_issue": null,
+      "market_cap": 179770687488.0,
+      "market_cap_issue": null,
+      "upside_pct": 17.95,
+      "implausible": false,
+      "source_targets": {
+        "yahoo": 185.4286
+      },
+      "sources_used": [
+        "yahoo"
+      ],
+      "confidence": "中",
+      "notes": [
+        "finnhub：連續 5 檔以相同方式失敗（RuntimeError），研判此來源／方案不支援，本次執行已停用",
+        "逐機構來源：FMP 回應 402：免費方案不支援逐機構目標價端點（需付費方案），本次執行已停用此來源"
+      ]
+    }
+  ]
+}
