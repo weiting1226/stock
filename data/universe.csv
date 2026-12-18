@@ -694,7 +694,6 @@ AXTA,Axalta Coating Systems Ltd. Common Shares,N,False,common,nasdaqtrader
 AXTI,AXT Inc - Common Stock,NASDAQ,False,common,nasdaqtrader
 AYA,Aya Gold & Silver Inc. - Common Shares,NASDAQ,False,common,nasdaqtrader
 AYI,Acuity Inc. Common Stock,N,False,common,nasdaqtrader
-AYTU,"Aytu BioPharma, Inc.  - Common Stock",NASDAQ,False,common,nasdaqtrader
 AZ,A2Z Cust2Mate Solutions Corp. - Common Shares,NASDAQ,False,common,nasdaqtrader
 AZI,Autozi Internet Technology (Global) Ltd. - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 AZIO,"Azio AI Holdings, Inc. - Common stock",NASDAQ,False,common,nasdaqtrader
@@ -808,7 +807,6 @@ BDC,Belden Inc Common Stock,N,False,common,nasdaqtrader
 BDCI,BTC Development Corp. - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 BDCIU,BTC Development Corp. - Unit,NASDAQ,False,unit,nasdaqtrader
 BDCIW,BTC Development Corp. - Warrant,NASDAQ,False,warrant,nasdaqtrader
-BDCZ,"ETRACS MarketVector Business Development Companies Liquid Index ETN due April 26, 2041",P,False,common,nasdaqtrader
 BDJ,Blackrock Enhanced Equity Dividend Trust,N,False,common,nasdaqtrader
 BDL,"Flanigan's Enterprises, Inc. Common Stock",A,False,common,nasdaqtrader
 BDMD,Baird Medical Investment Holdings Ltd - Ordinary Share,NASDAQ,False,common,nasdaqtrader
@@ -1089,7 +1087,7 @@ BROS,Dutch Bros Inc. Class A Common Stock,N,False,common,nasdaqtrader
 BRRK,Bluerock Acquisition Corp. II - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 BRRKU,Bluerock Acquisition Corp. II - Units,NASDAQ,False,unit,nasdaqtrader
 BRRKW,Bluerock Acquisition Corp. II - Warrants,NASDAQ,False,warrant,nasdaqtrader
-BRSL,"Brightstar Lottery PLC Trading under the Legal Name to begin at the market open on July 21, 2025. Ordinary Shares",N,False,common,nasdaqtrader
+BRSL,Brightstar Lottery PLC,N,False,common,nasdaqtrader
 BRSP,"BrightSpire Capital, Inc. Class A Common Stock",N,False,common,nasdaqtrader
 BRT,BRT Apartments Corp. (MD) Common Stock,N,False,common,nasdaqtrader
 BRTM,B&R Technology Merger Corp. - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
@@ -3482,7 +3480,6 @@ IRAB,Iris Acquisition Corp II Class A Ordinary Shares,N,False,common,nasdaqtrade
 IRAB-U,"Iris Acquisition Corp II Units, each consisting of one Class A Ordinary Share and one-half of one redeemable Warrant",N,False,warrant,nasdaqtrader
 IRAB-W,"Iris Acquisition Corp II Redeemable Warrants, each whole warrant exercisable for one Class A Ordinary Share at an exercise price of $11.50 per share",N,False,warrant,nasdaqtrader
 IRD,"Opus Genetics, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
-IRDM,Iridium Communications Inc - Common Stock,NASDAQ,False,common,nasdaqtrader
 IREN,IREN Limited - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 IRHO,Iron Horse Acquisitions II Corp. - Common Stock,NASDAQ,False,common,nasdaqtrader
 IRHOR,Iron Horse Acquisitions II Corp. - Rights,NASDAQ,False,right,nasdaqtrader
@@ -3561,7 +3558,7 @@ JD,"JD.com, Inc. - American Depositary Shares",NASDAQ,False,common,nasdaqtrader
 JDZG,JIADE LIMITED - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 JEF,Jefferies Financial Group Inc. Common Stock,N,False,common,nasdaqtrader
 JELD,"JELD-WEN Holding, Inc. Common Stock",N,False,common,nasdaqtrader
-JEM,707 Cayman Holdings Limited - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
+JEM,707 Cayman Holdings Limited - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 JENA,Jena Acquisition Corporation II Class A Ordinary Shares,N,False,common,nasdaqtrader
 JENA-R,"Jena Acquisition Corporation II Rights, each right to acquire one-twentieth (1/20) of one Class A ordinary share",N,False,right,nasdaqtrader
 JENA-U,"Jena Acquisition Corporation II Units, each consisting of one Class A ordinary share and one right",N,False,unit,nasdaqtrader
@@ -6631,7 +6628,6 @@ TRGS,TRG Latin America Acquisitions Corp. - Class A Ordinary Shares,NASDAQ,False
 TRGSR,TRG Latin America Acquisitions Corp. - Rights,NASDAQ,False,right,nasdaqtrader
 TRGSU,TRG Latin America Acquisitions Corp. - Units,NASDAQ,False,unit,nasdaqtrader
 TRI,Thomson Reuters Corp - Common Shares,NASDAQ,False,common,nasdaqtrader
-TRIB,Trinity Biotech plc - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
 TRIN,Trinity Capital Inc. Common Stock,N,False,common,nasdaqtrader
 TRIP,"TripAdvisor, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 TRLN,"Treeline Biosciences, Inc.  - Common Stock",NASDAQ,False,common,nasdaqtrader
@@ -6767,7 +6763,6 @@ UCAR,U Power Limited - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 UCB,"United Community Banks, Inc. Common Stock",N,False,common,nasdaqtrader
 UCFI,CN Healthy Food Tech Group Corp. - Common Stock,NASDAQ,False,common,nasdaqtrader
 UCFIW,CN Healthy Food Tech Group Corp. - Warrant,NASDAQ,False,warrant,nasdaqtrader
-UCIB,"ETRACS UBS Bloomberg Constant Maturity Commodity Index (CMCI) Total Return ETN Series B due April 5, 2038",P,False,common,nasdaqtrader
 UCL,uCloudlink Group Inc. - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
 UCTT,"Ultra Clean Holdings, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 UDR,"UDR, Inc. Common Stock",N,False,common,nasdaqtrader
