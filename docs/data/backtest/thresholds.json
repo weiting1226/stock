@@ -1,8 +1,8 @@
 {
- "as_of": "2026-12-14",
+ "as_of": "2026-12-21",
  "objective": "sharpe",
  "period": {
-  "start": "2011-12-14",
+  "start": "2011-12-21",
   "end": "2026-08-10"
  },
  "candidates": 142,
@@ -12,14 +12,14 @@
   "sgov_center": -1.0,
   "buffer": 0.2,
   "metrics": {
-   "total_return_pct": 9742.25,
-   "cagr_pct": 36.78,
-   "volatility_pct": 35.78,
+   "total_return_pct": 9699.45,
+   "cagr_pct": 36.79,
+   "volatility_pct": 35.8,
    "sharpe": 1.058,
    "max_drawdown_pct": -41.78,
-   "win_rate_pct": 55.3,
-   "years": 14.65,
-   "days": 3682,
+   "win_rate_pct": 55.32,
+   "years": 14.63,
+   "days": 3677,
    "rebalances": 76
   },
   "warning": "在同一段歷史上挑出來的最佳值，必然偏樂觀，不可當成預期績效"
@@ -42,8 +42,8 @@
     "tqqq_center": 0.4,
     "sgov_center": -1.0,
     "buffer": 0.0,
-    "train_score": 1.373,
-    "train_cagr_pct": 56.69,
+    "train_score": 1.376,
+    "train_cagr_pct": 56.91,
     "test_return_pct": 0.84
    },
    {
@@ -52,8 +52,8 @@
     "tqqq_center": 0.8,
     "sgov_center": -1.0,
     "buffer": 0.1,
-    "train_score": 1.148,
-    "train_cagr_pct": 27.17,
+    "train_score": 1.149,
+    "train_cagr_pct": 27.18,
     "test_return_pct": -12.99
    },
    {
@@ -63,7 +63,7 @@
     "sgov_center": -1.0,
     "buffer": 0.3,
     "train_score": 0.928,
-    "train_cagr_pct": 21.9,
+    "train_cagr_pct": 21.89,
     "test_return_pct": 94.1
    },
    {
@@ -73,7 +73,7 @@
     "sgov_center": -1.0,
     "buffer": 0.3,
     "train_score": 1.211,
-    "train_cagr_pct": 31.88,
+    "train_cagr_pct": 31.9,
     "test_return_pct": 7.05
    },
    {
@@ -102,8 +102,8 @@
     "tqqq_center": 0.8,
     "sgov_center": -0.4,
     "buffer": 0.1,
-    "train_score": 1.235,
-    "train_cagr_pct": 31.16,
+    "train_score": 1.236,
+    "train_cagr_pct": 31.17,
     "test_return_pct": -1.33
    },
    {
@@ -113,7 +113,7 @@
     "sgov_center": -0.4,
     "buffer": 0.1,
     "train_score": 1.239,
-    "train_cagr_pct": 55.43,
+    "train_cagr_pct": 55.49,
     "test_return_pct": -41.47
    },
    {
@@ -132,7 +132,7 @@
     "tqqq_center": 0.8,
     "sgov_center": -0.2,
     "buffer": 0.3,
-    "train_score": 1.086,
+    "train_score": 1.087,
     "train_cagr_pct": 24.39,
     "test_return_pct": 26.92
    },
@@ -153,7 +153,7 @@
     "sgov_center": -1.0,
     "buffer": 0.2,
     "train_score": 1.041,
-    "train_cagr_pct": 35.66,
+    "train_cagr_pct": 35.67,
     "test_return_pct": 36.65
    }
   ],
@@ -164,14 +164,14 @@
   "sgov_center": -0.4,
   "buffer": 0.15,
   "metrics": {
-   "total_return_pct": 6692.42,
-   "cagr_pct": 33.36,
-   "volatility_pct": 35.07,
+   "total_return_pct": 6662.89,
+   "cagr_pct": 33.37,
+   "volatility_pct": 35.08,
    "sharpe": 1.0,
    "max_drawdown_pct": -41.78,
-   "win_rate_pct": 55.78,
-   "years": 14.65,
-   "days": 3682,
+   "win_rate_pct": 55.81,
+   "years": 14.63,
+   "days": 3677,
    "rebalances": 86
   },
   "metrics_same_window_as_walk_forward": {
@@ -188,14 +188,14 @@
  },
  "qqq_buy_and_hold": {
   "metrics": {
-   "total_return_pct": 1213.3,
-   "cagr_pct": 19.21,
+   "total_return_pct": 1207.58,
+   "cagr_pct": 19.2,
    "volatility_pct": 20.56,
    "sharpe": 0.958,
    "max_drawdown_pct": -35.62,
-   "win_rate_pct": 55.77,
-   "years": 14.66,
-   "days": 3683
+   "win_rate_pct": 55.79,
+   "years": 14.64,
+   "days": 3678
   },
   "metrics_same_window_as_walk_forward": {
    "total_return_pct": 610.71,
@@ -215,11 +215,11 @@
  "plateau": {
   "best_score": 1.058,
   "median_score": 0.955,
-  "z_vs_all": 1.73,
+  "z_vs_all": 1.72,
   "expected_z_from_noise_alone": 3.15,
   "best_is_within_noise": true,
   "score_spread": 0.317,
-  "score_sd": 0.0597,
+  "score_sd": 0.0598,
   "top_n": 10,
   "top_score_spread": 0.034,
   "top_params": [
@@ -239,7 +239,7 @@
    },
    {
     "label": "T+0.8/S-0.2/B0.30",
-    "score": 1.051,
+    "score": 1.052,
     "tqqq_center": 0.8,
     "sgov_center": -0.2,
     "buffer": 0.3
