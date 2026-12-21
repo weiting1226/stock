@@ -1032,7 +1032,7 @@ BOH,Bank of Hawaii Corporation Common Stock,N,False,common,nasdaqtrader
 BOH-PA,"Bank of Hawaii Corporation Depositary Shares Each Representing a 1/40th Interest in a Share of 4.375% Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series A",N,False,preferred,nasdaqtrader
 BOH-PB,"Bank of Hawaii Corporation Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.000% Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series B",N,False,preferred,nasdaqtrader
 BOKF,BOK Financial Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
-BOLD,"Boundless Bio, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
+BOLD,"Serapha Bio, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 BOLT,"Bolt Biotherapeutics, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 BON,Bon Natural Life Limited - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 BOOM,DMC Global Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
@@ -1403,9 +1403,6 @@ CHH,"Choice Hotels International, Inc. Common Stock",N,False,common,nasdaqtrader
 CHI,Calamos Convertible Opportunities and Income Fund - Closed End Fund,NASDAQ,False,common,nasdaqtrader
 CHKP,Check Point Software Technologies Ltd. - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 CHMG,Chemung Financial Corp  - Common Stock,NASDAQ,False,common,nasdaqtrader
-CHMI,Cherry Hill Mortgage Investment Corporation Common Stock,N,False,common,nasdaqtrader
-CHMI-PA,Cherry Hill Mortgage Investment Corporation 8.20% Series A Cumulative Redeemable Preferred Stock,N,False,preferred,nasdaqtrader
-CHMI-PB,Cherry Hill Mortgage Investment Corporation 8.250% Series B Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock,N,False,preferred,nasdaqtrader
 CHNR,"China Natural Resources, Inc. - Common Shares",NASDAQ,False,common,nasdaqtrader
 CHOW,ChowChow Cloud International Holdings Limited Ordinary Shares,A,False,common,nasdaqtrader
 CHPG,ChampionsGate Acquisition Corporation - Class A Ordinary Share,NASDAQ,False,common,nasdaqtrader
@@ -3799,7 +3796,6 @@ LATAU,Galata Acquisition Corp. II - Units,NASDAQ,False,unit,nasdaqtrader
 LATAW,Galata Acquisition Corp. II - Warrant,NASDAQ,False,warrant,nasdaqtrader
 LAUR,"Laureate Education, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 LAW,"CS Disco, Inc. Common Stock",N,False,common,nasdaqtrader
-LAWR,"Robot Consulting Co., Ltd. - ADS",NASDAQ,False,common,nasdaqtrader
 LAZ,"Lazard, Inc. Common Stock",N,False,common,nasdaqtrader
 LB,LandBridge Corporation Class A Common Stock,N,False,common,nasdaqtrader
 LBGJ,Li Bang International Corporation Inc. - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
@@ -3964,7 +3960,6 @@ LPX,Louisiana-Pacific Corporation Common Stock,N,False,common,nasdaqtrader
 LQDA,Liquidia Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
 LQDT,"Liquidity Services, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 LRCX,Lam Research Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
-LRE,"Lead Real Estate Co., Ltd - American Depositary Shares",NASDAQ,False,common,nasdaqtrader
 LRMR,"Larimar Therapeutics, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 LRN,"Stride, Inc. Common Stock",N,False,common,nasdaqtrader
 LSAK,"Lesaka Technologies, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
@@ -4213,6 +4208,8 @@ MITT,"TPG Mortgage Investment Trust, Inc. Common Stock",N,False,common,nasdaqtra
 MITT-PA,"TPG Mortgage Investment Trust, Inc. 8.25% Series A Cumulative Redeemable Preferred Stock",N,False,preferred,nasdaqtrader
 MITT-PB,"TPG Mortgage Investment Trust, Inc. 8.00% Series B Cumulative Redeemable Preferred Stock",N,False,preferred,nasdaqtrader
 MITT-PC,"TPG Mortgage Investment Trust, Inc. 8.00% Series C Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock, $0.01 par value per share",N,False,preferred,nasdaqtrader
+MITT-PD,"TPG Mortgage Investment Trust, Inc. 8.20% Series D Cumulative Redeemable Preferred Stock",N,False,preferred,nasdaqtrader
+MITT-PE,"TPG Mortgage Investment Trust, Inc. 8.250% Series E Floating Rate Cumulative Redeemable Preferred Stock",N,False,preferred,nasdaqtrader
 MIY,"Blackrock MuniYield Michigan Quality Fund, Inc. Common Stock",N,False,common,nasdaqtrader
 MKC,"McCormick & Company, Incorporated Common Stock",N,False,common,nasdaqtrader
 MKC-V,"McCormick & Company, Incorporated Common Stock",N,False,common,nasdaqtrader
@@ -4224,7 +4221,6 @@ MKLYR,McKinley Acquisition Corporation - Rights,NASDAQ,False,right,nasdaqtrader
 MKLYU,McKinley Acquisition Corporation - Units,NASDAQ,False,unit,nasdaqtrader
 MKSI,MKS Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 MKTW,"MarketWise, Inc. - Class A Common Stock",NASDAQ,False,common,nasdaqtrader
-MKTX,"MarketAxess Holdings, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 MKZR,"MacKenzie Realty Capital, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 MLAA,Mountain Lake Acquisition Corp. II - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 MLAAU,Mountain Lake Acquisition Corp. II - Units,NASDAQ,False,unit,nasdaqtrader
@@ -4590,8 +4586,8 @@ NIOBW,NioCorp Developments Ltd. - Warrant,NASDAQ,False,warrant,nasdaqtrader
 NIPG,NIP Group Inc. - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
 NIQ,NIQ Global Intelligence plc Ordinary Shares,N,False,common,nasdaqtrader
 NIU,Niu Technologies - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
-NIVF,NewGenIvf Group Limited - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
-NIVFW,NewGenIvf Group Limited - Warrants,NASDAQ,False,warrant,nasdaqtrader
+NIVF,NewGen Global Limited - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
+NIVFW,NewGen Global Limited - Warrants,NASDAQ,False,warrant,nasdaqtrader
 NIXX,"Nixxy, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 NJR,NewJersey Resources Corporation Common Stock,N,False,common,nasdaqtrader
 NKE,"Nike, Inc. Common Stock",N,False,common,nasdaqtrader
@@ -4731,6 +4727,7 @@ NTWK,NETSOL Technologies Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 NTWO,Newbury Street II Acquisition Corp - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 NTWOU,Newbury Street II Acquisition Corp - Unit,NASDAQ,False,unit,nasdaqtrader
 NTWOW,Newbury Street II Acquisition Corp - Warrant,NASDAQ,False,warrant,nasdaqtrader
+NTZ,Natuzzi S.p.A. American Depositary Shares (each representing five Ordinary Shares),N,False,common,nasdaqtrader
 NU,Nu Holdings Ltd. Class A Ordinary Shares,N,False,common,nasdaqtrader
 NUAI,"New Era Energy & Digital, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 NUAIW,"New Era Energy & Digital, Inc. - Warrants",NASDAQ,False,warrant,nasdaqtrader
@@ -6249,7 +6246,7 @@ SRRK,Scholar Rock Holding Corporation - Common Stock,NASDAQ,False,common,nasdaqt
 SRTA,"Strata Critical Medical, Inc. - Class A Common Stock",NASDAQ,False,common,nasdaqtrader
 SRTM,Stratum Holdings Corp. - Common Stock,NASDAQ,False,common,nasdaqtrader
 SRTS,"Sensus Healthcare, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
-SRV,NXG Cushing Midstream Energy Fund Common Shares of Beneficial Interest,N,False,common,nasdaqtrader
+SRV,NXG Cushing Energy Infrastructure Fund Common Shares of Beneficial Interest,N,False,common,nasdaqtrader
 SRXH,SRX Global Inc. Common Stock,A,False,common,nasdaqtrader
 SRZN,"Surrozen, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 SSAC,SPACSphere Acquisition Corp. - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
