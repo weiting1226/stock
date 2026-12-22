@@ -27,6 +27,7 @@ AAPL,Apple Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 AARD,"Aardvark Therapeutics, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 AASE,Agassi Sports Entertainment Corp. - Common stock,NASDAQ,False,common,nasdaqtrader
 AAT,"American Assets Trust, Inc. Common Stock",N,False,common,nasdaqtrader
+AATD,"Serapha Bio, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 AAUC,Allied Gold Corporation Common Shares,N,False,common,nasdaqtrader
 AB,AllianceBernstein Holding L.P.  Units,N,False,common,nasdaqtrader
 ABAT,American Battery Technology Company - Common Stock,NASDAQ,False,common,nasdaqtrader
@@ -133,7 +134,6 @@ ADP,"Automatic Data Processing, Inc. - Common Stock",NASDAQ,False,common,nasdaqt
 ADPT,Adaptive Biotechnologies Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
 ADRX,"ADARx Pharmaceuticals, Inc. - Common stock",NASDAQ,False,common,nasdaqtrader
 ADSE,ADS-TEC ENERGY PLC - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
-ADSEW,ADS-TEC ENERGY PLC - Warrant,NASDAQ,False,common,nasdaqtrader
 ADSK,"Autodesk, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 ADT,ADT Inc. Common Stock,N,False,common,nasdaqtrader
 ADTN,"ADTRAN Holdings, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
@@ -1032,7 +1032,6 @@ BOH,Bank of Hawaii Corporation Common Stock,N,False,common,nasdaqtrader
 BOH-PA,"Bank of Hawaii Corporation Depositary Shares Each Representing a 1/40th Interest in a Share of 4.375% Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series A",N,False,preferred,nasdaqtrader
 BOH-PB,"Bank of Hawaii Corporation Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.000% Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series B",N,False,preferred,nasdaqtrader
 BOKF,BOK Financial Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
-BOLD,"Serapha Bio, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 BOLT,"Bolt Biotherapeutics, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 BON,Bon Natural Life Limited - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 BOOM,DMC Global Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
@@ -1674,7 +1673,6 @@ CRGOW,Freightos Limited - Warrants,NASDAQ,False,warrant,nasdaqtrader
 CRGY,Crescent Energy Company Class A Common Stock,N,False,common,nasdaqtrader
 CRH,CRH PLC Ordinary Shares,N,False,common,nasdaqtrader
 CRI,"Carter's, Inc. Common Stock",N,False,common,nasdaqtrader
-CRIS,"Curis, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 CRK,"Comstock Resources, Inc. Common Stock",N,False,common,nasdaqtrader
 CRL,"Charles River Laboratories International, Inc. Common Stock",N,False,common,nasdaqtrader
 CRM,"Salesforce, Inc. Common Stock",N,False,common,nasdaqtrader
@@ -2193,6 +2191,7 @@ ENB,Enbridge Inc Common Stock,N,False,common,nasdaqtrader
 ENGN,enGene Therapeutics Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 ENGNW,enGene Therapeutics Inc. - Warrants,NASDAQ,False,warrant,nasdaqtrader
 ENGS,Energys Group Limited - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
+ENGY,"Expion Energy, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 ENHA,Enhanced Group Inc. Class A Common Stock,N,False,common,nasdaqtrader
 ENIC,Enel Chile S.A. American Depositary Shares (Each representing 50 shares of Common Stock),N,False,common,nasdaqtrader
 ENJ,"Entergy New Orleans, LLC First Mortgage Bonds, 5.0% Series due December 1, 2052",N,False,note,nasdaqtrader
@@ -7265,7 +7264,6 @@ XPEV,"XPeng Inc. American depositary shares, each representing two Class A ordin
 XPL,Solitario Resources Corp. Common Stock,A,False,common,nasdaqtrader
 XPO,"XPO, Inc. Common Stock",N,False,common,nasdaqtrader
 XPOF,"Xponential Fitness, Inc. Class A Common Stock",N,False,common,nasdaqtrader
-XPON,"Expion Energy, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 XPRO,Expro Ltd Ordinary Shares,N,False,common,nasdaqtrader
 XRAY,DENTSPLY SIRONA Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 XRN,Chiron Real Estate Inc. Common Stock,N,False,common,nasdaqtrader
