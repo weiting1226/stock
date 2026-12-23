@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "mode": "shadow",
   "shadow_note": "影子運行：只記錄、不下單。慢閘門檻未經真實資料校準，快閘的危機型事件樣本 n=1。",
   "base_alloc": {
@@ -7,7 +7,7 @@
     "qqq": 0.0,
     "sgov": 1.0,
     "source": {
-      "as_of": "2026-12-19",
+      "as_of": "2026-12-22",
       "text": "100% SGOV"
     }
   },
@@ -30,7 +30,7 @@
       "stress_level": 0.019,
       "chg250_pctile": 6.4,
       "hyg_lqd_chg60": -0.01613,
-      "index_last": 111.259,
+      "index_last": 111.302,
       "components": {
         "stress": 6.95,
         "chg_pctile": 28.08,
@@ -44,14 +44,14 @@
     "gated_veto": 0,
     "n_categories": 0,
     "curve_inverted": false,
-    "vix9d": 14.83,
-    "vix": 17.0,
-    "vix3m": 19.89,
+    "vix9d": 15.0,
+    "vix": 17.35,
+    "vix3m": 20.13,
     "detail": {
       "triggered": [],
       "missing": [],
-      "vvix_pctile": 13.200000000000001,
-      "hy_chg20_bp": -10.999999999999988,
+      "vvix_pctile": 12.4,
+      "hy_chg20_bp": -6.000000000000005,
       "threshold_shift": -0.0,
       "vvix_trigger": 80.0,
       "hy_trigger_bp": 75.0,
@@ -76,14 +76,14 @@
   },
   "state": {
     "active_veto": 0,
-    "clean_days": 7,
+    "clean_days": 8,
     "consec_inversion": 0
   },
   "state_meta": {
     "found": true,
-    "as_of": "2026-12-19",
-    "saved_at": "2026-12-19T00:47:08+00:00",
-    "staleness_days": 3
+    "as_of": "2026-12-22",
+    "saved_at": "2026-12-22T02:47:31+00:00",
+    "staleness_days": 1
   },
   "controller": {
     "raw_veto": 0,
@@ -468,18 +468,18 @@
   },
   "log_sources": {
     "backfill": 2513,
-    "live": 89
+    "live": 90
   },
   "calibration": {
     "n_obs": 617,
     "beta": 0.4076,
-    "corr_level_dd_vs_oas": 0.8383,
-    "corr_change_60d": -0.9313,
+    "corr_level_dd_vs_oas": 0.8401,
+    "corr_change_60d": -0.9318,
     "regime_agreement_rank": 0.4783,
     "regime_agreement_absolute": 0.2592,
     "regime_agreement": 0.4783,
-    "regime_agreement_expected": 0.5785,
-    "regime_agreement_shortfall": -0.1002,
+    "regime_agreement_expected": 0.5801,
+    "regime_agreement_shortfall": -0.1018,
     "corr_needed_for_agreement_target": 0.928,
     "targets_are_mutually_consistent": false,
     "targets": {
@@ -499,7 +499,6 @@
   "problems": [],
   "history": {
     "dates": [
-      "2026-04-02",
       "2026-04-06",
       "2026-04-07",
       "2026-04-08",
@@ -678,11 +677,11 @@
       "2026-12-17",
       "2026-12-18",
       "2026-12-19",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23"
     ],
     "series": {
       "cp_score": [
-        11.646,
         1.649,
         2.039,
         0.0,
@@ -861,12 +860,12 @@
         47.457,
         42.924,
         45.169,
+        39.871,
         39.871
       ],
       "state_active_veto": [
         1.0,
         1.0,
-        1.0,
         0.0,
         0.0,
         0.0,
@@ -1037,6 +1036,7 @@
         0.0,
         0.0,
         1.0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -1047,7 +1047,6 @@
       ],
       "fg_n_categories": [
         1.0,
-        1.0,
         2.0,
         0.0,
         0.0,
@@ -1219,6 +1218,7 @@
         0.0,
         0.0,
         2.0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -1228,7 +1228,6 @@
         0.0
       ],
       "out_w_tqqq": [
-        0.0,
         0.0,
         0.0,
         0.0,
@@ -1407,13 +1406,13 @@
         0.0,
         0.0,
         0.0,
+        0.0,
         0.0
       ],
       "base_w_tqqq": [
         0.0,
         0.0,
         0.0,
-        0.0,
         0.25,
         0.25,
         0.25,
@@ -1501,6 +1500,7 @@
         0.25,
         0.25,
         0.25,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -1592,7 +1592,6 @@
         0.0
       ],
       "cr_score": [
-        56.69,
         57.86,
         59.7,
         51.86,
@@ -1771,6 +1770,7 @@
         4.83,
         16.8,
         17.3,
+        16.76,
         16.76
       ]
     }
