@@ -1708,7 +1708,6 @@ CSPI,CSP Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 CSQ,Calamos Strategic Total Return Fund - Closed End Fund,NASDAQ,False,common,nasdaqtrader
 CSQR,"Csquare, Inc. Common Stock",N,False,common,nasdaqtrader
 CSR,D/B/A Centerspace Common Stock,N,False,common,nasdaqtrader
-CSTE,Caesarstone Ltd. - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 CSTL,"Castle Biosciences, Inc. - Common stock",NASDAQ,False,common,nasdaqtrader
 CSTM,Constellium SE Ordinary Shares (France),N,False,common,nasdaqtrader
 CSV,"Carriage Services, Inc. Common Stock",N,False,common,nasdaqtrader
@@ -2074,7 +2073,6 @@ ECAT,BlackRock ESG Capital Allocation Term Trust Common Shares of Beneficial Int
 ECBK,"ECB Bancorp, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 ECC,Eagle Point Credit Company Common Share of Beneficial Interest,N,False,common,nasdaqtrader
 ECC-PD,Eagle Point Credit Company 6.75% Series D Preferred Stock,N,False,preferred,nasdaqtrader
-ECCC,Eagle Point Credit Company 6.50% Series C Term Preferred Stock due 2031,N,False,preferred,nasdaqtrader
 ECCU,Eagle Point Credit Company 7.75% Notes due 2030,N,False,note,nasdaqtrader
 ECCV,Eagle Point Credit Company 5.375% Notes due 2029,N,False,note,nasdaqtrader
 ECF,Ellsworth Growth and Income Fund Ltd.,A,False,common,nasdaqtrader
@@ -5202,7 +5200,7 @@ PHIN,PHINIA Inc. Common Stock,N,False,common,nasdaqtrader
 PHIO,Phio Pharmaceuticals Corp. - Common Stock,NASDAQ,False,common,nasdaqtrader
 PHK,Pimco High Income Fund,N,False,common,nasdaqtrader
 PHM,"PulteGroup, Inc. Common Stock",N,False,common,nasdaqtrader
-PHOE,Phoenix Asia Holdings Limited - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
+PHOE,Phoenix Asia Holdings Limited - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 PHOS,First Phosphate Corp. - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
 PHR,"Phreesia, Inc. Common Stock",N,False,common,nasdaqtrader
 PHUN,"Phunware, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
@@ -6034,7 +6032,7 @@ SIGI,"Selective Insurance Group, Inc. - Common Stock",NASDAQ,False,common,nasdaq
 SIGIP,"Selective Insurance Group, Inc. - Depositary Shares, each representing a 1/1,000th interest in a share of 4.60% Non-Cumulative Preferred Stock, Series B",NASDAQ,False,preferred,nasdaqtrader
 SII,Sprott Inc. Common Shares,N,False,common,nasdaqtrader
 SILC,Silicom Ltd - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
-SILO,"Silo Pharma, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
+SILO,"Silo Innovations, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 SIM,"Grupo Simec, S.A.B. de C.V. American Depositary Shares",A,False,common,nasdaqtrader
 SIMA,SIM Acquisition Corp. I - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 SIMAU,SIM Acquisition Corp. I - Unit,NASDAQ,False,unit,nasdaqtrader
