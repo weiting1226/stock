@@ -199,3 +199,13 @@ as_of,rank,ticker,name,upside_pct,target_dispersion_pct,risk_tier
 2026-12-16,8,STX,Seagate Technology,85.63,109.44,extreme
 2026-12-16,9,COIN,Coinbase,85.11,111.25,extreme
 2026-12-16,10,VRT,Vertiv,85.01,68.44,high
+2026-12-23,1,SNDK,Sandisk,140.01,131.55,extreme
+2026-12-23,2,NOW,ServiceNow,87.27,133.18,extreme
+2026-12-23,3,COIN,Coinbase,78.0,113.13,extreme
+2026-12-23,4,LRCX,Lam Research,71.21,70.59,high
+2026-12-23,5,AMAT,Applied Materials,69.85,79.68,extreme
+2026-12-23,6,ORCL,Oracle Corporation,68.83,146.88,extreme
+2026-12-23,7,NVDA,Nvidia,63.47,92.99,extreme
+2026-12-23,8,FLEX,Flex Ltd.,62.79,67.39,high
+2026-12-23,9,MU,Micron Technology,62.34,203.2,extreme
+2026-12-23,10,CRM,Salesforce,57.67,134.73,extreme

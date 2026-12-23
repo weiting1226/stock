@@ -179,3 +179,13 @@ as_of,rank,ticker,name,upside_pct,target_dispersion_pct,risk_tier
 2026-12-09,8,LRCX,Lam Research,89.13,70.51,moderate
 2026-12-09,9,SPCX,Space Exploration Technologies Corp,88.85,286.06,extreme
 2026-12-09,10,ALAB,"Astera Labs, Inc.",87.01,70.82,moderate
+2026-12-23,1,MSTR,Strategy Inc,253.0,175.9,extreme
+2026-12-23,2,SNDK,Sandisk,140.01,131.55,extreme
+2026-12-23,3,NBIS,Nebius Group N.V.,119.66,135.61,extreme
+2026-12-23,4,LRCX,Lam Research,71.21,70.59,moderate
+2026-12-23,5,AMAT,Applied Materials,69.85,79.68,moderate
+2026-12-23,6,SPCX,Space Exploration Technologies Corp,65.62,290.42,extreme
+2026-12-23,7,NVDA,Nvidia,63.47,92.99,high
+2026-12-23,8,MU,Micron Technology,62.34,203.2,extreme
+2026-12-23,9,STX,Seagate Technology,56.61,111.49,high
+2026-12-23,10,WDC,Western Digital,55.41,105.36,high
