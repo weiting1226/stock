@@ -170,6 +170,18 @@
   "reference_date": "2026-06-01",
   "fred_id": "HOUST"
  },
+ "MORTGAGE30US@2026-12-24": {
+  "summary_zh": "截至2026年12月24日,30年期固定利率房貸平均利率為7.21%,較前一週的7.15%上升,且較去年同期的6.18%為高。15年期固定利率房貸平均利率為6.59%,也較前一週的6.55%上升。文件指出,臨近耶誕假期,30年期固定利率房貸利率維持在窄幅區間內。",
+  "drivers": [
+   "臨近耶誕假期",
+   "利率維持窄幅區間"
+  ],
+  "evidence": "The average 30-year fixed-rate mortgage remains within a narrow range approaching the Christmas holiday.",
+  "source_url": "https://www.freddiemac.com/pmms",
+  "model": "claude-sonnet-5",
+  "reference_date": "2026-12-24",
+  "fred_id": "MORTGAGE30US"
+ },
  "MORTGAGE30US@2026-12-17": {
   "summary_zh": "根據官方發布，截至2026年12月17日的一週，30年期固定利率房貸平均為7.15%，較前一週的7.23%下降，為逾一個月來最低水準。相較於一年前同期的6.21%，目前利率仍明顯偏高。文件指出此次下降對準備進入新一年購屋的購屋者而言是正面轉變。近三個月利率上升0.2個百分點。",
   "drivers": [
@@ -227,19 +239,6 @@
   "source_url": "https://www.freddiemac.com/pmms",
   "model": "claude-sonnet-5",
   "reference_date": "2026-11-19",
-  "fred_id": "MORTGAGE30US"
- },
- "MORTGAGE30US@2026-11-12": {
-  "summary_zh": "截至2026年11月12日，30年期固定房貸利率平均為7.11%，較前一週的7.18%下降，已連續第四週下滑，為七週以來最低水準。去年同期該利率平均為6.24%。同期15年期固定房貸利率亦由6.57%降至6.45%。",
-  "drivers": [
-   "連續第四週下降",
-   "七週以來最低水準",
-   "15年期固定房貸利率同步下降"
-  ],
-  "evidence": "Mortgage Rates Decline for Fourth Consecutive Week to 7.11% Mortgage rates dropped to their lowest level in seven weeks",
-  "source_url": "https://www.freddiemac.com/pmms",
-  "model": "claude-sonnet-5",
-  "reference_date": "2026-11-12",
   "fred_id": "MORTGAGE30US"
  },
  "RSAFS@2026-11-01": {
