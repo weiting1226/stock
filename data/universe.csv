@@ -254,7 +254,7 @@ AIIR,Air Global PLC - Ordinary shares,NASDAQ,False,common,nasdaqtrader
 AIM,AIM ImmunoTech Inc. Common Stock,A,False,common,nasdaqtrader
 AIMD,"Ainos, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 AIMDW,"Ainos, Inc. - warrants",NASDAQ,False,warrant,nasdaqtrader
-AIN,Albany International Corporation Common Stock,N,False,common,nasdaqtrader
+AIN,"Albany Innovative Materials, Inc. Class A Common Stock",N,False,common,nasdaqtrader
 AIO,Virtus Artificial Intelligence & Technology Opportunities Fund Common Shares of Beneficial Interest,N,False,common,nasdaqtrader
 AIOK,AI OKTO CORP. - Common Stock,NASDAQ,False,common,nasdaqtrader
 AIOS,AIOS Tech Inc. - Class A Common Shares,NASDAQ,False,common,nasdaqtrader
@@ -776,9 +776,6 @@ BCAT,BlackRock Capital Allocation Term Trust Common Shares of Beneficial Interes
 BCAX,Bicara Therapeutics Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 BCBP,"BCB Bancorp, Inc. (NJ) - Common Stock",NASDAQ,False,common,nasdaqtrader
 BCC,"Boise Cascade, L.L.C. Common Stock",N,False,common,nasdaqtrader
-BCCQ,Bleichroeder Acquisition Corp. III - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
-BCCQU,Bleichroeder Acquisition Corp. III - Units,NASDAQ,False,unit,nasdaqtrader
-BCCQW,Bleichroeder Acquisition Corp. III - Warrant,NASDAQ,False,warrant,nasdaqtrader
 BCDA,"BioCardia, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 BCE,"BCE, Inc. Common Stock",N,False,common,nasdaqtrader
 BCG,"Binah Capital Group, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
@@ -833,9 +830,8 @@ BELFB,Bel Fuse Inc. - Class B Common Stock,NASDAQ,False,common,nasdaqtrader
 BEN,"Franklin Templeton, Inc. Common Stock",N,False,common,nasdaqtrader
 BENF,Beneficient - Class A Common Stock,NASDAQ,False,common,nasdaqtrader
 BENFW,Beneficient - Warrant,NASDAQ,False,warrant,nasdaqtrader
-BEP,Brookfield Renewable Partners L.P. Limited Partnership Units,N,False,common,nasdaqtrader
-BEP-PA,"Brookfield Renewable Partners L.P. 5.25% Class A Preferred Limited Partnership Units, Series 17",N,False,preferred,nasdaqtrader
-BEPC,Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares,N,False,common,nasdaqtrader
+BEP,Brookfield Renewable Partners Inc. Class A Subordinate Voting Shares,N,False,common,nasdaqtrader
+BEPF-PA,"Brookfield Renewable Partners L.P. 5.25% Class A Preferred Limited Partnership Units, Series 17",N,False,preferred,nasdaqtrader
 BEPH,Brookfield BRP Holdings (Canada) Inc. 4.625% Perpetual Subordinated Notes,N,False,note,nasdaqtrader
 BEPI,Brookfield BRP Holdings (Canada) Inc. 4.875% Perpetual Subordinated Notes,N,False,note,nasdaqtrader
 BEPJ,Brookfield BRP Holdings (Canada) Inc. 7.250% Perpetual Subordinated Notes,N,False,note,nasdaqtrader
@@ -1056,7 +1052,6 @@ BPYPO,"Brookfield Property Partners L.P. - 6.375% Class A Cumulative Redeemable 
 BPYPP,Brookfield Property Partners L.P. - 6.50% Class A Cumulative Redeemable Perpetual Preferred Units,NASDAQ,False,common,nasdaqtrader
 BQ,Boqii Holding Limited Class A Ordinary Shares,A,False,common,nasdaqtrader
 BR,"Broadridge Financial Solutions, Inc. Common Stock",N,False,common,nasdaqtrader
-BRAG,Bragg Gaming Group Inc. - Common Shares,NASDAQ,False,common,nasdaqtrader
 BRAI,Braiin Limited - Common Stock,NASDAQ,False,common,nasdaqtrader
 BRBI,BRBI BR Partners S.A. - ADSs,NASDAQ,False,common,nasdaqtrader
 BRBR,"BellRing Brands, Inc. Common Stock",N,False,common,nasdaqtrader
@@ -1194,7 +1189,6 @@ C-PR,"Citigroup Inc. Depositary Shares, Each Representing a 1/1,000th Interest i
 CAAP,Corporacion America Airports SA Common Shares,N,False,common,nasdaqtrader
 CAAS,"China Automotive Systems, Inc. - Ordinary Share",NASDAQ,False,common,nasdaqtrader
 CABA,"Cabaletta Bio, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
-CABO,"Cable One, Inc. Common Stock",N,False,common,nasdaqtrader
 CABR,"Caring Brands, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 CAC,Camden National Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
 CACC,Credit Acceptance Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
@@ -3464,6 +3458,9 @@ IPVVW,"InterPrivate Investment Partners V, Inc. - Warrants",NASDAQ,False,warrant
 IPW,iPower Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 IPWR,Ideal Power Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 IPX,IperionX Limited - American Depositary Share,NASDAQ,False,common,nasdaqtrader
+IPXX,Inflection Point Mach X Bleichroeder Corp - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
+IPXXU,Inflection Point Mach X Bleichroeder Corp - Units,NASDAQ,False,unit,nasdaqtrader
+IPXXW,Inflection Point Mach X Bleichroeder Corp - Warrant,NASDAQ,False,warrant,nasdaqtrader
 IQ,"iQIYI, Inc. - American Depositary Shares",NASDAQ,False,common,nasdaqtrader
 IQI,Invesco Quality Municipal Income Trust Common Stock,N,False,common,nasdaqtrader
 IQMX,IQM Quantum Computers Oyj - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
@@ -3992,7 +3989,6 @@ LUXE,"LuxExperience B.V. American Depositary Shares, each representing one Ordin
 LVLU,"Lulu's Fashion Lounge Holdings, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 LVO,"LiveOne, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 LVS,Las Vegas Sands Corp. Common Stock,N,False,common,nasdaqtrader
-LVWR,"LiveWire Group, Inc. Common Stock",N,False,common,nasdaqtrader
 LW,"Lamb Weston Holdings, Inc. Common Stock",N,False,common,nasdaqtrader
 LWAC,LightWave Acquisition Corp. - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 LWACU,LightWave Acquisition Corp. - Units,NASDAQ,False,unit,nasdaqtrader
@@ -4806,6 +4802,7 @@ OACCU,Oaktree Acquisition Corp. III Life Sciences - Unit,NASDAQ,False,unit,nasda
 OACCW,Oaktree Acquisition Corp. III Life Sciences - Warrant,NASDAQ,False,warrant,nasdaqtrader
 OAK-PA,"Brookfield Oaktree Holdings, LLC 6.625% Series A Preferred Units",N,False,preferred,nasdaqtrader
 OAK-PB,"Brookfield Oaktree Holdings, LLC 6.550% Series B Preferred Units",N,False,preferred,nasdaqtrader
+OAKH,Oak Hill Bio Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 OBA,Oxley Bridge Acquisition Limited - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 OBAI,"Our Bond, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 OBAWU,Oxley Bridge Acquisition Limited - Unit,NASDAQ,False,unit,nasdaqtrader
@@ -5514,7 +5511,6 @@ RA,Brookfield Real Assets Income Fund Inc. Common Stock,N,False,common,nasdaqtra
 RAC,Rithm Acquisition Corp. Class A Ordinary Shares,N,False,common,nasdaqtrader
 RAC-U,Rithm Acquisition Corp. Units (each consists of one Class A Ordinary Share and one-third of one redeemable Warrant),N,False,warrant,nasdaqtrader
 RAC-W,"Rithm Acquisition Corp. Redeemable warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50",N,False,warrant,nasdaqtrader
-RACC,Research Alliance Corporation III - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 RACD,Research Alliance Corporation IV - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 RACE,Ferrari N.V. Common Shares,N,False,common,nasdaqtrader
 RACV,Research Alliance Corporation V - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
@@ -5789,6 +5785,7 @@ RWAYL,Runway Growth Finance Corp. - 7.50% Notes due 2027,NASDAQ,False,note,nasda
 RWAYM,Runway Growth Finance Corp. - 7.75% Notes Due 2031,NASDAQ,False,note,nasdaqtrader
 RWT,"Redwood Trust, Inc. Common Stock",N,False,common,nasdaqtrader
 RWT-PA,"Redwood Trust, Inc. 10.00% Series A Fixed-Rate Reset Cumulative Redeemable Preferred Stock",N,False,preferred,nasdaqtrader
+RWT-PB,"Redwood Trust, Inc. 12.00% Junior Series B Participating Cumulative Redeemable Preferred Stock",N,False,preferred,nasdaqtrader
 RWTN,"Redwood Trust, Inc. 9.125% Senior Notes Due 2029",N,False,note,nasdaqtrader
 RWTO,"Redwood Trust, Inc. 9.00% Senior Notes Due 2029",N,False,note,nasdaqtrader
 RWTP,"Redwood Trust, Inc. 9.125% Senior Notes Due 2030",N,False,note,nasdaqtrader
