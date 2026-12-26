@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-26",
   "constituents": [
     {
       "ticker": "MMM",
@@ -78,12 +78,6 @@
       "name": "Albemarle Corporation",
       "sector": "Materials",
       "sub_industry": "Specialty Chemicals"
-    },
-    {
-      "ticker": "ARE",
-      "name": "Alexandria Real Estate Equities",
-      "sector": "Real Estate",
-      "sub_industry": "Office REITs"
     },
     {
       "ticker": "ALGN",
@@ -582,6 +576,12 @@
       "name": "Charter Communications",
       "sector": "Communication Services",
       "sub_industry": "Cable & Satellite"
+    },
+    {
+      "ticker": "LNG",
+      "name": "Cheniere Energy",
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Storage & Transportation"
     },
     {
       "ticker": "CVX",
@@ -1922,12 +1922,6 @@
       "sub_industry": "Investment Banking & Brokerage"
     },
     {
-      "ticker": "MOS",
-      "name": "Mosaic Company (The)",
-      "sector": "Materials",
-      "sub_industry": "Fertilizers & Agricultural Chemicals"
-    },
-    {
       "ticker": "MSI",
       "name": "Motorola Solutions",
       "sector": "Information Technology",
@@ -2364,6 +2358,12 @@
       "name": "Rockwell Automation",
       "sector": "Industrials",
       "sub_industry": "Electrical Components & Equipment"
+    },
+    {
+      "ticker": "ROIV",
+      "name": "Roivant Sciences",
+      "sector": "Health Care",
+      "sub_industry": "Biotechnology"
     },
     {
       "ticker": "ROL",
