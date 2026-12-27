@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-26",
-  "generated_at": "2026-12-26T02:59:13.660043Z",
+  "as_of": "2026-12-27",
+  "generated_at": "2026-12-27T02:31:37.657159Z",
   "universe": "Nasdaq-100 (TradingView constituents)",
   "sources_available": [
     "yahoo"
@@ -550,7 +550,7 @@
       "basis": "consensus",
       "firm_targets": [],
       "duplicates_removed": 0,
-      "recommendation_mean": 1.44898,
+      "recommendation_mean": 1.42857,
       "recommendation_key": "strong_buy",
       "book_value": 162.288,
       "price_to_book": 4.684,
