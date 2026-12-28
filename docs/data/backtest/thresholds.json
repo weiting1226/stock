@@ -1,8 +1,8 @@
 {
- "as_of": "2026-12-21",
+ "as_of": "2026-12-28",
  "objective": "sharpe",
  "period": {
-  "start": "2011-12-21",
+  "start": "2011-12-28",
   "end": "2026-08-10"
  },
  "candidates": 142,
@@ -12,14 +12,14 @@
   "sgov_center": -1.0,
   "buffer": 0.2,
   "metrics": {
-   "total_return_pct": 9699.45,
-   "cagr_pct": 36.79,
-   "volatility_pct": 35.8,
-   "sharpe": 1.058,
+   "total_return_pct": 9618.36,
+   "cagr_pct": 36.77,
+   "volatility_pct": 35.81,
+   "sharpe": 1.057,
    "max_drawdown_pct": -41.78,
-   "win_rate_pct": 55.32,
-   "years": 14.63,
-   "days": 3677,
+   "win_rate_pct": 55.3,
+   "years": 14.61,
+   "days": 3673,
    "rebalances": 76
   },
   "warning": "在同一段歷史上挑出來的最佳值，必然偏樂觀，不可當成預期績效"
@@ -42,8 +42,8 @@
     "tqqq_center": 0.4,
     "sgov_center": -1.0,
     "buffer": 0.0,
-    "train_score": 1.376,
-    "train_cagr_pct": 56.91,
+    "train_score": 1.372,
+    "train_cagr_pct": 56.93,
     "test_return_pct": 0.84
    },
    {
@@ -52,8 +52,8 @@
     "tqqq_center": 0.8,
     "sgov_center": -1.0,
     "buffer": 0.1,
-    "train_score": 1.149,
-    "train_cagr_pct": 27.18,
+    "train_score": 1.143,
+    "train_cagr_pct": 27.06,
     "test_return_pct": -12.99
    },
    {
@@ -62,8 +62,8 @@
     "tqqq_center": 0.8,
     "sgov_center": -1.0,
     "buffer": 0.3,
-    "train_score": 0.928,
-    "train_cagr_pct": 21.89,
+    "train_score": 0.923,
+    "train_cagr_pct": 21.78,
     "test_return_pct": 94.1
    },
    {
@@ -72,8 +72,8 @@
     "tqqq_center": 0.8,
     "sgov_center": -1.0,
     "buffer": 0.3,
-    "train_score": 1.211,
-    "train_cagr_pct": 31.9,
+    "train_score": 1.208,
+    "train_cagr_pct": 31.84,
     "test_return_pct": 7.05
    },
    {
@@ -82,8 +82,8 @@
     "tqqq_center": 0.8,
     "sgov_center": -1.0,
     "buffer": 0.2,
-    "train_score": 1.158,
-    "train_cagr_pct": 26.51,
+    "train_score": 1.155,
+    "train_cagr_pct": 26.44,
     "test_return_pct": 20.21
    },
    {
@@ -92,8 +92,8 @@
     "tqqq_center": 0.8,
     "sgov_center": -1.0,
     "buffer": 0.2,
-    "train_score": 1.167,
-    "train_cagr_pct": 25.72,
+    "train_score": 1.164,
+    "train_cagr_pct": 25.65,
     "test_return_pct": 45.07
    },
    {
@@ -102,8 +102,8 @@
     "tqqq_center": 0.8,
     "sgov_center": -0.4,
     "buffer": 0.1,
-    "train_score": 1.236,
-    "train_cagr_pct": 31.17,
+    "train_score": 1.233,
+    "train_cagr_pct": 31.12,
     "test_return_pct": -1.33
    },
    {
@@ -112,7 +112,7 @@
     "tqqq_center": 0.2,
     "sgov_center": -0.4,
     "buffer": 0.1,
-    "train_score": 1.239,
+    "train_score": 1.238,
     "train_cagr_pct": 55.49,
     "test_return_pct": -41.47
    },
@@ -122,8 +122,8 @@
     "tqqq_center": 0.8,
     "sgov_center": -0.2,
     "buffer": 0.3,
-    "train_score": 1.094,
-    "train_cagr_pct": 25.62,
+    "train_score": 1.092,
+    "train_cagr_pct": 25.58,
     "test_return_pct": 11.46
    },
    {
@@ -132,8 +132,8 @@
     "tqqq_center": 0.8,
     "sgov_center": -0.2,
     "buffer": 0.3,
-    "train_score": 1.087,
-    "train_cagr_pct": 24.39,
+    "train_score": 1.084,
+    "train_cagr_pct": 24.35,
     "test_return_pct": 26.92
    },
    {
@@ -142,8 +142,8 @@
     "tqqq_center": 0.8,
     "sgov_center": -0.2,
     "buffer": 0.3,
-    "train_score": 1.1,
-    "train_cagr_pct": 24.41,
+    "train_score": 1.098,
+    "train_cagr_pct": 24.37,
     "test_return_pct": 0.36
    },
    {
@@ -152,8 +152,8 @@
     "tqqq_center": 0.4,
     "sgov_center": -1.0,
     "buffer": 0.2,
-    "train_score": 1.041,
-    "train_cagr_pct": 35.67,
+    "train_score": 1.04,
+    "train_cagr_pct": 35.65,
     "test_return_pct": 36.65
    }
   ],
@@ -164,14 +164,14 @@
   "sgov_center": -0.4,
   "buffer": 0.15,
   "metrics": {
-   "total_return_pct": 6662.89,
-   "cagr_pct": 33.37,
-   "volatility_pct": 35.08,
-   "sharpe": 1.0,
+   "total_return_pct": 6606.92,
+   "cagr_pct": 33.35,
+   "volatility_pct": 35.1,
+   "sharpe": 0.999,
    "max_drawdown_pct": -41.78,
-   "win_rate_pct": 55.81,
-   "years": 14.63,
-   "days": 3677,
+   "win_rate_pct": 55.79,
+   "years": 14.61,
+   "days": 3673,
    "rebalances": 86
   },
   "metrics_same_window_as_walk_forward": {
@@ -188,14 +188,14 @@
  },
  "qqq_buy_and_hold": {
   "metrics": {
-   "total_return_pct": 1207.58,
-   "cagr_pct": 19.2,
-   "volatility_pct": 20.56,
-   "sharpe": 0.958,
+   "total_return_pct": 1196.76,
+   "cagr_pct": 19.16,
+   "volatility_pct": 20.57,
+   "sharpe": 0.956,
    "max_drawdown_pct": -35.62,
-   "win_rate_pct": 55.79,
-   "years": 14.64,
-   "days": 3678
+   "win_rate_pct": 55.77,
+   "years": 14.62,
+   "days": 3674
   },
   "metrics_same_window_as_walk_forward": {
    "total_return_pct": 610.71,
@@ -213,85 +213,85 @@
   "note": "逐年前進需留訓練期，樣本外從第 5 年才開始；同期欄位才可直接比較"
  },
  "plateau": {
-  "best_score": 1.058,
-  "median_score": 0.955,
+  "best_score": 1.057,
+  "median_score": 0.954,
   "z_vs_all": 1.72,
   "expected_z_from_noise_alone": 3.15,
   "best_is_within_noise": true,
-  "score_spread": 0.317,
-  "score_sd": 0.0598,
+  "score_spread": 0.318,
+  "score_sd": 0.0599,
   "top_n": 10,
   "top_score_spread": 0.034,
   "top_params": [
    {
     "label": "T+0.4/S-1.0/B0.20",
-    "score": 1.058,
+    "score": 1.057,
     "tqqq_center": 0.4,
     "sgov_center": -1.0,
     "buffer": 0.2
    },
    {
     "label": "T+0.4/S-0.8/B0.20",
-    "score": 1.053,
+    "score": 1.052,
     "tqqq_center": 0.4,
     "sgov_center": -0.8,
     "buffer": 0.2
    },
    {
     "label": "T+0.8/S-0.2/B0.30",
-    "score": 1.052,
+    "score": 1.05,
     "tqqq_center": 0.8,
     "sgov_center": -0.2,
     "buffer": 0.3
    },
    {
     "label": "T+0.4/S-0.6/B0.20",
-    "score": 1.05,
+    "score": 1.049,
     "tqqq_center": 0.4,
     "sgov_center": -0.6,
     "buffer": 0.2
    },
    {
     "label": "T+0.8/S-1.0/B0.30",
-    "score": 1.04,
+    "score": 1.038,
     "tqqq_center": 0.8,
     "sgov_center": -1.0,
     "buffer": 0.3
    },
    {
     "label": "T+0.8/S-0.8/B0.30",
-    "score": 1.04,
+    "score": 1.038,
     "tqqq_center": 0.8,
     "sgov_center": -0.8,
     "buffer": 0.3
    },
    {
     "label": "T+0.8/S-0.6/B0.30",
-    "score": 1.035,
+    "score": 1.033,
     "tqqq_center": 0.8,
     "sgov_center": -0.6,
     "buffer": 0.3
    },
    {
     "label": "T+0.4/S-1.0/B0.15",
-    "score": 1.033,
+    "score": 1.032,
     "tqqq_center": 0.4,
     "sgov_center": -1.0,
     "buffer": 0.15
    },
    {
     "label": "T+0.4/S-0.6/B0.15",
-    "score": 1.029,
+    "score": 1.028,
     "tqqq_center": 0.4,
     "sgov_center": -0.6,
     "buffer": 0.15
    },
    {
-    "label": "T+0.4/S-0.8/B0.15",
-    "score": 1.024,
-    "tqqq_center": 0.4,
-    "sgov_center": -0.8,
-    "buffer": 0.15
+    "label": "T+0.2/S-1.0/B0.20",
+    "score": 1.023,
+    "tqqq_center": 0.2,
+    "sgov_center": -1.0,
+    "buffer": 0.2
    }
   ]
  }
