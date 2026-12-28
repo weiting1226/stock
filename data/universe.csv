@@ -672,7 +672,7 @@ AVZO,"Avenzo Therapeutics, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 AWF,Alliancebernstein Global High Income Fund,N,False,common,nasdaqtrader
 AWI,Armstrong World Industries Inc Common Stock,N,False,common,nasdaqtrader
 AWK,"American Water Works Company, Inc. Common Stock",N,False,common,nasdaqtrader
-AWP,abrdn Global Premier Properties Fund Common Shares of Beneficial Interest,N,False,common,nasdaqtrader
+AWP,Aberdeen World Property Fund Common Shares of Beneficial Interest,N,False,common,nasdaqtrader
 AWR,American States Water Company Common Stock,N,False,common,nasdaqtrader
 AWRE,"Aware, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 AWX,Avalon Holdings Corporation Common Stock,A,False,common,nasdaqtrader
@@ -1615,7 +1615,6 @@ COUR,"Coursera, Inc. Common Stock",N,False,common,nasdaqtrader
 COYA,"Coya Therapeutics, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 CP,Canadian Pacific Kansas City Limited Common Shares,N,False,common,nasdaqtrader
 CPA,"Copa Holdings, S.A. Class A Common Stock",N,False,common,nasdaqtrader
-CPAC,Cementos Pacasmayo S.A.A. American Depositary Shares (Each representing five Common Shares),N,False,common,nasdaqtrader
 CPAY,"Corpay, Inc. Common Stock",N,False,common,nasdaqtrader
 CPB,The Campbell's Company - Common Stock,NASDAQ,False,common,nasdaqtrader
 CPBI,"Central Plains Bancshares, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
@@ -2670,7 +2669,6 @@ FVAV,Fortress Value Acquisition Corp. V - Class A Ordinary Shares,NASDAQ,False,c
 FVCB,"FVCBankcorp, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 FVN,Future Vision II Acquisition Corporation - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 FVNNR,Future Vision II Acquisition Corporation - Right,NASDAQ,False,right,nasdaqtrader
-FVNNU,Future Vision II Acquisition Corporation - Units,NASDAQ,False,unit,nasdaqtrader
 FVR,"FrontView REIT, Inc. Common Stock",N,False,common,nasdaqtrader
 FVRR,"Fiverr International Ltd. Ordinary Shares, no par value",N,False,common,nasdaqtrader
 FWAC,Futurewave Acquisition Corporation - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
@@ -4388,6 +4386,7 @@ MTUS,Metallus Inc. Common Shares,N,False,common,nasdaqtrader
 MTVA,MetaVia Inc.  - Common Stock,NASDAQ,False,common,nasdaqtrader
 MTW,"Manitowoc Company, Inc. (The) Common Stock",N,False,common,nasdaqtrader
 MTX,Minerals Technologies Inc. Common Stock,N,False,common,nasdaqtrader
+MTXL,"Eos SENOLYTIX, Inc.  - Common Stock",NASDAQ,False,common,nasdaqtrader
 MTZ,"MasTec, Inc. Common Stock",N,False,common,nasdaqtrader
 MU,"Micron Technology, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 MUA,"Blackrock MuniAssets Fund, Inc Common Stock",N,False,common,nasdaqtrader
@@ -4778,7 +4777,6 @@ NXDT-PA,NexPoint Diversified Real Estate Trust 5.50% Series A Cumulative Preferr
 NXE,Nexgen Energy Ltd. Common Shares,N,False,common,nasdaqtrader
 NXG,NXG NextGen Infrastructure Income Fund Common Shares of Beneficial Interest,N,False,common,nasdaqtrader
 NXGL,"NexGel, Inc - Common Stock",NASDAQ,False,common,nasdaqtrader
-NXGLW,"NexGel, Inc - Warrant",NASDAQ,False,warrant,nasdaqtrader
 NXH,"Neighborhood Intelligence, Inc.  - Common Stock",NASDAQ,False,common,nasdaqtrader
 NXL,"Nexalin Technology, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 NXP,Nuveen Select Tax Free Income Portfolio Common Stock,N,False,common,nasdaqtrader
@@ -5429,7 +5427,6 @@ PTRN,Pattern Group Inc. - Series A Common Stock,NASDAQ,False,common,nasdaqtrader
 PTY,Pimco Corporate & Income Opportunity Fund,N,False,common,nasdaqtrader
 PUBM,"PubMatic, Inc. - Class A Common Stock",NASDAQ,False,common,nasdaqtrader
 PUK,Prudential Public Limited Company Common Stock,N,False,common,nasdaqtrader
-PULM,"Pulmatrix, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 PUMP,ProPetro Holding Corp. Common Stock,N,False,common,nasdaqtrader
 PURR,Hyperliquid Strategies Inc - Common Stock,NASDAQ,False,common,nasdaqtrader
 PUSA,Powerus Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
@@ -6805,7 +6802,6 @@ UP,Wheels Up Experience Inc. Class A Common Stock,N,False,common,nasdaqtrader
 UPB,"Upstream Bio, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 UPBD,"Upbound Group, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 UPC,Universe Pharmaceuticals Inc - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
-UPLD,"Upland Software, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 UPS,"United Parcel Service, Inc. Common Stock",N,False,common,nasdaqtrader
 UPST,"Upstart Holdings, Inc. - Common stock",NASDAQ,False,common,nasdaqtrader
 UPWK,Upwork Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
