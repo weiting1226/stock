@@ -364,6 +364,7 @@ AMBO,Ambow Education Holding Ltd. American Depository Shares (each representing 
 AMBP,Ardagh Metal Packaging S.A. Ordinary Shares,N,False,common,nasdaqtrader
 AMBQ,"Ambiq Micro, Inc. Common Stock",N,False,common,nasdaqtrader
 AMBR,Amber International Holding Limited - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
+AMBX,"Ambros Therapeutics, Inc.  - Common Stock",NASDAQ,False,common,nasdaqtrader
 AMC,"AMC Entertainment Holdings, Inc. Class A Common Stock",N,False,common,nasdaqtrader
 AMCI,AMC Robotics Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
 AMCR,Amcor plc Ordinary Shares,N,False,common,nasdaqtrader
@@ -683,6 +684,7 @@ AXIL,"AXIL Brands, Inc. Common Stock",A,False,common,nasdaqtrader
 AXIN,Axiom Intelligence Acquisition Corp 1 - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 AXINR,Axiom Intelligence Acquisition Corp 1 - Right,NASDAQ,False,right,nasdaqtrader
 AXINU,Axiom Intelligence Acquisition Corp 1 - Units,NASDAQ,False,unit,nasdaqtrader
+AXMVV,"Axiom Solutions International, Inc. - Common Stock When Issued",NASDAQ,False,common,nasdaqtrader
 AXNX,Axonex AI Group Limited - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 AXON,"Axon Enterprise, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 AXP,American Express Company Common Stock,N,False,common,nasdaqtrader
@@ -2130,6 +2132,8 @@ EHLD,Euroholdings Ltd. - Common Stock,NASDAQ,False,common,nasdaqtrader
 EHTH,"eHealth, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 EIC,Eagle Point Income Company Common Shares of Beneficial Interest,N,False,common,nasdaqtrader
 EIG,Employers Holdings Inc Common Stock,N,False,common,nasdaqtrader
+EIGQ,"EigenQ Holdings, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
+EIGQW,"EigenQ Holdings, Inc. - Warrants",NASDAQ,False,warrant,nasdaqtrader
 EIIA,Eagle Point Institutional Income Fund 8.125% Series A Term Preferred Shares Due 2029,N,False,preferred,nasdaqtrader
 EIKN,"Eikon Therapeutics, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 EIM,"Eaton Vance Municipal Bond Fund Common Shares of Beneficial Interest, $.01 par value",A,False,common,nasdaqtrader
@@ -2382,7 +2386,6 @@ FBIOP,"Fortress Biotech, Inc. - 9.375% Series A Cumulative Redeemable Perpetual 
 FBIZ,"First Business Financial Services, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 FBK,FB Financial Corporation Common Stock,N,False,common,nasdaqtrader
 FBLA,"FB Bancorp, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
-FBLG,"FibroBiologics, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 FBLL,Football Manager SPAC Inc. - Class A ordinary shares,NASDAQ,False,common,nasdaqtrader
 FBLLU,Football Manager SPAC Inc. - Units,NASDAQ,False,unit,nasdaqtrader
 FBLLW,Football Manager SPAC Inc. - Warrants,NASDAQ,False,warrant,nasdaqtrader
@@ -2511,6 +2514,7 @@ FLC,Flaherty & Crumrine Total Return Fund Inc Common Stock,N,False,common,nasdaq
 FLD,"Fold Holdings, Inc. - Class A Common Stock",NASDAQ,False,common,nasdaqtrader
 FLDDW,"Fold Holdings, Inc. - Warrant",NASDAQ,False,warrant,nasdaqtrader
 FLEX,Flex Ltd. - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
+FLEXV,Flex Ltd. - Ex Distribution When Issued Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 FLG,"Flagstar Bank, N.A. Common Stock",N,False,common,nasdaqtrader
 FLG-PA,"Flagstar Bank, N.A. Depositary shares, each representing a 1/40th interest in a share of Fixed-to-Floating Rate Series A Noncumulative Perpetual Preferred Stock",N,False,preferred,nasdaqtrader
 FLG-PU,"Flagstar Bank, N.A. Bifurcated Option Note Unit SecuritiES",N,False,preferred,nasdaqtrader
@@ -3154,7 +3158,6 @@ HOV,"Hovnanian Enterprises, Inc. Class A Common Stock",N,False,common,nasdaqtrad
 HOVNP,Hovnanian Enterprises Inc - Depositary Share representing 1/1000th of 7.625% Series A Preferred Stock,NASDAQ,False,preferred,nasdaqtrader
 HOVR,New Horizon Aircraft Ltd. - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 HOVRW,New Horizon Aircraft Ltd. - Warrant,NASDAQ,False,warrant,nasdaqtrader
-HOWL,"Werewolf Therapeutics, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 HP,"Helmerich & Payne, Inc. Common Stock",N,False,common,nasdaqtrader
 HPAI,Helport AI Limited - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 HPAIW,Helport AI Limited - Warrants,NASDAQ,False,warrant,nasdaqtrader
@@ -3194,7 +3197,6 @@ HST,"Host Hotels & Resorts, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrade
 HSTM,"HealthStream, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 HSY,The Hershey Company Common Stock,N,False,common,nasdaqtrader
 HTB,"HomeTrust Bancshares, Inc. Common Stock",N,False,common,nasdaqtrader
-HTCO,High-Trend International Group - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 HTCR,"Heartcore Enterprises, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 HTD,John Hancock Tax Advantaged Dividend Income Fund Common Shares of Beneficial Interest,N,False,common,nasdaqtrader
 HTFC,Horizon Technology Finance Corporation 6.25% Notes due 2027,N,False,note,nasdaqtrader
@@ -3202,6 +3204,7 @@ HTFL,"Heartflow, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 HTGC,"Hercules Capital, Inc. Common Stock",N,False,common,nasdaqtrader
 HTH,Hilltop Holdings Inc.,N,False,common,nasdaqtrader
 HTHT,H World Group Limited - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
+HTI,High-Trend International Group - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 HTLD,"Heartland Express, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 HTLM,HomesToLife Ltd - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 HTO,H2O America  - Common Stock,NASDAQ,False,common,nasdaqtrader
@@ -3624,6 +3627,7 @@ KBON,Karbon Capital Partners Corp. - Class A Ordinary Shares,NASDAQ,False,common
 KBONU,Karbon Capital Partners Corp. - Units,NASDAQ,False,unit,nasdaqtrader
 KBONW,Karbon Capital Partners Corp. - Warrant,NASDAQ,False,warrant,nasdaqtrader
 KBR,"KBR, Inc. Common Stock",N,False,common,nasdaqtrader
+KBR-V,"KBR, Inc. Common Stock When-Issued",N,False,common,nasdaqtrader
 KBSX,FST Corp. - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 KC,Kingsoft Cloud Holdings Limited - American Depositary Shares,NASDAQ,False,common,nasdaqtrader
 KCHV,Kochav Defense Acquisition Corp. - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
@@ -5778,7 +5782,6 @@ RVT,"Royce Small-Cap Trust, Inc. Common Stock",N,False,common,nasdaqtrader
 RVTY,"Revvity, Inc. Common Stock",N,False,common,nasdaqtrader
 RWAY,Runway Growth Finance Corp. - Common Stock,NASDAQ,False,common,nasdaqtrader
 RWAYI,Runway Growth Finance Corp. - 7.25% Notes due 2031,NASDAQ,False,note,nasdaqtrader
-RWAYL,Runway Growth Finance Corp. - 7.50% Notes due 2027,NASDAQ,False,note,nasdaqtrader
 RWAYM,Runway Growth Finance Corp. - 7.75% Notes Due 2031,NASDAQ,False,note,nasdaqtrader
 RWT,"Redwood Trust, Inc. Common Stock",N,False,common,nasdaqtrader
 RWT-PA,"Redwood Trust, Inc. 10.00% Series A Fixed-Rate Reset Cumulative Redeemable Preferred Stock",N,False,preferred,nasdaqtrader
@@ -6061,7 +6064,7 @@ SKYW,"SkyWest, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 SKYX,SKYX Platforms Corp. - Common Stock,NASDAQ,False,common,nasdaqtrader
 SLAB,"Silicon Laboratories, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 SLB,SLB Limited Common Shares,N,False,common,nasdaqtrader
-SLBT,SL Science Holding Limited - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
+SLBT,SL Science Holding Limited - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 SLDB,Solid Biosciences Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 SLDE,"Slide Insurance Holdings, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 SLDP,"Solid Power, Inc. - Class A Common Stock",NASDAQ,False,common,nasdaqtrader
@@ -6077,7 +6080,6 @@ SLMBP,"SLM Corporation - Floating Rate Non-Cumulative Preferred Stock, Series B"
 SLMT,Solmate Infrastructure Public Limited Company - Class B Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 SLN,Silence Therapeutics Plc - American Depository Share,NASDAQ,False,common,nasdaqtrader
 SLND,"Southland Holdings, Inc. Common Stock",A,False,common,nasdaqtrader
-SLND-W,"Southland Holdings, Inc. Warrants",A,False,warrant,nasdaqtrader
 SLNG,"Stabilis Solutions, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 SLNH,"Soluna Holdings, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 SLNHP,"Soluna Holdings, Inc. - 9.0% Series A Cumulative Perpetual Preferred Stock",NASDAQ,False,preferred,nasdaqtrader
@@ -6110,7 +6112,6 @@ SMR,NuScale Power Corporation Class A Common Stock,N,False,common,nasdaqtrader
 SMRT,"SmartRent, Inc. Class A Common Stock",N,False,common,nasdaqtrader
 SMSI,"Smith Micro Software, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 SMTC,Semtech Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
-SMTI,Sanara MedTech Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 SMTK,"SmartKem, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 SMWB,Similarweb Ltd. Ordinary Shares,N,False,common,nasdaqtrader
 SMX,SMX (Security Matters) Public Limited Company - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
@@ -6329,9 +6330,6 @@ SUPX,SuperX AI Technology Limited - Ordinary Shares,NASDAQ,False,common,nasdaqtr
 SURG,"SurgePays, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 SUZ,Suzano S.A. American Depositary Shares (each representing One Ordinary Share),N,False,common,nasdaqtrader
 SVA,"Sinovac Biotech, Ltd. - Ordinary Shares (Antigua/Barbudo)",NASDAQ,False,common,nasdaqtrader
-SVAQ,Silicon Valley Acquisition Corp. - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
-SVAQU,Silicon Valley Acquisition Corp. - Units,NASDAQ,False,unit,nasdaqtrader
-SVAQW,Silicon Valley Acquisition Corp. - Warrants,NASDAQ,False,warrant,nasdaqtrader
 SVC,Service Properties Trust - Common Shares of Beneficial Interest,NASDAQ,False,common,nasdaqtrader
 SVCC,Stellar V Capital Corp. - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 SVCCU,Stellar V Capital Corp. - Unit,NASDAQ,False,unit,nasdaqtrader
@@ -6734,6 +6732,7 @@ TYG,Tortoise Energy Infrastructure Corporation Common Stock,N,False,common,nasda
 TYGO,"Tigo Energy, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 TYL,"Tyler Technologies, Inc. Common Stock",N,False,common,nasdaqtrader
 TYRA,"Tyra Biosciences, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
+TZIC-V,"Trinzic, Inc. Common Stock When-Issued",N,False,common,nasdaqtrader
 TZOO,Travelzoo - Common Stock,NASDAQ,False,common,nasdaqtrader
 U,Unity Software Inc. Common Stock,N,False,common,nasdaqtrader
 UA,"Under Armour, Inc. Class C Common Stock",N,False,common,nasdaqtrader
@@ -6986,7 +6985,6 @@ VRCA,Verrica Pharmaceuticals Inc. - Common Stock,NASDAQ,False,common,nasdaqtrade
 VRDN,"Viridian Therapeutics, Inc.  - Common Stock",NASDAQ,False,common,nasdaqtrader
 VREX,Varex Imaging Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
 VRM,"Vroom, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
-VRNS,"Varonis Systems, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 VRRM,Verra Mobility Corporation - Class A Common Stock,NASDAQ,False,common,nasdaqtrader
 VRSA,Versa Bancorp - Common Stock,NASDAQ,False,common,nasdaqtrader
 VRSK,"Verisk Analytics, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
