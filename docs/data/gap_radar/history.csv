@@ -209,3 +209,13 @@ as_of,rank,ticker,name,upside_pct,target_dispersion_pct,risk_tier
 2026-12-23,8,FLEX,Flex Ltd.,62.79,67.39,high
 2026-12-23,9,MU,Micron Technology,62.34,203.2,extreme
 2026-12-23,10,CRM,Salesforce,57.67,134.73,extreme
+2026-12-30,1,SNDK,Sandisk,154.79,131.55,extreme
+2026-12-30,2,NOW,ServiceNow,84.15,132.63,extreme
+2026-12-30,3,AMAT,Applied Materials,81.08,79.68,extreme
+2026-12-30,4,MU,Micron Technology,80.72,204.99,extreme
+2026-12-30,5,LRCX,Lam Research,80.57,70.59,high
+2026-12-30,6,ORCL,Oracle Corporation,77.21,146.88,extreme
+2026-12-30,7,COIN,Coinbase,73.26,116.75,extreme
+2026-12-30,8,TER,Teradyne,71.04,69.0,high
+2026-12-30,9,VRT,Vertiv,67.29,73.64,high
+2026-12-30,10,NVDA,Nvidia,66.58,96.4,extreme
