@@ -762,6 +762,19 @@
   "reference_date": "2026-06-01",
   "fred_id": "CPIAUCSL"
  },
+ "UMCSENT@2026-11-01": {
+  "summary_zh": "文件為2026年12月正式數據發布，其中列出2026年11月指數為51.5，作為與12月數值56.4比較的基準。文件說明消費者信心在12月連續第二個月上升，較11月上升約五個指數點，且在所得、教育程度、是否擁有房屋及地理區域等各群體中均出現上升。整體信心仍屬低迷，低於2026年2月伊朗衝突爆發前的水準。",
+  "drivers": [
+   "各收入、教育、房屋所有權及地區群體信心皆上升",
+   "耐久財購買條件因節日優惠價格而改善",
+   "整體信心仍低於2月（伊朗衝突前）水準"
+  ],
+  "evidence": "Consumer sentiment lifted for the second consecutive month, rising about five index points from November with increases seen across groups by income, education, homeownership, and geographic region.",
+  "source_url": "http://www.sca.isr.umich.edu/",
+  "model": "claude-sonnet-5",
+  "reference_date": "2026-11-01",
+  "fred_id": "UMCSENT"
+ },
  "UMCSENT@2026-10-01": {
   "summary_zh": "文件顯示10月消費者信心指數為48.0，低於11月的51.5（後者較10月上升7.3%）。文件指出整體信心仍比2月（伊朗衝突爆發前）低9%，反映通膨相關的生活成本不確定性持續主導消費者看法。",
   "drivers": [
