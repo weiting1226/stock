@@ -2853,6 +2853,7 @@ GLPI,"Gaming and Leisure Properties, Inc. - Common Stock",NASDAQ,False,common,na
 GLQ,Clough Global Equity Fund Clough Global Equity Fund Common Shares of Beneficial Interest,A,False,common,nasdaqtrader
 GLRE,"Greenlight Reinsurance, Ltd. - Class A Ordinary Shares",NASDAQ,False,common,nasdaqtrader
 GLSI,"Greenwich LifeSciences, Inc. - Common stock",NASDAQ,False,common,nasdaqtrader
+GLTK,GlobalTech Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
 GLU,Gabelli Global Utility Common Shares of Beneficial Ownership,A,False,common,nasdaqtrader
 GLU-PA,The Gabelli Global Utility and Income Trust Series A Cumulative Puttable and Callable Preferred Shares,A,False,preferred,nasdaqtrader
 GLU-PB,The Gabelli Global Utility and Income Trust Series B Cumulative Puttable and Callable Preferred Shares,A,False,preferred,nasdaqtrader
@@ -3922,7 +3923,6 @@ LOB,"Live Oak Bancshares, Inc. Common Stock",N,False,common,nasdaqtrader
 LOB-PA,"Live Oak Bancshares, Inc. Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.375% Fixed Rate Series A Non-Cumulative Perpetual Preferred Stock",N,False,preferred,nasdaqtrader
 LOB-PB,"Live Oak Bancshares, Inc. Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.750% Fixed Rate Series B Non-Cumulative Perpetual Preferred Stock",N,False,preferred,nasdaqtrader
 LOBO,LOBO TECHNOLOGIES LTD. - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
-LOCL,Local Bounti Corporation Common Stock,N,False,common,nasdaqtrader
 LOCO,"El Pollo Loco Holdings, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 LODE,Comstock Inc. Common Stock,A,False,common,nasdaqtrader
 LOGI,Logitech International S.A. - Registered Shares,NASDAQ,False,common,nasdaqtrader
@@ -4148,7 +4148,6 @@ MFC,Manulife Financial Corporation Common Stock,N,False,common,nasdaqtrader
 MFG,"Mizuho Financial Group, Inc. Sponosred ADR (Japan)",N,False,common,nasdaqtrader
 MFI,mF International Limited - Class A Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 MFIC,MidCap Financial Investment Corporation - Closed End Fund,NASDAQ,False,common,nasdaqtrader
-MFICL,MidCap Financial Investment Corporation - 8.00% Notes due 2028,NASDAQ,False,note,nasdaqtrader
 MFIN,Medallion Financial Corp. - Common Stock,NASDAQ,False,common,nasdaqtrader
 MFM,Aberdeen Municipal Income Fund Common Shares of Beneficial Interest,N,False,common,nasdaqtrader
 MFP,"Midera Food Processing, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
@@ -4687,7 +4686,6 @@ NSAIW,NorthStrive Acquisition Corp I. - Warrants,NASDAQ,False,warrant,nasdaqtrad
 NSC,Norfolk Southern Corporation Common Stock,N,False,common,nasdaqtrader
 NSIT,"Insight Enterprises, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 NSLR,Neostellar Capital Corp. - Closed End Fund,NASDAQ,False,common,nasdaqtrader
-NSLRL,Neostellar Capital Corp. - 6.00% Notes due 2026,NASDAQ,False,note,nasdaqtrader
 NSP,"Insperity, Inc. Common Stock",N,False,common,nasdaqtrader
 NSPR,InspireMD Inc. - Common Stock,NASDAQ,False,common,nasdaqtrader
 NSRX,Nasus Pharma Ltd. Ordinary Shares,A,False,common,nasdaqtrader
@@ -4824,7 +4822,6 @@ OCAC-W,"Ocean Capital Acquisition Corporation Warrants, each exercisable for one
 OCC,Optical Cable Corporation - Common Stock,NASDAQ,False,common,nasdaqtrader
 OCCI,"OFS Credit Company, Inc. - Closed End Fund",NASDAQ,False,common,nasdaqtrader
 OCCIM,"OFS Credit Company, Inc. - 7.875% Series F Term Preferred Stock",NASDAQ,False,preferred,nasdaqtrader
-OCCIN,"OFS Credit Company, Inc. - 5.25% Series E Term Preferred Stock Due 2026",NASDAQ,False,preferred,nasdaqtrader
 OCFC,OceanFirst Financial Corp. - Common Stock,NASDAQ,False,common,nasdaqtrader
 OCG,Oriental Culture Holding LTD - Ordinary Shares,NASDAQ,False,common,nasdaqtrader
 OCGN,"Ocugen, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
@@ -5647,7 +5644,6 @@ RICK,"RCI Hospitality Holdings, Inc. - Common Stock",NASDAQ,False,common,nasdaqt
 RIG,Transocean Ltd (Switzerland) Common Stock,N,False,common,nasdaqtrader
 RIGL,"Rigel Pharmaceuticals, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
 RILY,"BRC Group Holdings, Inc. - Common Stock",NASDAQ,False,common,nasdaqtrader
-RILYG,"BRC Group Holdings, Inc. - 5.00% Senior Notes due 2026",NASDAQ,False,note,nasdaqtrader
 RILYL,"BRC Group Holdings, Inc. - Depositary Shares, each representing a 1/1000th fractional interest in a share of Series B Cumulative Perpetual Preferred Stock",NASDAQ,False,preferred,nasdaqtrader
 RILYP,"BRC Group Holdings, Inc. - Depositary Shares, each representing a 1/1000th fractional interest in a share of Series A Cumulative Perpetual Preferred Stock",NASDAQ,False,preferred,nasdaqtrader
 RILYT,"BRC Group Holdings, Inc. - 6.00% Senior Notes Due 2028",NASDAQ,False,note,nasdaqtrader
@@ -5890,7 +5886,6 @@ SCAT,Southern Cross Acquisition II Corp. - Ordinary Shares,NASDAQ,False,common,n
 SCATR,Southern Cross Acquisition II Corp. - Rights,NASDAQ,False,right,nasdaqtrader
 SCATU,Southern Cross Acquisition II Corp. - Units,NASDAQ,False,unit,nasdaqtrader
 SCATW,Southern Cross Acquisition II Corp. - Warrants,NASDAQ,False,warrant,nasdaqtrader
-SCCD,Sachem Capital Corp. 6.00% Notes due 2026,A,False,note,nasdaqtrader
 SCCE,Sachem Capital Corp. 6.00% Notes due 2027,A,False,note,nasdaqtrader
 SCCF,Sachem Capital Corp. 7.125% Notes due 2027,A,False,note,nasdaqtrader
 SCCG,Sachem Capital Corp. 8.00% Notes due 2027,A,False,note,nasdaqtrader
