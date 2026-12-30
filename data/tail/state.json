@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-29",
-  "saved_at": "2026-12-29T03:52:31+00:00",
+  "as_of": "2026-12-30",
+  "saved_at": "2026-12-30T02:01:50+00:00",
   "state": {
     "active_veto": 0,
-    "clean_days": 12,
+    "clean_days": 13,
     "consec_inversion": 0
   }
 }
