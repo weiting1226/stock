@@ -170,6 +170,15 @@
   "reference_date": "2026-06-01",
   "fred_id": "HOUST"
  },
+ "MORTGAGE30US@2026-12-31": {
+  "summary_zh": "截至2026年12月31日當週，30年期固定利率房貸平均為7.25%，較前一週的7.21%上升。文件並指出一年前同期該利率為6.15%，顯示利率較去年同期明顯走高。",
+  "drivers": [],
+  "evidence": "The 30-year fixed-rate mortgage averaged 7.25% as of December 31, 2026, up from last week when it averaged 7.21%.",
+  "source_url": "https://www.freddiemac.com/pmms",
+  "model": "claude-sonnet-5",
+  "reference_date": "2026-12-31",
+  "fred_id": "MORTGAGE30US"
+ },
  "MORTGAGE30US@2026-12-24": {
   "summary_zh": "截至2026年12月24日,30年期固定利率房貸平均利率為7.21%,較前一週的7.15%上升,且較去年同期的6.18%為高。15年期固定利率房貸平均利率為6.59%,也較前一週的6.55%上升。文件指出,臨近耶誕假期,30年期固定利率房貸利率維持在窄幅區間內。",
   "drivers": [
@@ -230,15 +239,6 @@
   "source_url": "https://www.freddiemac.com/pmms",
   "model": "claude-sonnet-5",
   "reference_date": "2026-11-25",
-  "fred_id": "MORTGAGE30US"
- },
- "MORTGAGE30US@2026-11-19": {
-  "summary_zh": "截至2026年11月19日,30年期固定房貸利率平均為7.28%,較前一週的7.11%上升。15年期固定利率為6.66%,亦較前一週的6.45%上升。與去年同期相比,30年期利率由6.26%上升,15年期利率由5.54%上升。",
-  "drivers": [],
-  "evidence": "The 30-year fixed-rate mortgage averaged 7.28% as of November 19, 2026, up from last week when it averaged 7.11%.",
-  "source_url": "https://www.freddiemac.com/pmms",
-  "model": "claude-sonnet-5",
-  "reference_date": "2026-11-19",
   "fred_id": "MORTGAGE30US"
  },
  "RSAFS@2026-11-01": {
