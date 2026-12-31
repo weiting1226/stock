@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-12-30",
-  "generated_at": "2026-12-30T02:52:19.500963Z",
+  "as_of": "2026-12-31",
+  "generated_at": "2026-12-31T02:52:37.585541Z",
   "items": {
     "fed_bs_3m_chg": {
       "key": "fed_bs_3m_chg",
       "label": "Fed資產負債表年增率之3個月變化(pp)",
       "raw_value": 0.9636320145440802,
       "score": 1,
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "source": "FRED WALCL",
       "confidence": "高",
       "note": ""
@@ -17,7 +17,7 @@
       "label": "ON RRP 12個月百分位",
       "raw_value": null,
       "score": 0,
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "source": "FRED RRPONTSYD",
       "confidence": "高",
       "note": "結構性休眠(12個月皆<$100B)"
@@ -27,7 +27,7 @@
       "label": "M2年增率之3個月變化(pp)",
       "raw_value": 0.4455979928460696,
       "score": 0,
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "source": "FRED M2SL",
       "confidence": "中",
       "note": "月頻，已套用約4週發布時滯"
@@ -35,9 +35,9 @@
     "hy_oas_level": {
       "key": "hy_oas_level",
       "label": "HY OAS 水準(%)",
-      "raw_value": 3.52,
+      "raw_value": 3.51,
       "score": 1,
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "source": "FRED BAMLH0A0HYM2",
       "confidence": "高",
       "note": ""
@@ -45,9 +45,9 @@
     "hy_oas_20d_chg": {
       "key": "hy_oas_20d_chg",
       "label": "HY OAS 20日變化(bp)",
-      "raw_value": -16.000000000000014,
+      "raw_value": -9.00000000000003,
       "score": 0,
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "source": "FRED BAMLH0A0HYM2",
       "confidence": "高",
       "note": ""
@@ -55,9 +55,9 @@
     "t2s10s_bp": {
       "key": "t2s10s_bp",
       "label": "2Y-10Y公債利差(bp)",
-      "raw_value": 19.00000000000004,
+      "raw_value": 22.000000000000064,
       "score": 0,
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "source": "FRED DGS10/DGS2",
       "confidence": "高",
       "note": ""
@@ -65,9 +65,9 @@
     "sofr_iorb_bp": {
       "key": "sofr_iorb_bp",
       "label": "SOFR-IORB利差(bp)",
-      "raw_value": 6.99999999999994,
+      "raw_value": 5.999999999999961,
       "score": -1,
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "source": "FRED SOFR/IORB",
       "confidence": "高",
       "note": ""
@@ -75,9 +75,9 @@
     "move_index": {
       "key": "move_index",
       "label": "MOVE指數",
-      "raw_value": 89.13819885253906,
+      "raw_value": 88.64189910888672,
       "score": 0,
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "source": "Yahoo Finance ^MOVE",
       "confidence": "高",
       "note": ""
@@ -85,19 +85,19 @@
     "ndx_breadth_200d": {
       "key": "ndx_breadth_200d",
       "label": "NDX站上200日線比例(%)",
-      "raw_value": 55.1,
+      "raw_value": 53.06,
       "score": 0,
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "source": "TradingView NDX 成分股",
       "confidence": "中",
-      "note": "101 檔成分股；站上50日線 47.0%、20日線 71.29%；以目前成分股清單回推，非時點正確(look-back bias)"
+      "note": "101 檔成分股；站上50日線 38.0%、20日線 51.49%；以目前成分股清單回推，非時點正確(look-back bias)"
     },
     "vix_level": {
       "key": "vix_level",
       "label": "VIX",
-      "raw_value": 15.550000190734863,
+      "raw_value": 16.81999969482422,
       "score": 0,
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "source": "Yahoo Finance ^VIX",
       "confidence": "高",
       "note": ""
@@ -105,9 +105,9 @@
     "ivts": {
       "key": "ivts",
       "label": "VIX/VIX3M期限結構",
-      "raw_value": 0.8428184036702142,
+      "raw_value": 0.879707058396688,
       "score": 2,
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "source": "Yahoo Finance ^VIX / ^VIX3M",
       "confidence": "高",
       "note": ""
@@ -117,7 +117,7 @@
       "label": "融資餘額年增率(%)",
       "raw_value": 22.36346094382311,
       "score": 0,
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "source": "FINRA margin statistics",
       "confidence": "中",
       "note": "月頻，已套用文件規定之2個月發布時滯"
@@ -125,9 +125,9 @@
     "dxy_1m_chg": {
       "key": "dxy_1m_chg",
       "label": "DXY美元指數月變動(%)",
-      "raw_value": 2.660319425233215,
+      "raw_value": 2.5241902017788087,
       "score": -1,
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "source": "Yahoo Finance DX-Y.NYB",
       "confidence": "高",
       "note": ""
@@ -135,9 +135,9 @@
     "usdjpy_20d_chg": {
       "key": "usdjpy_20d_chg",
       "label": "USD/JPY 20日變化(%)",
-      "raw_value": 1.893938886811597,
+      "raw_value": 1.9578852010073255,
       "score": 0,
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "source": "Yahoo Finance JPY=X",
       "confidence": "高",
       "note": ""
@@ -145,29 +145,29 @@
     "etf_fund_flow": {
       "key": "etf_fund_flow",
       "label": "股票型ETF資金流",
-      "raw_value": null,
-      "score": null,
-      "data_date": null,
-      "source": "ETF 申贖流量（計算失敗）",
-      "confidence": "暫缺",
-      "note": "自動計算失敗：15 檔的淨資產與前一次觀測完全相同、但收盤價已變動——持有股票的基金不可能如此，研判為來源的淨資產欄位未更新｜可於 docs/data/manual_overrides.json 手動填入 -2..2 分"
+      "raw_value": 24126.99,
+      "score": 1,
+      "data_date": "2026-12-31",
+      "source": "ETF 申贖流量（Yahoo 流通股數／淨資產自行計算）",
+      "confidence": "中",
+      "note": "15 檔主要股票型 ETF 以淨資產變動扣除市場漲跌（估計）計算：淨流入 24,127 百萬美元（佔樣本淨資產 +0.350%，計分以此為準）；以自身 40 筆歷史規模判定強度｜略過 1 檔：[('SPLG', '本日資料不完整')]"
     },
     "fomc_decision": {
       "key": "fomc_decision",
       "label": "FOMC決議偏向",
-      "raw_value": "無異議；目標區間上緣 4.0%→4.0%｜AI摘要：聯準會以12比0的一致表決結果，決定將聯邦資金利率目標區間上調1/4個百分點至4%至4-1/4%。聲明指出經濟活動強勁擴張，就業與勞動力同步增長，但通膨仍處於高位，此次升息旨在推動通膨及時回到2%的目標。｜註記：模型判定為 hike，但目標區間上緣 4.0%→4.0% 顯示為 hold；以實際利率為準",
+      "raw_value": "無異議；目標區間上緣 4.25%→4.25%｜AI摘要：此文件僅為2026年12月8-9日FOMC會議紀要的新聞稿連結頁面，並未包含會議聲明的實質內容，如利率決議、投票結果或政策聲明全文。由於缺乏具體的經濟數據與決策細節，無法從中提取利率變動、反對票或政策語氣等資訊。",
       "score": 0,
-      "data_date": "2026-12-09",
+      "data_date": "2026-12-30",
       "source": "federalreserve.gov 聲明 + AI 分類（claude-sonnet-5）",
       "confidence": "高",
-      "note": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+      "note": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
     },
     "fedwatch_path": {
       "key": "fedwatch_path",
       "label": "市場隱含12個月路徑(CME FedWatch)",
       "raw_value": 62.5,
       "score": -1,
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "source": "1年期公債殖利率近似（非 FedWatch）",
       "confidence": "低",
       "note": "1年期公債 4.75% vs 目前 4.12%（+62bp）｜以一年期公債殖利率近似，含期限溢酬，非 FedWatch 的市場隱含機率；近似法精度不足以區分 1 碼與 2 碼（期限溢酬與一碼同量級），分數由 -2 保守調整為 -1｜FedWatch 未採用：CME FedWatch 頁面無法取得；已嘗試 —— cme-fedwatch-tool.html: HTTP 403（可能是 Cloudflare 或需登入）｜countdown-to-fomc.html: HTTP 403（可能是 Cloudflare 或需登入）"
@@ -175,9 +175,9 @@
     "yield30y_60d_momentum": {
       "key": "yield30y_60d_momentum",
       "label": "30Y殖利率60日動能",
-      "raw_value": -18.99999999999995,
+      "raw_value": -16.999999999999993,
       "score": 1,
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "source": "FRED DGS30",
       "confidence": "高",
       "note": ""
@@ -188,7 +188,7 @@
     "② 資金成本與信用": 0.0,
     "③ 市場微觀結構": 0.0,
     "④ 風險偏好情緒": 0.6667,
-    "⑤ 跨資產資金流向": -0.5,
+    "⑤ 跨資產資金流向": 0.0,
     "⑥ 政策方向": 0.0
   },
   "category_weights_effective": {
@@ -199,7 +199,7 @@
     "⑤ 跨資產資金流向": 0.15,
     "⑥ 政策方向": 0.3
   },
-  "composite_score": 0.0583,
+  "composite_score": 0.1333,
   "light": "🟡 黃",
   "structural_warnings": {
     "dominance": {
@@ -207,32 +207,32 @@
       "label": "④ 風險偏好情緒",
       "contribution": 0.1,
       "share_of_same_sign": 0.75,
-      "score_if_excluded": -0.0417
+      "score_if_excluded": 0.0333
     },
     "divergence": []
   },
   "gate_a": {
     "status": "觸發：強制清倉",
     "cap": "SGOV",
-    "detail": "NDX(27755.8) < 200日線(28332.5) 且 50日線(27585.1) < 200日線"
+    "detail": "NDX(27555.2) < 200日線(28347.0) 且 50日線(27545.6) < 200日線"
   },
   "gate_b": {
     "checks": {
       "margin_debt_yoy": {
         "triggered": "False",
-        "percentile": 68.69,
+        "percentile": 68.66,
         "value": 22.36346094382311,
         "approx": false
       },
       "hy_oas": {
         "triggered": "False",
-        "percentile": 90.43,
-        "value": 3.52,
+        "percentile": 90.04,
+        "value": 3.51,
         "approx": false
       },
       "margin_debt_gdp": {
         "triggered": "True",
-        "percentile": 96.67,
+        "percentile": 96.63,
         "value": 4.3799700530479715,
         "approx": false
       },
@@ -243,8 +243,8 @@
       },
       "vix_low_skew_high": {
         "triggered": "False",
-        "vix_percentile": 35.99,
-        "skew_percentile": 85.87,
+        "vix_percentile": 47.54,
+        "skew_percentile": 84.44,
         "approx": false
       }
     },
@@ -279,23 +279,23 @@
   },
   "ndx_breadth_detail": {
     "constituents": 101,
-    "pct_above_200dma": 55.1,
+    "pct_above_200dma": 53.06,
     "pct_above_200dma_sample": 98,
-    "pct_above_50dma": 47.0,
+    "pct_above_50dma": 38.0,
     "pct_above_50dma_sample": 100,
-    "pct_above_20dma": 71.29,
+    "pct_above_20dma": 51.49,
     "pct_above_20dma_sample": 101,
-    "advancers": 38,
-    "decliners": 63,
-    "advance_decline_ratio": 0.6,
-    "median_rsi": 51.68,
-    "overbought_rsi70": 3,
+    "advancers": 18,
+    "decliners": 83,
+    "advance_decline_ratio": 0.22,
+    "median_rsi": 49.27,
+    "overbought_rsi70": 4,
     "oversold_rsi30": 0,
-    "near_52w_high": 33,
-    "near_52w_low": 8,
-    "top10_market_cap_pct": 66.26,
+    "near_52w_high": 30,
+    "near_52w_low": 14,
+    "top10_market_cap_pct": 66.17,
     "source": "tradingview",
-    "as_of": "2026-12-30"
+    "as_of": "2026-12-31"
   },
-  "missing_or_low_confidence_count": 2
+  "missing_or_low_confidence_count": 1
 }
