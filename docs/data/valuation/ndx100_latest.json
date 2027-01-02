@@ -1,6 +1,6 @@
 {
-  "as_of": "2027-01-01",
-  "generated_at": "2027-01-01T03:49:09.327725Z",
+  "as_of": "2027-01-02",
+  "generated_at": "2027-01-02T03:24:17.352650Z",
   "universe": "Nasdaq-100 (TradingView constituents)",
   "sources_available": [
     "yahoo"
@@ -26,8 +26,8 @@
     {
       "sector": "Unknown",
       "count": 15,
-      "median_upside_pct": 43.2,
-      "mean_upside_pct": 54.39
+      "median_upside_pct": 43.09,
+      "mean_upside_pct": 54.38
     },
     {
       "sector": "Energy",
@@ -39,7 +39,7 @@
       "sector": "Information Technology",
       "count": 34,
       "median_upside_pct": 35.7,
-      "mean_upside_pct": 40.07
+      "mean_upside_pct": 39.9
     },
     {
       "sector": "Communication Services",
@@ -420,10 +420,10 @@
       "close_date": "2026-12-31",
       "change_1w_pct": -0.79,
       "change_1m_pct": 1.64,
-      "consensus_target": 1939.3341,
-      "target_median": 1992.3077,
-      "target_high": 2773.6257,
-      "target_low": 816.33435,
+      "consensus_target": 1937.9025,
+      "target_median": 1990.837,
+      "target_high": 2771.5781,
+      "target_low": 815.73175,
       "target_dispersion_pct": 100.93,
       "range_source": "yahoo",
       "analyst_count": 17,
@@ -437,10 +437,10 @@
       "book_value_issue": null,
       "market_cap": 521967403008.0,
       "market_cap_issue": null,
-      "upside_pct": 43.2,
+      "upside_pct": 43.09,
       "implausible": false,
       "source_targets": {
-        "yahoo": 1939.3341
+        "yahoo": 1937.9025
       },
       "sources_used": [
         "yahoo"
@@ -460,10 +460,10 @@
       "close_date": "2026-12-31",
       "change_1w_pct": -1.38,
       "change_1m_pct": -1.48,
-      "consensus_target": 116.5721,
-      "target_median": 115.77399,
-      "target_high": 128.5048,
-      "target_low": 93.2848,
+      "consensus_target": 116.4861,
+      "target_median": 115.68852,
+      "target_high": 128.40994,
+      "target_low": 93.215935,
       "target_dispersion_pct": 30.21,
       "range_source": "yahoo",
       "analyst_count": 12,
@@ -477,10 +477,10 @@
       "book_value_issue": null,
       "market_cap": 50019516416.0,
       "market_cap_issue": null,
-      "upside_pct": 2.06,
+      "upside_pct": 1.98,
       "implausible": false,
       "source_targets": {
-        "yahoo": 116.5721
+        "yahoo": 116.4861
       },
       "sources_used": [
         "yahoo"
@@ -1743,27 +1743,27 @@
       "close_date": "2026-12-31",
       "change_1w_pct": 4.86,
       "change_1m_pct": 15.71,
-      "consensus_target": 257.894,
+      "consensus_target": 254.8041,
       "target_median": 260.0,
       "target_high": 320.0,
-      "target_low": 174.0,
-      "target_dispersion_pct": 56.61,
+      "target_low": 100.31,
+      "target_dispersion_pct": 86.22,
       "range_source": "yahoo",
-      "analyst_count": 50,
+      "analyst_count": 51,
       "basis": "consensus",
       "firm_targets": [],
       "duplicates_removed": 0,
-      "recommendation_mean": 1.56863,
+      "recommendation_mean": 1.63462,
       "recommendation_key": "buy",
       "book_value": 5.737,
       "price_to_book": 46.988,
       "book_value_issue": null,
       "market_cap": 277817917440.0,
       "market_cap_issue": null,
-      "upside_pct": -4.33,
+      "upside_pct": -5.48,
       "implausible": false,
       "source_targets": {
-        "yahoo": 257.894
+        "yahoo": 254.8041
       },
       "sources_used": [
         "yahoo"
@@ -2193,7 +2193,7 @@
       "basis": "consensus",
       "firm_targets": [],
       "duplicates_removed": 0,
-      "recommendation_mean": 1.42857,
+      "recommendation_mean": 1.4375,
       "recommendation_key": "strong_buy",
       "book_value": 162.288,
       "price_to_book": 4.19,
@@ -2504,10 +2504,10 @@
       "close_date": "2026-12-31",
       "change_1w_pct": -3.14,
       "change_1m_pct": -1.96,
-      "consensus_target": 66.4409,
-      "target_median": 67.950836,
-      "target_high": 74.28617,
-      "target_low": 57.085575,
+      "consensus_target": 66.3918,
+      "target_median": 67.90067,
+      "target_high": 74.23133,
+      "target_low": 57.043438,
       "target_dispersion_pct": 25.89,
       "range_source": "yahoo",
       "analyst_count": 3,
@@ -2521,10 +2521,10 @@
       "book_value_issue": null,
       "market_cap": 43302780928.0,
       "market_cap_issue": null,
-      "upside_pct": 10.02,
+      "upside_pct": 9.94,
       "implausible": false,
       "source_targets": {
-        "yahoo": 66.4409
+        "yahoo": 66.3918
       },
       "sources_used": [
         "yahoo"
@@ -2544,27 +2544,27 @@
       "close_date": "2026-12-31",
       "change_1w_pct": -4.28,
       "change_1m_pct": -11.22,
-      "consensus_target": 86.8095,
-      "target_median": 84.0,
+      "consensus_target": 87.2195,
+      "target_median": 85.0,
       "target_high": 160.0,
       "target_low": 50.0,
-      "target_dispersion_pct": 126.71,
+      "target_dispersion_pct": 126.12,
       "range_source": "yahoo",
-      "analyst_count": 42,
+      "analyst_count": 41,
       "basis": "consensus",
       "firm_targets": [],
       "duplicates_removed": 0,
-      "recommendation_mean": 2.5,
+      "recommendation_mean": 2.48936,
       "recommendation_key": "buy",
       "book_value": 21.641,
       "price_to_book": 2.566,
       "book_value_issue": null,
       "market_cap": 295088783360.0,
       "market_cap_issue": null,
-      "upside_pct": 56.36,
+      "upside_pct": 57.1,
       "implausible": false,
       "source_targets": {
-        "yahoo": 86.8095
+        "yahoo": 87.2195
       },
       "sources_used": [
         "yahoo"
@@ -2824,10 +2824,10 @@
       "close_date": "2026-12-31",
       "change_1w_pct": -3.78,
       "change_1m_pct": -2.5,
-      "consensus_target": 114.3243,
-      "target_median": 112.54449,
-      "target_high": 152.23256,
-      "target_low": 85.12123,
+      "consensus_target": 114.5082,
+      "target_median": 112.72546,
+      "target_high": 152.47734,
+      "target_low": 85.2581,
       "target_dispersion_pct": 58.7,
       "range_source": "yahoo",
       "analyst_count": 33,
@@ -2841,10 +2841,10 @@
       "book_value_issue": null,
       "market_cap": 123095334912.0,
       "market_cap_issue": null,
-      "upside_pct": 32.2,
+      "upside_pct": 32.41,
       "implausible": false,
       "source_targets": {
-        "yahoo": 114.3243
+        "yahoo": 114.5082
       },
       "sources_used": [
         "yahoo"
@@ -3275,7 +3275,7 @@
       "basis": "consensus",
       "firm_targets": [],
       "duplicates_removed": 0,
-      "recommendation_mean": 1.35185,
+      "recommendation_mean": 1.35849,
       "recommendation_key": "strong_buy",
       "book_value": 41.701,
       "price_to_book": 11.184,
@@ -4107,27 +4107,27 @@
       "close_date": "2026-12-31",
       "change_1w_pct": -4.06,
       "change_1m_pct": -10.76,
-      "consensus_target": 220.4479,
-      "target_median": 228.125,
+      "consensus_target": 215.83,
+      "target_median": 218.75,
       "target_high": 375.0,
       "target_low": 85.0,
-      "target_dispersion_pct": 131.55,
+      "target_dispersion_pct": 134.37,
       "range_source": "yahoo",
-      "analyst_count": 24,
+      "analyst_count": 25,
       "basis": "consensus",
       "firm_targets": [],
       "duplicates_removed": 0,
-      "recommendation_mean": 1.48,
+      "recommendation_mean": 1.46154,
       "recommendation_key": "strong_buy",
       "book_value": 15.741,
       "price_to_book": 5.322,
       "book_value_issue": null,
       "market_cap": 95356633088.0,
       "market_cap_issue": null,
-      "upside_pct": 163.16,
+      "upside_pct": 157.65,
       "implausible": false,
       "source_targets": {
-        "yahoo": 220.4479
+        "yahoo": 215.83
       },
       "sources_used": [
         "yahoo"
