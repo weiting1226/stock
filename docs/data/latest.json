@@ -1,13 +1,13 @@
 {
-  "as_of": "2027-01-01",
-  "generated_at": "2027-01-01T02:58:56.515499Z",
+  "as_of": "2027-01-02",
+  "generated_at": "2027-01-02T02:47:31.606442Z",
   "items": {
     "fed_bs_3m_chg": {
       "key": "fed_bs_3m_chg",
       "label": "Fed資產負債表年增率之3個月變化(pp)",
       "raw_value": 0.9636320145440802,
       "score": 1,
-      "data_date": "2027-01-01",
+      "data_date": "2027-01-02",
       "source": "FRED WALCL",
       "confidence": "高",
       "note": ""
@@ -17,7 +17,7 @@
       "label": "ON RRP 12個月百分位",
       "raw_value": null,
       "score": 0,
-      "data_date": "2027-01-01",
+      "data_date": "2027-01-02",
       "source": "FRED RRPONTSYD",
       "confidence": "高",
       "note": "結構性休眠(12個月皆<$100B)"
@@ -27,7 +27,7 @@
       "label": "M2年增率之3個月變化(pp)",
       "raw_value": 0.4455979928460696,
       "score": 0,
-      "data_date": "2027-01-01",
+      "data_date": "2027-01-02",
       "source": "FRED M2SL",
       "confidence": "中",
       "note": "月頻，已套用約4週發布時滯"
@@ -37,7 +37,7 @@
       "label": "HY OAS 水準(%)",
       "raw_value": 3.51,
       "score": 1,
-      "data_date": "2027-01-01",
+      "data_date": "2027-01-02",
       "source": "FRED BAMLH0A0HYM2",
       "confidence": "高",
       "note": ""
@@ -47,7 +47,7 @@
       "label": "HY OAS 20日變化(bp)",
       "raw_value": -9.00000000000003,
       "score": 0,
-      "data_date": "2027-01-01",
+      "data_date": "2027-01-02",
       "source": "FRED BAMLH0A0HYM2",
       "confidence": "高",
       "note": ""
@@ -57,7 +57,7 @@
       "label": "2Y-10Y公債利差(bp)",
       "raw_value": 22.000000000000064,
       "score": 0,
-      "data_date": "2027-01-01",
+      "data_date": "2027-01-02",
       "source": "FRED DGS10/DGS2",
       "confidence": "高",
       "note": ""
@@ -67,7 +67,7 @@
       "label": "SOFR-IORB利差(bp)",
       "raw_value": 5.999999999999961,
       "score": -1,
-      "data_date": "2027-01-01",
+      "data_date": "2027-01-02",
       "source": "FRED SOFR/IORB",
       "confidence": "高",
       "note": ""
@@ -75,9 +75,9 @@
     "move_index": {
       "key": "move_index",
       "label": "MOVE指數",
-      "raw_value": 100.29389953613281,
+      "raw_value": 100.29000091552734,
       "score": -1,
-      "data_date": "2027-01-01",
+      "data_date": "2027-01-02",
       "source": "Yahoo Finance ^MOVE",
       "confidence": "高",
       "note": ""
@@ -87,7 +87,7 @@
       "label": "NDX站上200日線比例(%)",
       "raw_value": 50.0,
       "score": 0,
-      "data_date": "2027-01-01",
+      "data_date": "2027-01-02",
       "source": "TradingView NDX 成分股",
       "confidence": "中",
       "note": "101 檔成分股；站上50日線 36.0%、20日線 41.58%；以目前成分股清單回推，非時點正確(look-back bias)"
@@ -97,7 +97,7 @@
       "label": "VIX",
       "raw_value": 17.690000534057617,
       "score": 0,
-      "data_date": "2027-01-01",
+      "data_date": "2027-01-02",
       "source": "Yahoo Finance ^VIX",
       "confidence": "高",
       "note": ""
@@ -107,7 +107,7 @@
       "label": "VIX/VIX3M期限結構",
       "raw_value": 0.8934344048330289,
       "score": 2,
-      "data_date": "2027-01-01",
+      "data_date": "2027-01-02",
       "source": "Yahoo Finance ^VIX / ^VIX3M",
       "confidence": "高",
       "note": ""
@@ -117,7 +117,7 @@
       "label": "融資餘額年增率(%)",
       "raw_value": 22.36346094382311,
       "score": 0,
-      "data_date": "2027-01-01",
+      "data_date": "2027-01-02",
       "source": "FINRA margin statistics",
       "confidence": "中",
       "note": "月頻，已套用文件規定之2個月發布時滯"
@@ -125,9 +125,9 @@
     "dxy_1m_chg": {
       "key": "dxy_1m_chg",
       "label": "DXY美元指數月變動(%)",
-      "raw_value": 2.6040845528076284,
+      "raw_value": 2.59740373280799,
       "score": -1,
-      "data_date": "2027-01-01",
+      "data_date": "2027-01-02",
       "source": "Yahoo Finance DX-Y.NYB",
       "confidence": "高",
       "note": ""
@@ -137,7 +137,7 @@
       "label": "USD/JPY 20日變化(%)",
       "raw_value": 1.068381038845212,
       "score": 0,
-      "data_date": "2027-01-01",
+      "data_date": "2027-01-02",
       "source": "Yahoo Finance JPY=X",
       "confidence": "高",
       "note": ""
@@ -150,12 +150,12 @@
       "data_date": null,
       "source": "ETF 申贖流量（計算失敗）",
       "confidence": "暫缺",
-      "note": "自動計算失敗：15 檔的淨資產與前一次觀測完全相同、但收盤價已變動——持有股票的基金不可能如此，研判為來源的淨資產欄位未更新｜可於 docs/data/manual_overrides.json 手動填入 -2..2 分"
+      "note": "自動計算失敗：15 檔的股數、淨資產與收盤價三欄全部與前一次觀測完全相同，研判為來源資料未更新，不採計為「持平」｜可於 docs/data/manual_overrides.json 手動填入 -2..2 分"
     },
     "fomc_decision": {
       "key": "fomc_decision",
       "label": "FOMC決議偏向",
-      "raw_value": "無異議；目標區間上緣 4.25%→4.25%｜AI摘要：此文件僅為聯準會發布2026年12月8-9日FOMC會議紀要的新聞稿公告頁面，並未包含會後聲明的實際內容，因此無法從中判讀利率決議、投票結果或反對意見等具體資訊。",
+      "raw_value": "無異議；目標區間上緣 4.25%→4.25%｜AI摘要：此文件僅為聯準會發布2026年12月8-9日FOMC會議紀要的新聞稿，內容說明會議紀要已於網站公布，並未包含實際的利率決議、政策聲明內容或投票結果等具體資訊，因此無法從中判讀升降息決策或委員異議情形。",
       "score": 0,
       "data_date": "2026-12-30",
       "source": "federalreserve.gov 聲明 + AI 分類（claude-sonnet-5）",
@@ -167,7 +167,7 @@
       "label": "市場隱含12個月路徑(CME FedWatch)",
       "raw_value": 62.5,
       "score": -1,
-      "data_date": "2027-01-01",
+      "data_date": "2027-01-02",
       "source": "1年期公債殖利率近似（非 FedWatch）",
       "confidence": "低",
       "note": "1年期公債 4.75% vs 目前 4.12%（+62bp）｜以一年期公債殖利率近似，含期限溢酬，非 FedWatch 的市場隱含機率；近似法精度不足以區分 1 碼與 2 碼（期限溢酬與一碼同量級），分數由 -2 保守調整為 -1｜FedWatch 未採用：CME FedWatch 頁面無法取得；已嘗試 —— cme-fedwatch-tool.html: HTTP 403（可能是 Cloudflare 或需登入）｜countdown-to-fomc.html: HTTP 403（可能是 Cloudflare 或需登入）"
@@ -177,7 +177,7 @@
       "label": "30Y殖利率60日動能",
       "raw_value": -16.999999999999993,
       "score": 1,
-      "data_date": "2027-01-01",
+      "data_date": "2027-01-02",
       "source": "FRED DGS30",
       "confidence": "高",
       "note": ""
@@ -293,9 +293,9 @@
     "oversold_rsi30": 0,
     "near_52w_high": 29,
     "near_52w_low": 15,
-    "top10_market_cap_pct": 66.04,
+    "top10_market_cap_pct": 66.03,
     "source": "tradingview",
-    "as_of": "2027-01-01"
+    "as_of": "2027-01-02"
   },
   "missing_or_low_confidence_count": 2
 }
